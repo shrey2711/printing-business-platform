@@ -37,7 +37,10 @@ export const RESOURCE_CATEGORIES = [
       'what-is-a-step-and-repeat',
       'custom-lanyard-size-guide',
       'brochure-size-guide',
-      'pop-up-display-size-guide'
+      'pop-up-display-size-guide',
+      'custom-banner-size-guide',
+      'how-to-design-a-custom-table-runner',
+      'yard-signs-vs-banners-vs-a-frame-signs'
     ]
   },
   {

@@ -9,13 +9,13 @@ export const CATEGORY_GUIDES = {
   // All five canopy guides: the buying, artwork and print-coverage guides had no
   // product page linking to them, and Google had them clustered as duplicates.
   tents: ['10x10-vs-10x15-vs-10x20-custom-canopy-tents', 'custom-canopy-tent-buying-guide', 'custom-canopy-tent-wall-options-explained', 'how-to-prepare-artwork-for-a-custom-canopy-tent', 'print-coverage-explained'],
-  'table-covers': ['table-runner-size-guide', 'pleated-vs-stretch-table-cover', '6ft-vs-8ft-table-cover', 'trade-show-display-setup-and-care-guide'],
+  'table-covers': ['table-runner-size-guide', 'how-to-design-a-custom-table-runner', 'pleated-vs-stretch-table-cover', '6ft-vs-8ft-table-cover', 'trade-show-display-setup-and-care-guide'],
   'banner-stands': ['standard-vs-deluxe-retractable-banner', 'x-stand-vs-retractable-banner', 'what-size-retractable-banner'],
   backdrops: ['trade-show-backdrop-size-guide', 'what-is-a-step-and-repeat', 'step-and-repeat-vs-tension-fabric-backdrop', 'trade-show-booth-design-guide'],
-  banners: ['banner-materials-explained', 'trade-show-display-setup-and-care-guide', 'trade-show-display-cost'],
+  banners: ['banner-materials-explained', 'custom-banner-size-guide', 'trade-show-display-setup-and-care-guide', 'trade-show-display-cost', 'yard-signs-vs-banners-vs-a-frame-signs'],
   flags: ['feather-flag-size-guide', 'feather-angled-vs-convex-vs-teardrop-flags', 'trade-show-booth-design-guide', 'trade-show-display-setup-and-care-guide'],
   'seg-kits': ['seg-modular-kit-a-vs-b-vs-c', 'trade-show-booth-design-guide', 'trade-show-display-cost', 'pop-up-display-size-guide'],
-  'rigid-signs': ['yard-sign-size-guide', 'a-frame-sign-size-guide', 'coroplast-vs-pvc-vs-aluminum-signs', 'print-coverage-explained', 'trade-show-booth-checklist'],
+  'rigid-signs': ['yard-sign-size-guide', 'a-frame-sign-size-guide', 'yard-signs-vs-banners-vs-a-frame-signs', 'coroplast-vs-pvc-vs-aluminum-signs', 'trade-show-booth-checklist'],
   'marketing-essentials': ['business-card-size-guide', 'custom-lanyard-size-guide', 'brochure-size-guide', 'trade-show-booth-checklist', 'trade-show-booth-design-guide']
 };
 export const DEFAULT_GUIDES = ['trade-show-booth-checklist', 'trade-show-display-cost', 'trade-show-booth-design-guide'];
@@ -50,7 +50,10 @@ export const GUIDE_PRODUCTS = {
   'what-is-a-step-and-repeat': ['step-and-repeat-backdrop', 'straight-tension-fabric-display', 'standard-retractable-banner', 'pleated-table-covers'],
   'custom-lanyard-size-guide': ['custom-lanyards', 'business-cards-16pt-matte', 'brochures-80lb-uncoated', 'step-and-repeat-backdrop'],
   'brochure-size-guide': ['brochures-80lb-uncoated', 'flyers-80lb-uncoated', 'business-cards-16pt-matte', 'custom-lanyards'],
-  'pop-up-display-size-guide': ['seg-modular-trade-show-kit-a', 'seg-modular-trade-show-kit-b', 'seg-modular-trade-show-kit-c', 'straight-tension-fabric-display']
+  'pop-up-display-size-guide': ['seg-modular-trade-show-kit-a', 'seg-modular-trade-show-kit-b', 'seg-modular-trade-show-kit-c', 'straight-tension-fabric-display'],
+  'custom-banner-size-guide': ['13oz-vinyl-banner', '18oz-blockout-banner', 'mesh-banner', 'fabric-banner-9oz-wrinkle-free'],
+  'how-to-design-a-custom-table-runner': ['custom-table-runner', 'pleated-table-covers', 'stretch-table-covers', 'standard-retractable-banner'],
+  'yard-signs-vs-banners-vs-a-frame-signs': ['coroplast-signs', 'a-frame-sign', '13oz-vinyl-banner', 'sandwich-board-sign']
 };
 export const DEFAULT_PRODUCTS = ['canopy-tent-10x10', 'standard-retractable-banner', 'pleated-table-covers', 'step-and-repeat-backdrop'];
 
@@ -85,7 +88,10 @@ export const GUIDE_TITLES = {
   'what-is-a-step-and-repeat': 'What Is a Step and Repeat? A Simple Guide for Events and Trade Shows',
   'custom-lanyard-size-guide': 'Custom Lanyard Size Guide: Widths, Lengths, Print Options',
   'brochure-size-guide': 'Brochure Size Guide: Flat Sizes, Folds, and How to Choose',
-  'pop-up-display-size-guide': 'Pop Up Display Size Guide: 10x10 or 10x20 Booths'
+  'pop-up-display-size-guide': 'Pop Up Display Size Guide: 10x10 or 10x20 Booths',
+  'custom-banner-size-guide': 'Custom Banner Size Guide: Vinyl, Fabric, and Outdoor Sizes',
+  'how-to-design-a-custom-table-runner': 'How to Design a Custom Table Runner: Logo Placement and Artwork',
+  'yard-signs-vs-banners-vs-a-frame-signs': 'Yard Signs vs Banners vs A-Frame Signs: Which One Do You Need?'
 };
 
 export const guidesForCategory = (cat) => (CATEGORY_GUIDES[cat] || DEFAULT_GUIDES).slice(0, 5);
