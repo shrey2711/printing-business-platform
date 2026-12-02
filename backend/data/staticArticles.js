@@ -2454,8 +2454,296 @@ export const STATIC_ARTICLES = [
 <p><strong>Is a pop-up display the same as a tension fabric display?</strong> No. A pop-up, as described on the category page, uses an accordion or modular frame with panel graphics. A tension fabric display uses one stretch graphic over a tube frame. Size each product from its own page; the widths in this guide are the kit widths published on the pop-up displays page.</p>
 <p><strong>How large is the packed kit?</strong> A full kit with graphics is published at about 72 to 80 lb, in a carry bag of roughly 43 x 14 x 8 inches. Plan on a cart, and on checked freight rather than a shoulder carry.</p>
 `
+  },
+  {
+    slug: 'custom-banner-size-guide',
+    faqs: [
+      { q: 'How large can a custom banner be printed?', a: 'Vinyl and mesh banners print up to 50 ft (15.2 m) on one side, at any size you enter. The 9oz fabric banner runs up to 8 ft (244 cm) on one side. Price is by the square foot, so you are not limited to stock sizes.' },
+      { q: 'What size should I order for a booth or an event banner?', a: 'Order the width and height of the space the banner will hang in — a booth frame, a table or the back of a canopy are the placements listed on the category page. There is no separate published "booth size" list. If you need a standing aisle graphic instead, use a retractable banner stand and its size guide.' },
+      { q: 'Do vinyl banners come in standard sizes?', a: 'You can enter any width and height, up to the material maximum. Price is by the square foot, and the quote is for the exact size rather than a rounded stock format. We do not publish a required set of standard SKUs.' },
+      { q: 'How are hanging banners finished?', a: 'Vinyl and mesh include a welded hem and grommets every 2 ft (61 cm), ready to tie off. The fabric banner has sewn hemmed edges for indoor hanging. Ties, ropes and frames are not listed as part of the banner.' },
+      { q: 'Which size and material should I use on an outdoor fence?', a: 'Measure the run, then choose mesh when the banner will sit on an exposed fence, because the perforations let roughly 30 percent of the wind pass through. The published longest side is still 50 ft. Tie off every grommet, not only the corners.' },
+      { q: 'How do I prepare artwork for a custom banner size?', a: 'Build a single-page PDF or JPEG to the finished size you entered, in CMYK, at 150 dpi or higher for raster art, with fonts outlined and with no crop marks or bleed. We check the file at no charge and send a free proof before printing.' }
+    ],
+    title: 'Custom Banner Size Guide: Vinyl, Fabric, and Outdoor Sizes',
+    excerpt:
+      'Enter any width and height, up to 50 ft for vinyl or 8 ft for fabric, with hems, grommets, and how to size indoor and outdoor banners.',
+    tags: ['Buying Guide', 'Banners'],
+    seo: {
+      title: 'Custom Banner Size Guide: Sizes',
+      description:
+        'Custom banner size guide: enter any width and height, up to 50 ft for vinyl or 8 ft for fabric. Hems, grommets, and how to size indoor and outdoor banners.'
+    },
+    coverUrl: '/images/og/banners__13oz-vinyl-banner-burger-landscape.jpg',
+    publishedAt: '2026-12-02T00:00:00.000Z',
+    updatedAt: '2026-12-02T00:00:00.000Z',
+    html: `
+<p><strong>A custom banner is printed to the exact width and height you enter.</strong> On our <a href="/banners">custom banners</a> page, vinyl and mesh banners can run up to 50 ft (15.2 m) on one side, and the 9oz fabric banner can run up to 8 ft (244 cm) on one side. Price is by the square foot, so an odd size is quoted at the same rate as a familiar one and is not rounded up to a stock format.</p>
+<h2>Custom Banner Sizes: What Is Published</h2>
+<p>The size you order is the finished size you enter. We do not publish a catalogue of required widths and heights, a default &quot;standard banner,&quot; or a separate graphic-area size that deducts the hem. Enter the hanging width and the hanging height of the space, in one unit, and say which unit you used.</p>
+<table>
+<thead>
+<tr>
+<th>What is published</th>
+<th>Limit</th>
+<th>Also written as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vinyl or mesh, longest side</td>
+<td>50 ft</td>
+<td>15.2 m</td>
+</tr>
+<tr>
+<td>9oz fabric banner, longest side</td>
+<td>8 ft</td>
+<td>244 cm</td>
+</tr>
+<tr>
+<td>Vinyl and mesh grommet spacing</td>
+<td>every 2 ft</td>
+<td>every 61 cm</td>
+</tr>
+</tbody>
+</table>
+<p>The metre and centimetre figures are the published foot measurements converted at 12 inches to a foot and 2.54 cm to an inch, then rounded (50 × 12 × 2.54 = 1,524 cm, shown as 15.2 m; 8 × 12 × 2.54 = 243.84 cm, shown as 244 cm; 2 × 12 × 2.54 = 60.96 cm, shown as 61 cm).</p>
+<p>A welded hem and grommets every 2 ft are included on the vinyl and mesh options, so the banner is finished ready to tie off. The fabric banner has sewn hemmed edges instead, which the category page describes as the finish for indoor hanging and travel. We do not publish a hem width, a grommet diameter, or a rule that you should order a larger size to make room for the finish, so treat the size you enter as the finished banner.</p>
+<h2>How to Measure the Space for a Custom Banner</h2>
+<ol>
+<li>Measure the <strong>width and height of the opening or the hanging run</strong>, not the booth width and not a nearby wall you are not using.</li>
+<li>Confirm the <strong>material maximum</strong>. Vinyl and mesh can take one side up to 50 ft. The 9oz fabric banner stops at 8 ft on one side, so a long fence run is not a fabric size.</li>
+<li>Decide whether the banner is <strong>single-sided or double-sided</strong>. A true double-sided print is the <a href="/products/18oz-blockout-banner">18oz blockout banner</a>, which has an opaque core so two prints do not show through each other.</li>
+<li>Plan the <strong>fixings</strong>. Vinyl and mesh arrive with a welded hem and grommets every 2 ft. On a fence or an exposed run, tie off every grommet rather than only the corners. We do not publish a rope, bungee or frame kit as part of the banner, so the ties or hardware are separate.</li>
+</ol>
+<p>If the banner will hang from a booth frame, a table or the back of a canopy — the placements listed on the category page — measure that span. If what you actually want is a floor graphic that stands in the aisle, that is a <a href="/banner-stands">banner stand</a>, not a hanging banner; size those from the <a href="/blog/what-size-retractable-banner">retractable banner size guide</a>.</p>
+<h2>Vinyl, Mesh or Fabric: How Material Changes the Size Decision</h2>
+<p>Material is a separate choice from size, and it is covered in full in <a href="/blog/banner-materials-explained">banner materials explained</a>. The size limits and finishes that matter when you measure are:</p>
+<ul>
+<li><strong><a href="/products/13oz-vinyl-banner">13oz vinyl</a></strong> is the indoor and outdoor default on the category page: 13oz scrim vinyl, full colour, UV-stable ink, any size you enter up to 50 ft on one side, welded hem and grommets every 2 ft.</li>
+<li><strong><a href="/products/18oz-blockout-banner">18oz blockout</a></strong> is the heavier vinyl with an opaque grey centre. Choose it when both faces must stay opaque. The same 50 ft longest-side limit and the same welded hem and grommets apply on the category page.</li>
+<li><strong><a href="/products/mesh-banner">Mesh</a></strong> is perforated so roughly 30 percent of the wind can pass through. It is the fence, scaffolding and building-wrap option. The category page still lists the 50 ft longest-side limit and grommets every 2 ft; the reason to pick mesh is the load, not a different maximum size.</li>
+<li><strong><a href="/products/fabric-banner-9oz-wrinkle-free">9oz wrinkle-free fabric</a></strong> is dye-sublimated polyester with a no-glare matte finish and sewn hems. It is listed for indoor hanging, where vinyl can glare under lights. Its published longest side is 8 ft, which is the size constraint that matters here.</li>
+</ul>
+<p>We do not publish a thickness, a weight per finished banner, or a wind-speed rating, so do not treat one material as &quot;safe up to X mph.&quot; For a long outdoor run the category page points to 18oz for its weight or mesh for airflow, and to tying off every grommet.</p>
+<h2>Indoor Banners, Outdoor Banners and Event Banners</h2>
+<p>The same four materials cover the indoor, outdoor and event jobs described on the category page. The size rule does not change: enter the width and height of the space, then stay inside the material maximum.</p>
+<ul>
+<li><strong>Indoors</strong>, wind is not the issue and lighting is. The fabric banner is the no-glare option under spotlights. Its 8 ft longest-side limit is the one to check against a hanging beam, a booth header or a wall run.</li>
+<li><strong>Outdoors</strong>, the failure point the category page names is almost never the print — it is the wind. A solid banner on an exposed fence acts like a sail, which is why mesh exists. 13oz vinyl remains the everyday indoor and outdoor default. For a long outdoor run, choose 18oz for its weight or mesh for airflow.</li>
+<li><strong>At an event</strong>, a hanging banner is one of those four materials, printed to the width and height of the space, and hung from a booth frame, a table or the back of a canopy. Most booths use a hanging banner plus a retractable stand or a step and repeat, not all three. Add the hanging size to the <a href="/blog/trade-show-booth-checklist">trade show booth checklist</a> so it is ordered with the rest of the kit.</li>
+</ul>
+<p>A <a href="/products/coroplast-signs">yard sign</a> is the ground sign on an H-stake, not a hanging banner. If the choice is between a staked sign, a hanging banner and a sidewalk frame, that is a different decision than size.</p>
+<h2>Hems, Grommets and How the Banner Is Finished</h2>
+<p>Vinyl and mesh are finished with a welded hem and grommets every 2 ft, and that finish is included. The fabric banner is finished with sewn hemmed edges. We do not publish a diagram of grommet placement on the short side, a count of grommets for a given length, or an option to omit them, so do not assume a grommet in a specific corner until it is confirmed on the proof.</p>
+<p>Price is by the square foot, with a minimum charge per banner. The configurator on the category page quotes the exact size you enter.</p>
+<h2>Artwork: Build to the Size You Entered</h2>
+<p>Build the file to the finished width and height you are ordering. Our <a href="/artwork-guidelines">artwork guidelines</a> for banners ask for a single-page PDF or JPEG, in CMYK, at 150 dpi or higher for raster artwork, with fonts outlined, no crop marks and no bleed, and a maximum upload of 300MB. Working files such as AI or EPS need exporting to a single-page PDF with fonts outlined first. Every file is checked at no charge, and a free proof is sent before printing. Nothing goes to production until the proof is approved.</p>
+<p>For vinyl banners, artwork approved before 12pm PST goes into production the same business day, and artwork approved before 4pm PST goes into production the next business day. Shipping is separate, and the charge depends on destination, size and weight. Custom banners ship across the United States and Canada. There is no storefront and no will-call pickup; the order ships to a business, venue or hotel address.</p>
+<p>We do not publish a recommended letter height for a given viewing distance on the banners pages, so do not treat any rule of thumb in this guide as a measured spec. If type has to read from a distance, keep the message short and confirm it on the proof.</p>
+<h2>How to Choose a Custom Banner Size</h2>
+<ol>
+<li>Measure the hanging width and height of the actual space.</li>
+<li>Pick the material for the job (indoor light, double-sided, or wind), then check that material's longest-side limit: 50 ft for vinyl or mesh, 8 ft for fabric.</li>
+<li>Enter those exact measurements. You are not limited to stock formats.</li>
+<li>Plan to use the included grommets on vinyl and mesh, and to tie off every one on an exposed run.</li>
+<li>Send artwork built to the ordered size, and approve the free proof before the banner is printed.</li>
+</ol>
+<p>If the graphic has to stand on the floor in an aisle, switch to a retractable stand and use that size guide instead of this one.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>How large can a custom banner be printed?</strong> Vinyl and mesh banners print up to 50 ft (15.2 m) on one side, at any size you enter. The 9oz fabric banner runs up to 8 ft (244 cm) on one side. Price is by the square foot, so you are not limited to stock sizes.</p>
+<p><strong>What size should I order for a booth or an event banner?</strong> Order the width and height of the space the banner will hang in — a booth frame, a table or the back of a canopy are the placements listed on the category page. There is no separate published &quot;booth size&quot; list. If you need a standing aisle graphic instead, use a retractable banner stand and its size guide.</p>
+<p><strong>Do vinyl banners come in standard sizes?</strong> You can enter any width and height, up to the material maximum. Price is by the square foot, and the quote is for the exact size rather than a rounded stock format. We do not publish a required set of standard SKUs.</p>
+<p><strong>How are hanging banners finished?</strong> Vinyl and mesh include a welded hem and grommets every 2 ft (61 cm), ready to tie off. The fabric banner has sewn hemmed edges for indoor hanging. Ties, ropes and frames are not listed as part of the banner.</p>
+<p><strong>Which size and material should I use on an outdoor fence?</strong> Measure the run, then choose mesh when the banner will sit on an exposed fence, because the perforations let roughly 30 percent of the wind pass through. The published longest side is still 50 ft. Tie off every grommet, not only the corners.</p>
+<p><strong>How do I prepare artwork for a custom banner size?</strong> Build a single-page PDF or JPEG to the finished size you entered, in CMYK, at 150 dpi or higher for raster art, with fonts outlined and with no crop marks or bleed. We check the file at no charge and send a free proof before printing.</p>
+`
+  },
+  {
+    slug: 'how-to-design-a-custom-table-runner',
+    faqs: [
+      { q: 'Can I get a table runner with my logo?', a: 'Yes. Send your logo as a vector file (AI, EPS or PDF) with fonts outlined, and we print it full colour on the runner. You can place it once at the front, repeat it along the length, or print a full design edge to edge. The free proof shows where it will land.' },
+      { q: 'Where should the logo sit on a trade show table runner?', a: 'Start with a single logo at the aisle end if the rest of the table will be covered by products or if a table cover already carries a front-panel mark. Choose a repeat when you want the branding to still read around those objects. There is no published placement grid; confirm the position on the proof.' },
+      { q: 'Can I use a table runner and a table cover together?', a: 'Yes. The cover brands the sides and can hide storage; the runner adds a band on the top. Order both to the same table length. If the cover already has a large front logo, keep the runner mark smaller or place it once at the aisle end so the two do not compete.' },
+      { q: 'What artwork file do you need?', a: 'A print-ready vector file (AI, EPS or PDF) with fonts converted to outlines, or a high-resolution CMYK image for a photographic design. We check every file at no charge and send a free proof before printing.' },
+      { q: 'How do I clean a printed table runner?', a: 'Fabric and finish are confirmed with your quote, so the product page does not publish a wash method. Ask for the care note when the fabric for your runner is confirmed. Do not assume the machine-wash instructions for pleated or stretch table covers apply to the runner.' },
+      { q: 'Do you ship custom table runners to the United States and Canada?', a: 'Yes. Delivery cost and timing are confirmed with the quote. Production timing is also confirmed with the quote, not as a published same-day cutoff on this product.' }
+    ],
+    title: 'How to Design a Custom Table Runner: Logo Placement and Artwork',
+    excerpt:
+      'Place your logo once at the front, repeat it along the length, or print edge to edge — then approve a proof that shows where it lands.',
+    tags: ['Buying Guide', 'Table Covers'],
+    seo: {
+      title: 'Table Runner Logo Placement Guide',
+      description:
+        'Design a custom table runner: place your logo once at the front, repeat it along the length, or print edge to edge. Artwork, proof, and pairing with a table cover.'
+    },
+    coverUrl: '/images/table-covers/custom-table-runner-trade-show.webp',
+    publishedAt: '2026-12-02T00:00:00.000Z',
+    updatedAt: '2026-12-02T00:00:00.000Z',
+    html: `
+<p><strong>A custom table runner can carry your logo once at the front of the table, repeated along the length, or as a full design edge to edge.</strong> Those are the three print layouts published on our <a href="/products/custom-table-runner">custom table runner</a> page. The quote comes back with a free proof that shows where the logo lands, and nothing is printed until that proof is approved.</p>
+<p>This is a design and artwork guide, not a sizing chart. For length and width — 72 inch (183 cm) or 96 inch (244 cm) lengths for 6 ft and 8 ft tables, widths of 14, 18, 24 or 30 inches (36, 46, 61 or 76 cm), or a custom size — use the <a href="/blog/table-runner-size-guide">table runner size guide</a>.</p>
+<h2>The Three Print Layouts</h2>
+<p>The print is full colour. Fabric and finish are confirmed with the quote, so this page does not pick a fabric for you or publish a wash method.</p>
+<h3>Logo once at the front</h3>
+<p>Place a single logo (or a short wordmark) at the aisle end of the table, where someone walking up first sees it. This is the cleanest layout when the rest of the runner stays plain, and it is the layout to start from when a <a href="/table-covers">table cover</a> already carries a large logo on the front panel. Keep the logo high enough on the band that a brochure holder or a laptop will not sit on top of it.</p>
+<h3>Logo repeated along the length</h3>
+<p>Repeat the same mark down the runner so the branding still reads when products, a literature stand or a demo occupy part of the top. Spacing is not published as a fixed grid on the product page, so do not assume a set number of repeats per foot. Mark how you want it to repeat on the quote, and confirm the spacing on the proof.</p>
+<h3>A full design edge to edge</h3>
+<p>Run colour, a pattern or a photograph across the whole runner. This is the layout when the runner itself is the graphic, not only a vehicle for a small mark. Keep any essential type or logo away from the area you already know will sit under products. Edge-to-edge still has to fit the length and width you order; it does not change the published sizes.</p>
+<p>The product page lists trade show tables, vendor and craft-fair tables, and conference, registration and sponsor tables as the usual jobs. The same three layouts apply to each of them. The right choice depends on how much of the top will stay visible, not on the event type.</p>
+<h2>Plan for What Sits on the Table</h2>
+<p>A runner is a strip laid along the top, and it is meant to sit under products or a brochure holder. That is useful, but it also hides part of the design.</p>
+<ul>
+<li>Sketch the objects that will live on the table — a laptop, a literature stand, samples, a card bowl — before you send artwork.</li>
+<li>Keep the main logo and any line of text out of those footprints. A repeated logo has a better chance of still reading if one repeat is covered; a single front logo has no second chance if a display sits on it.</li>
+<li>If you are not sure which table the venue will supply, confirm the length with exhibitor services before the proof is approved. A design built for a 72 inch runner will not be the same placement on a 96 inch runner.</li>
+</ul>
+<p>We do not publish a safe &quot;logo zone&quot; in inches, a minimum logo size, or a type-size chart, so the proof is where you see whether the mark reads at the width you chose.</p>
+<h2>Using a Runner With a Table Cover</h2>
+<p>A runner works on its own or on top of a table cover. A cover (a draped <a href="/products/pleated-table-covers">pleated throw</a> or a fitted <a href="/products/stretch-table-covers">stretch cover</a>) goes over the whole table and hangs down the sides, which hides storage and puts a logo on the front panel. A runner is only the band on the top. The product FAQ is direct: choose a cover to hide storage and brand the whole table; choose a runner to add a branded accent and keep the table visible.</p>
+<p>When you use both, order them to the same table so the lengths line up. If the cover already has a large front-panel logo, a single logo at the aisle end of the runner, or a small repeat, is less likely to compete than a second large mark. Care is not the same for both products: pleated and stretch covers are published as dye-sublimated, machine-washable polyester; the runner's fabric and finish, and any care note, are confirmed with the quote. Do not assume the cover wash method applies to the runner.</p>
+<p>For cover sizes and the draped-versus-fitted choice, see <a href="/blog/6ft-vs-8ft-table-cover">6 ft vs 8 ft table covers</a> and <a href="/blog/pleated-vs-stretch-table-cover">pleated vs stretch table covers</a>. For whether the runner should sit flush or hang over the ends, stay on the size guide.</p>
+<h2>Artwork Files and the Free Proof</h2>
+<p>Send a print-ready vector file (AI, EPS or PDF) with fonts converted to outlines. A high-resolution CMYK image works for a photographic or edge-to-edge design. Every file is checked at no charge, and a free proof is sent before anything is printed. The proof is the place you confirm:</p>
+<ul>
+<li>which of the three layouts you chose</li>
+<li>where the logo sits relative to the front edge and the sides</li>
+<li>that nothing important falls under the objects you plan to set on the table</li>
+</ul>
+<p>If the first proof is not right, say what should move — further toward the aisle, smaller repeats, more clear space in the centre — and wait for a revised proof. Production and delivery timing are confirmed with the quote. Runners ship across the United States and Canada.</p>
+<p>The product-page file list (AI, EPS or PDF, or a high-resolution CMYK image) is the one to follow for this product. The site-wide <a href="/artwork-guidelines">artwork guidelines</a> still apply for colour (build in CMYK; convert Pantone and spot colours before sending) and for the free proof. If exact brand-colour matching matters, say so on the quote so it can be confirmed on the proof. We do not publish a guaranteed pantone match, a minimum dpi for the runner, or a bleed requirement on this product, so do not add crop marks or a bleed unless the proof asks for them.</p>
+<h2>How to Brief the Design Before You Order</h2>
+<ol>
+<li>Confirm the <strong>table length and the runner width</strong> from the size guide, or ask for a custom size.</li>
+<li>Pick one of the <strong>three layouts</strong>: logo once at the front, a repeat along the length, or a full design edge to edge.</li>
+<li>Note <strong>what will sit on the table</strong>, and keep the main mark clear of those areas.</li>
+<li>If you are also ordering a cover, decide which piece carries the large logo so the two do not compete.</li>
+<li>Send the artwork in the formats above, then approve the proof before the runner is printed.</li>
+</ol>
+<p>If you are building the rest of the booth at the same time, add the runner to the <a href="/blog/trade-show-booth-checklist">trade show booth checklist</a> so it is quoted with the banner stand or the cover.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>Can I get a table runner with my logo?</strong> Yes. Send your logo as a vector file (AI, EPS or PDF) with fonts outlined, and we print it full colour on the runner. You can place it once at the front, repeat it along the length, or print a full design edge to edge. The free proof shows where it will land.</p>
+<p><strong>Where should the logo sit on a trade show table runner?</strong> Start with a single logo at the aisle end if the rest of the table will be covered by products or if a table cover already carries a front-panel mark. Choose a repeat when you want the branding to still read around those objects. There is no published placement grid; confirm the position on the proof.</p>
+<p><strong>Can I use a table runner and a table cover together?</strong> Yes. The cover brands the sides and can hide storage; the runner adds a band on the top. Order both to the same table length. If the cover already has a large front logo, keep the runner mark smaller or place it once at the aisle end so the two do not compete.</p>
+<p><strong>What artwork file do you need?</strong> A print-ready vector file (AI, EPS or PDF) with fonts converted to outlines, or a high-resolution CMYK image for a photographic design. We check every file at no charge and send a free proof before printing.</p>
+<p><strong>How do I clean a printed table runner?</strong> Fabric and finish are confirmed with your quote, so the product page does not publish a wash method. Ask for the care note when the fabric for your runner is confirmed. Do not assume the machine-wash instructions for pleated or stretch table covers apply to the runner.</p>
+<p><strong>Do you ship custom table runners to the United States and Canada?</strong> Yes. Delivery cost and timing are confirmed with the quote. Production timing is also confirmed with the quote, not as a published same-day cutoff on this product.</p>
+`
+  },
+  {
+    slug: 'yard-signs-vs-banners-vs-a-frame-signs',
+    faqs: [
+      { q: 'When should I use a yard sign instead of a banner?', a: 'Use a yard sign when the graphic has to stand in the ground or work as a light rigid board for directionals, aisle markers, sponsor boards, or parking and check-in. Use a hanging banner when the graphic has to span a fence, a storefront, a booth frame or a canopy back, especially any run wider than 48 × 96 inches.' },
+      { q: 'Can a yard sign be used outdoors?', a: 'Yes, for an event or a short run. The sheet is 4mm coroplast and the ink is UV printed direct to it. A rated outdoor lifespan is not published, and these are not permanent exterior signs. An optional 10 × 30 inch steel H-stake holds one in the ground.' },
+      { q: 'What is the difference between an A-frame sign and a yard sign?', a: 'A yard sign is a coroplast sheet that stands on an H-stake or hangs from grommets. An A-frame is a folding two-panel sidewalk sign that stands on the pavement, reads from both sides, and folds flat. The A-frame also has replaceable panels, so the message can change without a new frame.' },
+      { q: 'Which option is best for a fence?', a: 'A mesh banner. It is perforated so roughly 30 percent of the wind can pass through, and vinyl or mesh can run up to 50 ft on one side. Tie off every grommet, not only the corners. A yard sign can hang on a fence with optional grommets, but only up to 48 × 96 inches, and it is a rigid sheet.' },
+      { q: 'Can I use more than one of these at the same event?', a: 'Yes. They do different jobs. A typical split is H-stake yard signs for parking and check-in, a hanging banner on the booth or canopy, and an A-frame at the entrance. Order each one to the size and finish published on its own page.' },
+      { q: 'Do these signs ship to the United States and Canada?', a: 'Yes. Yard signs, banners and A-frame signs all ship to both countries. Banner shipping is calculated from destination, size and weight. Yard sign shipping is calculated separately at checkout. A-frame delivery cost and timing are confirmed with the quote.' }
+    ],
+    title: 'Yard Signs vs Banners vs A-Frame Signs: Which One Do You Need?',
+    excerpt:
+      'Staked coroplast yard signs, hanging vinyl or mesh banners, and folding A-frame sidewalk signs — how to pick the one that fits the spot.',
+    tags: ['Buying Guide', 'Rigid Signs'],
+    seo: {
+      title: 'Yard Signs vs Banners vs A-Frames',
+      description:
+        'Yard signs, hanging banners, or A-frame signs: compare staked coroplast, hanging vinyl or mesh, and sidewalk frames, then pick the sign that fits the spot.'
+    },
+    coverUrl: '/images/og/signs__coroplast-signs-booth-directional.jpg',
+    publishedAt: '2026-12-02T00:00:00.000Z',
+    updatedAt: '2026-12-02T00:00:00.000Z',
+    html: `
+<p><strong>A yard sign stands in the ground, a banner hangs, and an A-frame stands on the pavement.</strong> Those are three different jobs, even when the message on them is the same. This guide compares the three options we sell — <a href="/products/coroplast-signs">custom yard signs</a> (4mm coroplast on an optional H-stake), <a href="/banners">custom banners</a> (vinyl, blockout, mesh or fabric, finished ready to hang), and <a href="/products/a-frame-sign">A-frame signs</a> (a folding sidewalk frame with replaceable panels) — so you can pick the one that fits the spot. Sizes, materials and artwork still live in the dedicated guides linked below; this page is the choice between products.</p>
+<h2>Quick Comparison</h2>
+<table>
+<thead>
+<tr>
+<th>&nbsp;</th>
+<th>Yard sign</th>
+<th>Hanging banner</th>
+<th>A-frame sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>A 4mm coroplast sheet that stands on a stake or hangs from grommets</td>
+<td>A printed vinyl, mesh or fabric graphic you tie or hang</td>
+<td>A folding two-panel sidewalk frame with printed inserts</td>
+</tr>
+<tr>
+<td>Typical place</td>
+<td>Lawn, verge, parking or check-in; also booth directionals and aisle markers</td>
+<td>Booth frame, table, canopy back, fence, wrap or wall</td>
+<td>Pavement outside a door, event entrance or registration</td>
+</tr>
+<tr>
+<td>How it stands</td>
+<td>Optional 10 × 30 inch (25 × 76 cm) steel H-stake, or No. 2 brass grommets; neither is included unless you add it</td>
+<td>Vinyl and mesh: welded hem and grommets every 2 ft (61 cm). Fabric: sewn hems</td>
+<td>The frame stands in an A and folds flat. No weights, anchors or lock unless you ask for them</td>
+</tr>
+<tr>
+<td>Sides</td>
+<td>Single sided (4/0, back left white) or double sided (4/4)</td>
+<td>Single sided, or true double-sided on 18oz blockout</td>
+<td>Both faces printed, same or different artwork</td>
+</tr>
+<tr>
+<td>Outdoor use</td>
+<td>Event and short-run outdoor use; no rated outdoor lifespan is published</td>
+<td>13oz vinyl is the indoor/outdoor default; mesh for wind on a fence; fabric is listed for indoor hanging</td>
+<td>Indoor or outdoor; bring it in during strong wind</td>
+</tr>
+<tr>
+<td>Size range</td>
+<td>Cut to the size you enter, from 6 × 6 in up to 48 × 96 in (15 × 15 cm up to 122 × 244 cm)</td>
+<td>Any width and height you enter; vinyl and mesh up to 50 ft (15.2 m) on one side, fabric up to 8 ft (244 cm)</td>
+<td>Panels 18 × 24 in or 24 × 36 in (46 × 61 cm or 61 × 91 cm), or a custom size</td>
+</tr>
+</tbody>
+</table>
+<p>The centimetre and metre figures are the published inch and foot sizes converted at 2.54 cm to an inch and rounded (10 × 2.54 = 25.4 cm, shown as 25 cm; 30 × 2.54 = 76.2 cm, shown as 76 cm; 6 × 2.54 = 15.24 cm, shown as 15 cm; 48 × 2.54 = 121.92 cm, shown as 122 cm; 96 × 2.54 = 243.84 cm, shown as 244 cm; 18 × 2.54 = 45.72 cm, shown as 46 cm; 24 × 2.54 = 60.96 cm, shown as 61 cm; 36 × 2.54 = 91.44 cm, shown as 91 cm).</p>
+<h2>When a Yard Sign Is the Right Choice</h2>
+<p>Choose a yard sign when the message has to stand in the ground, or when you need a light rigid board you can carry in with a booth kit. Ours are 4mm corrugated plastic, printed direct with UV ink in a matte finish, and cut to the size you enter.</p>
+<p>Listed uses on the product page are booth directional signs, aisle markers, sponsor boards, and parking or check-in signs on an H-stake outside the venue. Double sided is the option when an aisle or a driveway should read from both directions; the artwork then has to be two files, one per face.</p>
+<p>Mounting is optional finishing, not a default: add the 10 × 30 inch steel H-stake to stand the sign in the ground, or No. 2 brass grommets to hang or tie it to a frame or a fence. The sign ships flat, with no frame, post or wall fixings unless you specify them.</p>
+<p>Outdoors, treat these as event and short-run signs. The ink is UV printed direct to the sheet, so there is no laminated surface layer to lift at the edges, but a rated outdoor lifespan is not published, and they are not specified as permanent exterior panels. For size and lettering, use the <a href="/blog/yard-sign-size-guide">yard sign size guide</a>. If the question is coroplast versus PVC or aluminum, that is the <a href="/blog/coroplast-vs-pvc-vs-aluminum-signs">rigid sign materials comparison</a>, not this page. Other rigid options live on <a href="/rigid-signs">rigid signs</a>.</p>
+<h2>When a Hanging Banner Is the Right Choice</h2>
+<p>Choose a banner when the graphic has to span a width a yard sign cannot — a fence, a storefront, a booth header, a canopy back or a wall. <a href="/banners">Custom banners</a> print to the exact width and height you enter, priced by the square foot, up to 50 ft on one side for vinyl or mesh, and up to 8 ft on one side for fabric.</p>
+<ul>
+<li><strong>13oz scrim vinyl</strong> is the everyday indoor and outdoor default.</li>
+<li><strong>18oz blockout</strong> is the choice for a true double-sided banner, because the opaque core stops the two prints showing through each other.</li>
+<li><strong>Mesh</strong> is the fence and wrap option; its perforations let roughly 30 percent of the wind pass through.</li>
+<li><strong>9oz wrinkle-free fabric</strong> is the indoor, no-glare matte option, with sewn hems rather than grommets.</li>
+</ul>
+<p>On an exposed fence, a solid banner acts like a sail, which is why mesh exists, and why the category page says to tie off every grommet rather than only the corners. A yard sign with grommets can hang on a fence too, but only up to 48 × 96 inches, and it is a rigid sheet, not a long run of fabric or vinyl.</p>
+<p>For how to enter the size, use the <a href="/blog/custom-banner-size-guide">custom banner size guide</a>. For the material choice, use <a href="/blog/banner-materials-explained">banner materials explained</a>. If what you want is a floor graphic that stands in an aisle, that is a retractable banner stand, not a hanging banner.</p>
+<h2>When an A-Frame Sign Is the Right Choice</h2>
+<p>Choose an A-frame when the sign has to stand on a pavement or at an entrance and come back inside at the end of the day. It is two printed panels on a hinged frame, readable from both sides, and it folds flat for the show case or the storeroom.</p>
+<p>24 × 36 inches is the pavement size meant to be read from a few steps away; 18 × 24 inches suits a counter, doorway or event table. A custom panel size is quoted when those two do not fit. Both faces can carry the same artwork or two different messages. The panels are replaceable inserts, so a new offer or a new event is a new set of panels rather than a new frame. Spare panels can be added to the first order if you rotate messages.</p>
+<p>It can be used indoors or outdoors. Place it where it cannot be knocked into foot traffic, and bring it in during strong wind. If it will stay out overnight or in a wet climate, say so on the quote so the frame and panel material can be recommended. Weights, anchors and a lock are not included unless you ask for them.</p>
+<p>In everyday use, &quot;A-frame&quot; and &quot;sandwich board&quot; describe the same shape. In our range, the A-frame is the frame with replaceable panels; the <a href="/products/sandwich-board-sign">sandwich board sign</a> has the artwork printed directly onto the boards for a fixed message. For panel sizes, use the <a href="/blog/a-frame-sign-size-guide">A-frame sign size guide</a>.</p>
+<h2>How to Choose</h2>
+<ol>
+<li><strong>Look at the ground and the wind.</strong> A lawn, a verge or a parking lane is a yard sign on an H-stake. A fence, a wrap or a long hanging run is a banner, and mesh if the run is exposed. A pavement outside a door is an A-frame, brought in when the wind comes up.</li>
+<li><strong>Look at the width you need.</strong> A yard sign tops out at 48 × 96 inches. A vinyl or mesh banner can run up to 50 ft on one side. An A-frame is a panel you read from a few steps away, not a wide wall.</li>
+<li><strong>Look at how often the message changes.</strong> A-frame panels are replaceable. A yard sign or a banner is a new print when the artwork changes. A sandwich board is the fixed-message version of the sidewalk shape.</li>
+<li><strong>Look at both sides.</strong> Double-sided coroplast, 18oz blockout, and both faces of an A-frame are the three ways a message reads from two directions. They are not interchangeable: one stands in the ground, one hangs, and one stands on the pavement.</li>
+</ol>
+<p>Many events use more than one. Parking and check-in on H-stakes, a hanging banner on the booth or the canopy, and an A-frame at the entrance is a common split of jobs, not a reason to force one product to do all three. Put each of them on the <a href="/blog/trade-show-booth-checklist">trade show booth checklist</a> so they are quoted together.</p>
+<p>Production timing is not the same on all three: coroplast artwork approved before 6am PST ships the same business day (next business day if approved later; over 300 pieces adds one business day), vinyl banner artwork approved before 12pm PST goes into production the same business day (before 4pm PST, the next business day), and A-frame timing is confirmed with the quote. Shipping for all three is to the United States and Canada, and the charge depends on the destination.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>When should I use a yard sign instead of a banner?</strong> Use a yard sign when the graphic has to stand in the ground or work as a light rigid board for directionals, aisle markers, sponsor boards, or parking and check-in. Use a hanging banner when the graphic has to span a fence, a storefront, a booth frame or a canopy back, especially any run wider than 48 × 96 inches.</p>
+<p><strong>Can a yard sign be used outdoors?</strong> Yes, for an event or a short run. The sheet is 4mm coroplast and the ink is UV printed direct to it. A rated outdoor lifespan is not published, and these are not permanent exterior signs. An optional 10 × 30 inch steel H-stake holds one in the ground.</p>
+<p><strong>What is the difference between an A-frame sign and a yard sign?</strong> A yard sign is a coroplast sheet that stands on an H-stake or hangs from grommets. An A-frame is a folding two-panel sidewalk sign that stands on the pavement, reads from both sides, and folds flat. The A-frame also has replaceable panels, so the message can change without a new frame.</p>
+<p><strong>Which option is best for a fence?</strong> A mesh banner. It is perforated so roughly 30 percent of the wind can pass through, and vinyl or mesh can run up to 50 ft on one side. Tie off every grommet, not only the corners. A yard sign can hang on a fence with optional grommets, but only up to 48 × 96 inches, and it is a rigid sheet.</p>
+<p><strong>Can I use more than one of these at the same event?</strong> Yes. They do different jobs. A typical split is H-stake yard signs for parking and check-in, a hanging banner on the booth or canopy, and an A-frame at the entrance. Order each one to the size and finish published on its own page.</p>
+<p><strong>Do these signs ship to the United States and Canada?</strong> Yes. Yard signs, banners and A-frame signs all ship to both countries. Banner shipping is calculated from destination, size and weight. Yard sign shipping is calculated separately at checkout. A-frame delivery cost and timing are confirmed with the quote.</p>
+`
   }
-
 ];
 
 export const getStaticArticle = (slug) => STATIC_ARTICLES.find((a) => a.slug === slug) || null;
