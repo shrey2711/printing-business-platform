@@ -40,7 +40,10 @@ export const RESOURCE_CATEGORIES = [
       'pop-up-display-size-guide',
       'custom-banner-size-guide',
       'how-to-design-a-custom-table-runner',
-      'yard-signs-vs-banners-vs-a-frame-signs'
+      'yard-signs-vs-banners-vs-a-frame-signs',
+      'how-to-design-a-step-and-repeat-backdrop',
+      'single-sided-vs-double-sided-feather-flags',
+      'custom-lanyard-attachments-guide'
     ]
   },
   {

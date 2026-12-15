@@ -2743,6 +2743,287 @@ export const STATIC_ARTICLES = [
 <p><strong>Can I use more than one of these at the same event?</strong> Yes. They do different jobs. A typical split is H-stake yard signs for parking and check-in, a hanging banner on the booth or canopy, and an A-frame at the entrance. Order each one to the size and finish published on its own page.</p>
 <p><strong>Do these signs ship to the United States and Canada?</strong> Yes. Yard signs, banners and A-frame signs all ship to both countries. Banner shipping is calculated from destination, size and weight. Yard sign shipping is calculated separately at checkout. A-frame delivery cost and timing are confirmed with the quote.</p>
 `
+  },
+  {
+    slug: 'how-to-design-a-step-and-repeat-backdrop',
+    faqs: [
+      { q: 'How should I lay out logos on a step and repeat backdrop?', a: 'Space the logos evenly across the surface, stagger the rows so a person standing in the centre never blocks a whole column, keep logos large enough to stay readable once a photo is cropped, and keep the pattern away from the extreme edges where the frame wraps. The free proof shows the grid before it prints.' },
+      { q: 'Can a step and repeat backdrop show more than one logo?', a: 'Yes. We can repeat a single logo or alternate two logos or pieces of artwork across the surface.' },
+      { q: 'How big should the logos be on a step and repeat?', a: 'There is no published logo size. The balance described on our backdrops page is that logos that are too large leave only one or two in a cropped shot, while logos that are too small disappear at a distance. Check the size on the free proof.' },
+      { q: 'What artwork file do you need for a step and repeat?', a: 'A single-page JPEG or PDF, up to 300MB, in CMYK with spot colours converted, at 150 dpi or higher for raster art, built to the ordered size, with fonts outlined and with no bleed or crop marks.' },
+      { q: 'Can I change the sponsor logos later?', a: 'Yes. The large-format fabric graphic is replaceable and the frame is reusable, so a new sponsor list is a reprint rather than a new backdrop. You can order the graphic only if you already have a compatible frame.' },
+      { q: 'How long does a step and repeat backdrop take to produce?', a: 'Production is 6–8 business days after proof approval, or 2–3 business days on rush. Shipping is calculated separately and depends on the delivery address.' }
+    ],
+    title: 'How to Design a Step and Repeat Backdrop: Sponsor Logos, Layout and Artwork',
+    excerpt:
+      'Plan sponsor logos, stagger the rows, keep logos clear of the frame edges and the floor, and prepare artwork for the free proof.',
+    tags: ['Buying Guide', 'Backdrops'],
+    seo: {
+      title: 'Step and Repeat Backdrop Design',
+      description:
+        'Design a step and repeat backdrop: plan sponsor logos, stagger the rows, keep logos clear of the frame edges and the floor, and prepare artwork for the proof.'
+    },
+    coverUrl: '/images/og/displays__step-repeat-angled.jpg',
+    publishedAt: '2026-12-15T00:00:00.000Z',
+    updatedAt: '2026-12-15T00:00:00.000Z',
+    html: `
+<p><strong>A step and repeat design is a grid of logos spaced evenly across a fabric wall, so that a photo taken anywhere in front of it still shows at least one full logo.</strong> On our <a href="/products/step-and-repeat-backdrop">step and repeat backdrop</a>, you can repeat a single logo or alternate two logos or pieces of artwork across the surface. We space them so at least one full logo lands in a tight photo, and the free proof shows the grid before anything prints.</p>
+<p>This is an artwork and layout guide. For what a step and repeat is and where it is used, read <a href="/blog/what-is-a-step-and-repeat">what is a step and repeat</a>. For choosing between the 8 x 8 ft and 10 x 8 ft sizes and the floor space in front of the wall, use the <a href="/blog/trade-show-backdrop-size-guide">trade show backdrop size guide</a>.</p>
+<h2>Step and Repeat Design: What the Layout Has to Do</h2>
+<p>A step and repeat is photographed, often from close up, and the photo is often cropped. That is why the layout matters more than on a sign that is only read from a distance. The job of the grid is simple: wherever a guest stands, and however tightly the photo is framed, the brand or the sponsor logos should still be in the shot.</p>
+<p>Three layout rules are published on our product and <a href="/backdrops">backdrops</a> pages:</p>
+<ul>
+<li><strong>Stagger the rows.</strong> Offset each row from the one above so a person standing in the centre never blocks a whole column of logos.</li>
+<li><strong>Size the logos for the crop.</strong> Too large, and only one or two logos land in a cropped shot. Too small, and the brand disappears at a distance. The <a href="/backdrops">backdrops</a> page describes this balance.</li>
+<li><strong>Keep the pattern away from the extreme edges.</strong> The frame wraps at the edges, so logos placed right at the edge can be partly hidden.</li>
+</ul>
+<p>We do not publish a fixed logo size, a set number of repeats per row, or a spacing measurement in inches, so the proof is where you see whether the grid reads at the size you chose.</p>
+<h2>Planning a Sponsor Logo Wall</h2>
+<p>Sponsor walls are a common use for a repeating layout. Before the artwork is built, collect the decisions that change the grid:</p>
+<ol>
+<li><strong>One logo or several.</strong> A single brand repeats one logo. An event with sponsors can alternate logos across the surface; the product FAQ confirms that a single logo can be repeated or two logos or pieces of artwork can alternate.</li>
+<li><strong>Which logos go where.</strong> If there are several sponsors, list them and agree which ones alternate before the layout is drawn.</li>
+<li><strong>Logo files.</strong> Ask each sponsor for a clean vector logo where possible. Our artwork FAQ for this product accepts a single-page JPEG or PDF; working files such as AI or EPS need exporting to a single-page PDF with fonts outlined.</li>
+<li><strong>Colours.</strong> Build in CMYK and convert Pantone and spot colours before sending, as the artwork FAQ says. If exact brand-colour matching matters, say so in the order notes so it can be confirmed on the proof.</li>
+</ol>
+<p>We do not publish a maximum number of sponsor logos on one backdrop. If the list is long, check on the proof that each logo is still large enough to read once a photo is cropped.</p>
+<h2>Where People and the Room Cover the Wall</h2>
+<p>People stand in front of a step and repeat, and the lower part of the wall is often hidden by legs, a podium or furniture. Plan the grid with that in mind:</p>
+<ul>
+<li>Keep important logos out of the very bottom of the wall if the event uses a podium, a step or furniture in front of it.</li>
+<li>Remember that a 10 ft wall needs about 8 to 10 ft of clear floor in front so a photographer can step back far enough to frame it properly.</li>
+<li>Check the ceiling. At about 8 ft tall these walls clear most rooms, but not every low-ceilinged hotel suite.</li>
+</ul>
+<p>If the wall is going to be the back of a trade show booth rather than a photo wall, the <a href="/backdrops">backdrops</a> page gives a different layout rule: put your name and one line about what you do in the top third, and keep the bottom third quiet because a table and staff will cover it. For a booth back wall with one seamless image instead of a repeating pattern, a <a href="/products/straight-tension-fabric-display">straight tension fabric display</a> is the alternative; the comparison is in <a href="/blog/step-and-repeat-vs-tension-fabric-backdrop">step and repeat vs tension fabric backdrop</a>.</p>
+<h2>Frame and Graphic: What Changes When You Redesign</h2>
+<p>The graphic is replaceable large-format fabric, and the frame is reusable. That means a new campaign or a new sponsor list is a reprint of the graphic, not a new backdrop. You can order the frame with the printed graphic, or the graphic only if you already have a compatible frame. The frame and graphic pack into a carry bag when you order the kit that includes the frame.</p>
+<p>If you plan to reuse the wall across events with different sponsor line-ups, keep each approved artwork file so the next reprint starts from a known layout.</p>
+<h2>Artwork File Checklist</h2>
+<p>The artwork FAQ on the product page lists what to send:</p>
+<ul>
+<li>JPEG or PDF, single page only, up to 300MB.</li>
+<li>CMYK. Convert Pantone and spot colours before sending.</li>
+<li>150 dpi for raster images, which is ample for large format.</li>
+<li>Build artwork to the ordered size. Scaled artwork is detected and fitted, but building to size gives the most predictable result.</li>
+<li>No bleed and no crop marks.</li>
+<li>Convert live fonts to outlines.</li>
+</ul>
+<p>The site-wide <a href="/artwork-guidelines">artwork guidelines</a> cover the same file rules. Every file is checked at no charge, and a free proof is sent before printing. Nothing goes to production until you approve the proof. Use the proof to check the stagger, the logo size, the edges and anything that will sit in front of the wall.</p>
+<p>Production is 6–8 business days after proof approval, with a 2–3 day rush. Shipping is calculated separately at checkout and depends on destination, size and weight. Orders ship across the United States and Canada.</p>
+<h2>Step and Repeat Design Checklist</h2>
+<ol>
+<li>Decide whether the wall repeats <strong>one logo</strong> or <strong>alternates two logos or pieces of artwork</strong>.</li>
+<li>Plan a <strong>staggered grid</strong> so a person in the centre does not block a whole column.</li>
+<li>Keep logos <strong>large enough to survive a crop</strong>, but not so large that only one or two fit in a tight photo.</li>
+<li>Keep the pattern <strong>away from the extreme edges</strong> where the frame wraps.</li>
+<li>Note <strong>what will stand in front of the wall</strong>, and keep key logos clear of it.</li>
+<li>Send a <strong>single-page PDF or JPEG in CMYK</strong>, built to the ordered size, and approve the free proof.</li>
+</ol>
+<p>If you are planning the rest of the booth at the same time, add the backdrop to the <a href="/blog/trade-show-booth-checklist">trade show booth checklist</a>. Events in Chicago can also see <a href="/step-and-repeat-backdrop-chicago">step and repeat backdrops in Chicago</a>.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>How should I lay out logos on a step and repeat backdrop?</strong> Space the logos evenly across the surface, stagger the rows so a person standing in the centre never blocks a whole column, keep logos large enough to stay readable once a photo is cropped, and keep the pattern away from the extreme edges where the frame wraps. The free proof shows the grid before it prints.</p>
+<p><strong>Can a step and repeat backdrop show more than one logo?</strong> Yes. We can repeat a single logo or alternate two logos or pieces of artwork across the surface.</p>
+<p><strong>How big should the logos be on a step and repeat?</strong> There is no published logo size. The balance described on our backdrops page is that logos that are too large leave only one or two in a cropped shot, while logos that are too small disappear at a distance. Check the size on the free proof.</p>
+<p><strong>What artwork file do you need for a step and repeat?</strong> A single-page JPEG or PDF, up to 300MB, in CMYK with spot colours converted, at 150 dpi or higher for raster art, built to the ordered size, with fonts outlined and with no bleed or crop marks.</p>
+<p><strong>Can I change the sponsor logos later?</strong> Yes. The large-format fabric graphic is replaceable and the frame is reusable, so a new sponsor list is a reprint rather than a new backdrop. You can order the graphic only if you already have a compatible frame.</p>
+<p><strong>How long does a step and repeat backdrop take to produce?</strong> Production is 6–8 business days after proof approval, or 2–3 business days on rush. Shipping is calculated separately and depends on the delivery address.</p>
+`
+  },
+  {
+    slug: 'single-sided-vs-double-sided-feather-flags',
+    faqs: [
+      { q: 'What is the difference between single-sided and double-sided feather flags?', a: 'A single-sided flag prints the front in full colour, and the reverse shows a mirrored print-through. A double-sided flag prints two separate faces with a blockout layer between them, so each side reads correctly.' },
+      { q: 'When should I choose a double-sided feather flag?', a: 'Choose double-sided at an entrance where people approach from both ways, on a roadside seen from both lanes, or when the flag carries text that must not read backwards.' },
+      { q: 'Is a single-sided feather flag blank on the back?', a: 'No. The reverse shows a mirrored print-through of the front design. Text on the back reads backwards.' },
+      { q: 'Can teardrop flags be printed double-sided?', a: 'Yes. The angled feather, convex feather and teardrop flags are all available with single- or double-sided printing in full-colour dye sublimation.' },
+      { q: 'Does single-sided or double-sided change the pole or base?', a: 'No. The hardware options are the same: the flexible pole kit and a base, or the graphic only. A spike base is included for grass; a cross base, metal plate or water bag suits hard floors or adds ballast.' },
+      { q: 'What artwork should I send for a feather flag?', a: 'A single-page JPEG or PDF, up to 300MB, in CMYK with spot colours converted, at 150 dpi or higher for raster art, built to the ordered size, with fonts outlined and with no bleed or crop marks. For double-sided flags, say which artwork goes on each face.' }
+    ],
+    title: 'Single-Sided vs Double-Sided Feather Flags: Which Print Option Do You Need?',
+    excerpt:
+      'Single-sided flags show a mirrored print-through on the back; double-sided flags print two faces with a blockout layer. How to choose for your site.',
+    tags: ['Buying Guide', 'Flags'],
+    seo: {
+      title: 'Single vs Double-Sided Feather Flags',
+      description:
+        'Single-sided feather flags show a mirrored print-through on the back; double-sided flags print two faces with a blockout layer. How to choose for your site.'
+    },
+    coverUrl: '/images/og/flags__feather_angled_flag_taco_vista_large_cross_base.jpg',
+    publishedAt: '2026-12-15T00:00:00.000Z',
+    updatedAt: '2026-12-15T00:00:00.000Z',
+    html: `
+<p><strong>A single-sided feather flag prints the front in full colour, and the back shows a mirrored print-through of that design. A double-sided feather flag prints two separate faces with a blockout layer between them, so each side reads correctly.</strong> Both are printed by full-colour dye sublimation on our <a href="/products/feather-angled-flag">angled feather flag</a>, <a href="/products/feather-convex-flag">convex feather flag</a> and <a href="/products/teardrop-flag">teardrop flag</a>.</p>
+<p>This guide covers only the sides choice. For heights, see the <a href="/blog/feather-flag-size-guide">feather flag size guide</a>. For choosing between the angled, convex and teardrop shapes, see <a href="/blog/feather-angled-vs-convex-vs-teardrop-flags">feather angled vs convex vs teardrop flags</a>.</p>
+<h2>Single-Sided vs Double-Sided Feather Flags at a Glance</h2>
+<table>
+<thead>
+<tr>
+<th>&nbsp;</th>
+<th>Single-sided</th>
+<th>Double-sided</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Front</td>
+<td>Printed in full colour</td>
+<td>Printed in full colour</td>
+</tr>
+<tr>
+<td>Back</td>
+<td>Mirrored print-through of the front design</td>
+<td>A second printed face that reads correctly</td>
+</tr>
+<tr>
+<td>Between the faces</td>
+<td>Not applicable</td>
+<td>A blockout layer</td>
+</tr>
+<tr>
+<td>Print method</td>
+<td>Full-colour dye sublimation</td>
+<td>Full-colour dye sublimation</td>
+</tr>
+<tr>
+<td>Suits</td>
+<td>Traffic that passes from one direction</td>
+<td>Entrances where people approach from both ways, or text that must not read backwards</td>
+</tr>
+</tbody>
+</table>
+<p>The descriptions are from the product FAQ and the <a href="/flags">flags</a> category page. We do not publish a weight difference, a wind difference or a lifespan difference between single-sided and double-sided flags, so do not choose between them on those grounds.</p>
+<h2>What a Single-Sided Feather Flag Looks Like from Behind</h2>
+<p>On a single-sided flag, the front is printed in full colour and the reverse shows a mirrored print-through. The <a href="/flags">flags</a> page says this is fine when traffic passes from one direction. A logo or a short word can still be recognisable from behind, but any text reads backwards.</p>
+<p>Single-sided can suit:</p>
+<ul>
+<li>a flag placed where people mostly see the front, such as a storefront or a booth edge facing the aisle</li>
+<li>a design made mostly of shapes, where a mirrored reverse is not a problem</li>
+<li>a site where the flag is only approached from one side</li>
+</ul>
+<h2>What a Double-Sided Feather Flag Adds</h2>
+<p>On a double-sided flag, two separate faces are printed with a blockout layer between them, so each side reads correctly. The <a href="/flags">flags</a> page says this is worth it at an entrance where people approach from both ways, or when the flag carries text that must not read backwards.</p>
+<p>Double-sided can suit:</p>
+<ul>
+<li>an event entrance or car park where people walk or drive past from both directions</li>
+<li>a roadside flag seen by traffic in both lanes</li>
+<li>a flag with a phone number, web address or short message that needs to read correctly from either side</li>
+</ul>
+<p>If the two faces should carry different artwork, say so when you order and confirm it on the proof. The product pages describe double-sided as two separate faces, but they do not publish a rule about whether the faces must match.</p>
+<h2>How to Choose</h2>
+<ol>
+<li><strong>Map the directions people approach from.</strong> One direction points to single-sided. Two directions points to double-sided.</li>
+<li><strong>Look at the text.</strong> If the flag carries words, a phone number or a web address, and people will see the back, double-sided keeps the text readable.</li>
+<li><strong>Check the site.</strong> Entrances, car parks and roadsides are often seen from both ways. A booth edge or a storefront may only need the front.</li>
+<li><strong>Choose the shape and height separately.</strong> Sides, shape and height are separate options. Heights and bases are covered in the <a href="/blog/feather-flag-size-guide">feather flag size guide</a>.</li>
+</ol>
+<p>The sides choice does not change the hardware. Flags can be ordered with the flexible pole kit and a base, or as the graphic only if you already have compatible hardware. A spike base is included for grass; a cross base, a metal plate or a water bag is the choice for pavement and hard floors.</p>
+<h2>Artwork for Single-Sided and Double-Sided Flags</h2>
+<p>The artwork FAQ on the flag product pages lists:</p>
+<ul>
+<li>JPEG or PDF, single page only, up to 300MB.</li>
+<li>CMYK. Convert Pantone and spot colours before sending.</li>
+<li>150 dpi for raster images, which is ample for large format.</li>
+<li>Build artwork to the ordered size. Scaled artwork is detected and fitted.</li>
+<li>No bleed and no crop marks.</li>
+<li>Convert live fonts to outlines.</li>
+</ul>
+<p>For a double-sided flag, make clear which artwork goes on which face, and check both faces on the free proof. The site-wide <a href="/artwork-guidelines">artwork guidelines</a> cover the same file rules. Every file is checked at no charge, and a free proof is sent before printing.</p>
+<p>Production is 6–8 business days standard after proof approval, or 2–3 business days on rush. That is production time, not delivery. Shipping is calculated separately at checkout. Flags ship across the United States and Canada.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>What is the difference between single-sided and double-sided feather flags?</strong> A single-sided flag prints the front in full colour, and the reverse shows a mirrored print-through. A double-sided flag prints two separate faces with a blockout layer between them, so each side reads correctly.</p>
+<p><strong>When should I choose a double-sided feather flag?</strong> Choose double-sided at an entrance where people approach from both ways, on a roadside seen from both lanes, or when the flag carries text that must not read backwards.</p>
+<p><strong>Is a single-sided feather flag blank on the back?</strong> No. The reverse shows a mirrored print-through of the front design. Text on the back reads backwards.</p>
+<p><strong>Can teardrop flags be printed double-sided?</strong> Yes. The angled feather, convex feather and teardrop flags are all available with single- or double-sided printing in full-colour dye sublimation.</p>
+<p><strong>Does single-sided or double-sided change the pole or base?</strong> No. The hardware options are the same: the flexible pole kit and a base, or the graphic only. A spike base is included for grass; a cross base, metal plate or water bag suits hard floors or adds ballast.</p>
+<p><strong>What artwork should I send for a feather flag?</strong> A single-page JPEG or PDF, up to 300MB, in CMYK with spot colours converted, at 150 dpi or higher for raster art, built to the ordered size, with fonts outlined and with no bleed or crop marks. For double-sided flags, say which artwork goes on each face.</p>
+`
+  },
+  {
+    slug: 'custom-lanyard-attachments-guide',
+    faqs: [
+      { q: 'What lanyard attachment options are available?', a: 'Swivel hook, bulldog clip, split ring or a cell phone loop. A breakaway safety clasp can be added to any of them. No badge holder or ID card is included.' },
+      { q: 'What is a breakaway lanyard clasp?', a: 'It is an optional safety clasp that can be added to any of the four attachments. It is worth considering for a staffed booth where a lanyard might catch on equipment, and it is only included where you add it to the order.' },
+      { q: 'Which lanyard attachment should I choose for a badge holder?', a: 'Our product page does not publish a chart that matches attachments to badge holders. Check how your holder or pass connects, and ask on the quote which attachment fits it. The choice is confirmed before printing.' },
+      { q: 'Does the attachment change the lanyard size?', a: 'No. Widths are 5/8 inch, 3/4 inch or 1 inch on a 36 inch standard loop, whichever attachment you choose. A longer or shorter drop can be confirmed on the proof if the badge holder needs it.' },
+      { q: 'What is the minimum order for custom lanyards?', a: '100 lanyards, and we print up to 10,000 in a single run.' },
+      { q: 'Do you ship custom lanyards to the United States and Canada?', a: 'Yes. Pricing is by quote, and production and delivery timing are confirmed with the quote.' }
+    ],
+    title: 'Custom Lanyard Attachments Guide: Swivel Hook, Bulldog Clip, Split Ring or Cell Phone Loop',
+    excerpt:
+      'Swivel hook, bulldog clip, split ring or cell phone loop, plus the optional breakaway clasp: how to match a lanyard attachment to your badge or pass.',
+    tags: ['Buying Guide', 'Marketing Essentials'],
+    seo: {
+      title: 'Custom Lanyard Attachments Guide',
+      description:
+        'Compare custom lanyard attachments: swivel hook, bulldog clip, split ring and cell phone loop, plus the optional breakaway clasp, and match one to your badge.'
+    },
+    coverUrl: '/images/marketing/custom-lanyards-printed.webp',
+    publishedAt: '2026-12-15T00:00:00.000Z',
+    updatedAt: '2026-12-15T00:00:00.000Z',
+    html: `
+<p><strong>Our <a href="/products/custom-lanyards">custom lanyards</a> are finished with one of four attachments: a swivel hook, a bulldog clip, a split ring or a cell phone loop. A breakaway safety clasp can be added to any of them.</strong> The attachment is what connects the lanyard to a badge, ID card or exhibitor pass, so it is worth choosing alongside the width, material and print.</p>
+<p>This guide covers attachments only. For widths, the 36 inch standard loop, materials and printing, see the <a href="/blog/custom-lanyard-size-guide">custom lanyard size guide</a>.</p>
+<h2>The Four Lanyard Attachments</h2>
+<table>
+<thead>
+<tr>
+<th>Attachment</th>
+<th>What it is on our product page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Swivel hook</td>
+<td>One of the four attachment styles offered</td>
+</tr>
+<tr>
+<td>Bulldog clip</td>
+<td>One of the four attachment styles offered</td>
+</tr>
+<tr>
+<td>Split ring</td>
+<td>One of the four attachment styles offered</td>
+</tr>
+<tr>
+<td>Cell phone loop</td>
+<td>One of the four attachment styles offered</td>
+</tr>
+</tbody>
+</table>
+<p>Our product page lists these four attachment styles but does not publish a description of how each one opens, closes or connects, or a recommendation that ties one attachment to a specific badge type. Choose the attachment that fits the badge holder, pass or item you plan to hang, and confirm it on the quote and the free proof. If you are not sure which attachment suits your badge, ask on the quote.</p>
+<h2>Matching the Attachment to What You Hang</h2>
+<p>The product page describes lanyards as what a badge, ID card or exhibitor pass hangs from, and lists booth staff and registered attendees as the people they are specified for. Before you choose an attachment, check:</p>
+<ol>
+<li><strong>What hangs from it.</strong> A badge holder, an ID card, an exhibitor pass, or something else.</li>
+<li><strong>How it connects.</strong> Look at the hole, slot or clip point on the holder or pass, and ask on the quote which attachment fits it.</li>
+<li><strong>How often it comes off.</strong> Staff badges worn all day and passes handed out at registration may be used differently.</li>
+<li><strong>Whether it might catch.</strong> If the lanyard could catch on equipment, consider the breakaway clasp.</li>
+</ol>
+<p>We do not publish a compatibility chart for badge holders, so confirm the fit on the quote rather than assuming one attachment fits every holder.</p>
+<h2>The Optional Breakaway Safety Clasp</h2>
+<p>A breakaway safety clasp can be added to any of the four attachments. The product page says it is worth considering for a staffed booth where a lanyard might catch on equipment. The clasp is only included where you add it to the order.</p>
+<h2>Attachments and the Rest of the Lanyard Spec</h2>
+<p>The attachment does not change the other published choices:</p>
+<ul>
+<li><strong>Widths:</strong> 5/8 inch, 3/4 inch or 1 inch, on a 36 inch standard loop. A longer or shorter drop can be confirmed on the proof if the badge holder needs it.</li>
+<li><strong>Materials:</strong> polyester or nylon for a clean one- or two-colour imprint, woven or tubular for a heavier feel, or full-colour dye sublimation for artwork with gradients or photography.</li>
+<li><strong>Sides:</strong> one side, or both. A double-sided imprint repeats the design, or a second message, along the length so it still reads when the lanyard twists.</li>
+<li><strong>Quantities:</strong> 100 to 10,000.</li>
+</ul>
+<p>Lanyards ship printed and finished with the attachment you choose. A badge holder or ID card is not included. Pricing is by quote, and production and delivery timing are confirmed with the quote.</p>
+<h2>Artwork and the Proof</h2>
+<p>Send a print-ready vector file (AI, EPS or PDF) with fonts outlined. Dye-sublimated full-colour artwork can be supplied as high-resolution CMYK art instead. Every file is checked at no charge, and a free proof is sent before printing. Put the attachment, and whether you want the breakaway clasp, on the quote so the order is finished the way you expect.</p>
+<p>Lanyards ship across the United States and Canada.</p>
+<h2>Ordering Lanyards for a Trade Show</h2>
+<p>For a show, lanyards are often ordered alongside the booth kit. The product page notes that ordering them with a canopy or a backdrop is how booth staff match the branding behind them. Add them to the <a href="/blog/trade-show-booth-checklist">trade show booth checklist</a> with the other items handed out at registration, such as <a href="/products/business-cards-16pt-matte">business cards</a> or <a href="/products/silicone-wristbands">silicone wristbands</a>. Other event print is listed on <a href="/marketing-essentials">marketing essentials</a>.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>What lanyard attachment options are available?</strong> Swivel hook, bulldog clip, split ring or a cell phone loop. A breakaway safety clasp can be added to any of them. No badge holder or ID card is included.</p>
+<p><strong>What is a breakaway lanyard clasp?</strong> It is an optional safety clasp that can be added to any of the four attachments. It is worth considering for a staffed booth where a lanyard might catch on equipment, and it is only included where you add it to the order.</p>
+<p><strong>Which lanyard attachment should I choose for a badge holder?</strong> Our product page does not publish a chart that matches attachments to badge holders. Check how your holder or pass connects, and ask on the quote which attachment fits it. The choice is confirmed before printing.</p>
+<p><strong>Does the attachment change the lanyard size?</strong> No. Widths are 5/8 inch, 3/4 inch or 1 inch on a 36 inch standard loop, whichever attachment you choose. A longer or shorter drop can be confirmed on the proof if the badge holder needs it.</p>
+<p><strong>What is the minimum order for custom lanyards?</strong> 100 lanyards, and we print up to 10,000 in a single run.</p>
+<p><strong>Do you ship custom lanyards to the United States and Canada?</strong> Yes. Pricing is by quote, and production and delivery timing are confirmed with the quote.</p>
+`
   }
 ];
 
