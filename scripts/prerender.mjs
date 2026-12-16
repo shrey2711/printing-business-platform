@@ -1180,6 +1180,32 @@ for (const lp of LANDING_PAGES) {
             { '@type': 'Country', name: 'United States' },
             { '@type': 'Country', name: 'Canada' }
           ]
+        },
+        // These URLs are category/landing pages. Ahrefs calls /tension-fabric-displays
+        // a product page missing Product schema. A Product/Offer here would need a
+        // price, and several of these displays are quoted with no list price, so
+        // the page is a CollectionPage of the real products it links, with no Offer.
+        {
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          '@id': `${ORIGIN}/${lp.slug}#collection`,
+          url: `${ORIGIN}/${lp.slug}`,
+          name: lp.h1,
+          description: lp.description,
+          isPartOf: { '@id': `${ORIGIN}/#website` },
+          ...(lpProducts.length
+            ? {
+                mainEntity: {
+                  '@type': 'ItemList',
+                  itemListElement: lpProducts.map((p, i) => ({
+                    '@type': 'ListItem',
+                    position: i + 1,
+                    url: `${ORIGIN}/products/${p.slug}`,
+                    name: p.name
+                  }))
+                }
+              }
+            : {})
         }
       ]
     });
