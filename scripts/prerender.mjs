@@ -44,6 +44,7 @@ import {
   TENT_RULES, TENT_CHECKLIST, TENT_RULES_FAQ
 } from '../src/data/tentRules.js';
 import { guidesForCategory, productsForGuide, CITY_BOOTH_GUIDES } from '../src/data/internalLinks.js';
+import { relatedPostsFor } from '../src/lib/relatedPosts.js';
 import { contextLinksFor } from '../src/data/contextualLinks.js';
 import { productPolicyNote } from '../src/data/warranty.js';
 import { offerMerchantPolicy } from './lib/offerPolicy.mjs';
@@ -1998,17 +1999,16 @@ for (const p of posts) {
     const faqHtml = Array.isArray(p.faqs) && p.faqs.length
       ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`
       : '';
-    // Phase 4 internal linking: 4 related products + up to 3 related articles
-    // (by shared tag), with descriptive anchor text.
+    // Topic-matched related products and articles. Size guides pin other
+    // size guides (sign and print guides link to each other) instead of the
+    // three newest posts that share the generic "Buying Guide" tag.
     const relProducts = productsForGuide(p.slug)
       .map((slug) => productList.find((x) => x.slug === slug))
       .filter(Boolean);
     const relProductsHtml = relProducts.length
       ? `<h2>Related products</h2><ul>${relProducts.map((x) => `<li><a href="/products/${x.slug}">${esc(x.name)}</a></li>`).join('')}</ul>`
       : '';
-    const relArticles = posts
-      .filter((o) => o.slug !== p.slug && !o.canonical && Array.isArray(o.tags) && Array.isArray(p.tags) && o.tags.some((t) => p.tags.includes(t)))
-      .slice(0, 3);
+    const relArticles = relatedPostsFor(p, posts);
     const relArticlesHtml = relArticles.length
       ? `<h2>Related articles</h2><ul>${relArticles.map((o) => `<li><a href="/blog/${o.slug}">${esc(o.title)}</a></li>`).join('')}</ul>`
       : '';
@@ -2048,7 +2048,11 @@ for (const p of posts) {
         : [])
     ];
     return render({
-      seed: { kind: 'post', slug: p.slug, data: p },
+      seed: {
+        kind: 'post',
+        slug: p.slug,
+        data: { ...p, related: relArticles.map((o) => ({ slug: o.slug, title: o.title })) }
+      },
       path: `/blog/${p.slug}`,
       title: `${p.seo?.title || p.title} | ${BRAND}`,
       description: p.seo?.description || p.excerpt,
