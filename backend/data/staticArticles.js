@@ -1234,7 +1234,7 @@ export const STATIC_ARTICLES = [
 
 <h2>Start with one focal point (the three-second rule)</h2>
 <p>The most common booth mistake is competing messages: a logo here, a tagline there, product shots everywhere, and nothing the eye can lock onto. Instead, choose <strong>one</strong> dominant element — usually a large backdrop with your name and a single clear value proposition — and let everything else support it. Ask a colleague to glance at a mock-up for three seconds and tell you what you do. If they can, your focal point works; if they hesitate, simplify.</p>
-<p>A <a href="/backdrops">step &amp; repeat or fabric backdrop</a> is the natural home for this focal message because it sits at head height behind the booth and fills the sightline from the aisle. Keep the headline short, high-contrast and large enough to read from across the walkway.</p>
+<p>A <a href="/backdrops">step &amp; repeat or fabric backdrop</a> is the natural home for this focal message because it sits at head height behind the booth and fills the sightline from the aisle. Keep the headline short, high-contrast and large enough to read from across the walkway. When that wall has to pack down for the next show, a <a href="/pop-up-displays">pop-up display</a> is the portable backwall.</p>
 
 <h2>Plan layout and traffic flow</h2>
 <p>People avoid booths that feel like a trap. An open, welcoming footprint — with a clear way in and room to stand without blocking the aisle — consistently outdraws a booth walled off behind a table. A few layout principles:</p>

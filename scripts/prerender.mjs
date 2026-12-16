@@ -26,7 +26,7 @@ import {
   BOOTH_USE_CASES, BOOTH_FAQS, BOOTH_COMPONENT_SLUGS
 } from '../src/data/boothPackages.js';
 import { LOCAL_CATEGORIES, SEO_CITIES, cityDisplaysTitle, cityCatTitle, cityCatDescription, cityBreadcrumb, cityWithAbbr, cityVenueName, cityVenueWithAbbr } from '../src/data/citySeo.js';
-import { PRODUCTS_GUIDE } from '../src/data/productsGuide.js';
+import { PRODUCTS_GUIDE, QUOTED_DISPLAY_CARDS } from '../src/data/productsGuide.js';
 import { cityPagePlan } from '../src/data/cityPagePlan.js';
 import { removedLocationRedirects, isStateLive, isCategoryCityLive } from '../src/data/removedLocations.js';
 import { GONE_LOCATION_PATHS, isGonePath } from '../src/data/goneLocations.js';
@@ -111,6 +111,9 @@ const NAV = `<nav aria-label="Primary">
   <a href="/">Home</a>
   <a href="/products">All Products</a>
   <a href="/trade-show-displays">Trade Show Displays</a>
+  <a href="/seg-displays">SEG Displays</a>
+  <a href="/tension-fabric-displays">Tension Fabric Displays</a>
+  <a href="/pop-up-displays">Pop-Up Displays</a>
   <a href="/custom-canopies">Custom Canopies</a>
   <a href="/banner-stands">Banner Stands</a>
   <a href="/backdrops">Backdrops</a>
@@ -129,6 +132,10 @@ const NAV = `<nav aria-label="Primary">
 // Crawlable trust/company links on every prerendered page — mirrors the site
 // footer so search engines see identifiable business information everywhere.
 const FOOTER = `<nav aria-label="Company">
+  <a href="/trade-show-displays">Trade Show Displays</a>
+  <a href="/seg-displays">SEG Displays</a>
+  <a href="/tension-fabric-displays">Tension Fabric Displays</a>
+  <a href="/pop-up-displays">Pop-Up Displays</a>
   <a href="/about">About Apex Trade Show</a>
   <a href="/artwork-guidelines">Artwork Guidelines</a>
   <a href="/shipping">Shipping</a>
@@ -638,6 +645,7 @@ routes.push(() => {
     category.</p>
     <h2>Which range do you need?</h2>
     ${PRODUCTS_GUIDE.map(([h, t]) => `<h3>${esc(h)}</h3><p>${esc(t)}</p>`).join('')}
+    <ul>${QUOTED_DISPLAY_CARDS.map((card) => `<li><a href="${esc(card.to)}">${esc(card.title)}</a> — ${esc(card.text)}</li>`).join('')}</ul>
     ${contextLinksHtml('/products')}
     <h2>Shop by category</h2>
     <ul>${CATEGORY_PAGES.map((cp) => `<li><a href="/${cp.slug}">${esc(cp.h1)}</a></li>`).join('')}</ul>
