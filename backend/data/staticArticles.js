@@ -2576,7 +2576,7 @@ export const STATIC_ARTICLES = [
     seo: {
       title: 'Table Runner Logo Placement Guide',
       description:
-        'Design a custom table runner: place your logo once at the front, repeat it along the length, or print edge to edge. Artwork, proof, and pairing with a table cover.'
+        'Design a custom table runner: place a logo once at the front, repeat it along the length, or print edge to edge. Artwork, proof, and pairing with a table cover.'
     },
     coverUrl: '/images/table-covers/custom-table-runner-trade-show.webp',
     publishedAt: '2026-12-02T00:00:00.000Z',
