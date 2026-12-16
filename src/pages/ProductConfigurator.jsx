@@ -692,7 +692,8 @@ export default function ProductConfigurator({ slug: slugProp, embedded = false }
                 {isQuoteOnly ? 'Request a Custom Quote' : 'Request a Quote'}
               </button>
               <p className="panel-foot">
-                Upload your artwork on the quote form, or send it later — no finished artwork needed to get pricing.
+                Upload your artwork on the quote form, or send it later — no finished artwork needed to get pricing.{' '}
+                <Link to="/free-artwork-proof">How the free artwork proof works</Link>.
               </p>
             </>
           ) : (
@@ -777,7 +778,8 @@ export default function ProductConfigurator({ slug: slugProp, embedded = false }
             </p>
           )}
           <p className="panel-foot">
-            We send a free artwork proof for your approval before anything goes to production.
+            We send a free artwork proof for your approval before anything goes to production.{' '}
+            <Link to="/free-artwork-proof">How the free artwork proof works</Link>.
           </p>
           </>
           )}

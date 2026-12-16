@@ -143,7 +143,7 @@ export default function QuotePage() {
       <section className="quote-card card">
         <span className="eyebrow">Request an order or custom quote</span>
         <h1>Tell us about your print job</h1>
-        <p>Confirm your details and upload artwork. We'll send a proof and final pricing before anything prints.</p>
+        <p>Confirm your details and upload artwork. We'll send a proof and final pricing before anything prints. <Link to="/free-artwork-proof">How the free artwork proof works</Link>.</p>
 
         {prefill.estimatedPrice ? (
           <div className="prefill-banner">

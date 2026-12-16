@@ -67,6 +67,7 @@ export default function ResourcesPage() {
       ))}
 
       <section className="resource-cta">
+        <p>Every order includes a free artwork proof, and nothing prints until you approve it in writing. <Link to="/free-artwork-proof">How the free artwork proof works</Link>.</p>
         <p>Ready to build your booth? <Link to="/products">Shop all trade show displays</Link> or <Link to="/quote">request a quote</Link>.</p>
       </section>
     </main>
