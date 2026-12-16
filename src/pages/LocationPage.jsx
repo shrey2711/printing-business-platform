@@ -8,6 +8,7 @@ import {
   PRIORITY_STATES, INDEXED_STATES, stateContent, ORDERING_STEPS, LOCAL_FACTS, BUYING_GUIDE_NOTE, STATE_OUTDOOR, STATE_LOCAL_BUYING, distinctIntro,
   SIZE_COMPARISON, OUTDOOR_CONSIDERATIONS, ARTWORK_NOTES, STATE_FAQS
 } from '../data/stateContent';
+import { STATE_REGION_LINKS } from '../data/stateRegionLinks';
 import ProductCard from '../components/ProductCard';
 import useDocumentMeta from '../hooks/useDocumentMeta';
 import { stateRobots } from '../data/indexability';
@@ -161,6 +162,16 @@ export default function LocationPage() {
           </p>
         )}
       </section>
+
+      {STATE_REGION_LINKS[state.slug] && (
+        <nav aria-label="Other regions">
+          <p>
+            {STATE_REGION_LINKS[state.slug].map((part, i) => (
+              typeof part === 'string' ? <span key={i}>{part}</span> : <Link key={part.to} to={part.to}>{part.label}</Link>
+            ))}
+          </p>
+        </nav>
+      )}
 
       {seoInState.length > 0 && (
         <section className="section-block-bare">

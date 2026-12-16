@@ -48,6 +48,7 @@ import { contextLinksFor } from '../src/data/contextualLinks.js';
 import { productPolicyNote } from '../src/data/warranty.js';
 import { offerMerchantPolicy } from './lib/offerPolicy.mjs';
 import { CONTENT_DATES, formatIsoDate } from '../src/data/contentDates.js';
+import { STATE_REGION_LINKS } from '../src/data/stateRegionLinks.js';
 import { loadPublishedPosts, loadContentMap, loadSeoMap, loadRedirects, loadPricingOverrides, loadApprovedReviews, cmsLoad } from './buildData.mjs';
 import {
   postsForBlogIndex,
@@ -117,6 +118,15 @@ function articleMetaHtml(path) {
   const dates = CONTENT_DATES[path];
   if (!dates) return '';
   return `<p class="article-meta">Published <time datetime="${dates.published}">${esc(formatIsoDate(dates.published))}</time>. Updated <time datetime="${dates.modified}">${esc(formatIsoDate(dates.modified))}</time>.</p>`;
+}
+
+function regionNavHtml(slug) {
+  const parts = STATE_REGION_LINKS[slug];
+  if (!parts) return '';
+  const inner = parts.map((part) => (
+    typeof part === 'string' ? esc(part) : `<a href="${part.to}">${esc(part.label)}</a>`
+  )).join('');
+  return `<nav aria-label="Other regions"><p>${inner}</p></nav>`;
 }
 
 // A guide paragraph is either a plain string or a list of strings and
@@ -1804,6 +1814,7 @@ for (const s of territories) {
       <h1>Custom Printed Canopy Tents in ${esc(s.name)}</h1>
       ${richBody}
       ${stateBuyHtml}
+      ${regionNavHtml(s.slug)}
       ${seoCitiesHtml}
       <h2>Cities we serve in ${esc(s.name)}</h2><ul>${cityLinks}</ul>`;
     return render({
