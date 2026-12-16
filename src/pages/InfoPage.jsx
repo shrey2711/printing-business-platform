@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { getPage } from '../data/pages';
+import { CONTENT_DATES, formatIsoDate } from '../data/contentDates';
 import useDocumentMeta from '../hooks/useDocumentMeta';
 
 // Renders a static trust/info page (About, Artwork Guidelines, Shipping,
@@ -22,6 +23,12 @@ export default function InfoPage({ slug }) {
     <main className="page info-page">
       <nav className="crumbs"><Link to="/">Home</Link> / <span>{page.nav}</span></nav>
       <h1>{page.title}</h1>
+      {CONTENT_DATES[`/${slug}`] && (
+        <p className="article-meta">
+          Published <time dateTime={CONTENT_DATES[`/${slug}`].published}>{formatIsoDate(CONTENT_DATES[`/${slug}`].published)}</time>.
+          {' '}Updated <time dateTime={CONTENT_DATES[`/${slug}`].modified}>{formatIsoDate(CONTENT_DATES[`/${slug}`].modified)}</time>.
+        </p>
+      )}
       {page.blocks.map((b, i) => (
         <div key={i} className="info-block">
           {b.h && <h2>{b.h}</h2>}

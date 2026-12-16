@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { SIZES, getSize } from '../data/canopy';
+import { CONTENT_DATES, formatIsoDate } from '../data/contentDates';
 import { splitRich } from '../data/solutions';
 import TentPhoto from '../components/TentPhoto';
 import useDocumentMeta from '../hooks/useDocumentMeta';
@@ -44,6 +45,12 @@ export default function SizePage() {
         <div>
           <span className="eyebrow">{size.slug} size guide</span>
           <h1>{g.title}</h1>
+          {CONTENT_DATES[`/sizes/${size.slug}`] && (
+            <p className="article-meta">
+              Published <time dateTime={CONTENT_DATES[`/sizes/${size.slug}`].published}>{formatIsoDate(CONTENT_DATES[`/sizes/${size.slug}`].published)}</time>.
+              {' '}Updated <time dateTime={CONTENT_DATES[`/sizes/${size.slug}`].modified}>{formatIsoDate(CONTENT_DATES[`/sizes/${size.slug}`].modified)}</time>.
+            </p>
+          )}
           <p className="lead">{size.blurb}</p>
           {g.lead ? <p><Rich text={g.lead} /></p> : (
             <p>This guide covers the {size.slug} canopy tent&apos;s dimensions, how many tables and people it fits, booth layout ideas and what it is best used for — so you can pick the right size before you configure and buy.</p>

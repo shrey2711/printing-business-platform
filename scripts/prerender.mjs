@@ -47,6 +47,7 @@ import { guidesForCategory, productsForGuide, CITY_BOOTH_GUIDES } from '../src/d
 import { contextLinksFor } from '../src/data/contextualLinks.js';
 import { productPolicyNote } from '../src/data/warranty.js';
 import { offerMerchantPolicy } from './lib/offerPolicy.mjs';
+import { CONTENT_DATES, formatIsoDate } from '../src/data/contentDates.js';
 import { loadPublishedPosts, loadContentMap, loadSeoMap, loadRedirects, loadPricingOverrides, loadApprovedReviews, cmsLoad } from './buildData.mjs';
 import {
   postsForBlogIndex,
@@ -70,10 +71,53 @@ const PUBLIC_DIR = join(__dirname, '..', 'public');
 const ORIGIN = brand.origin;
 const BRAND = brand.name;
 
+// Article dates must stay the sitemap's content lastmod, not a hand-typed copy
+// that drifts the next time sitemap-lastmod.json is regenerated.
+{
+  const manifest = JSON.parse(readFileSync(join(__dirname, 'data', 'sitemap-lastmod.json'), 'utf8'));
+  for (const [path, dates] of Object.entries(CONTENT_DATES)) {
+    const lm = manifest.urls?.[path]?.lastmod;
+    if (lm !== dates.modified || !dates.published || dates.published > dates.modified) {
+      console.error(`contentDates ${path}: published ${dates.published}, modified ${dates.modified}, sitemap lastmod ${lm}`);
+      process.exit(1);
+    }
+  }
+}
+
 const template = readFileSync(join(DIST, 'index.html'), 'utf8');
 
 const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Article JSON-LD for the informational pages Ahrefs classed as articles
+// (artwork guidelines and the three canopy size guides). Dates come from
+// CONTENT_DATES. The author is the brand, which is the name on the page.
+function articleJsonLd({ path, headline, description, image }) {
+  const dates = CONTENT_DATES[path];
+  if (!dates) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    description,
+    ...(image ? { image } : {}),
+    datePublished: dates.published,
+    dateModified: dates.modified,
+    author: { '@type': 'Organization', name: BRAND },
+    publisher: {
+      '@type': 'Organization',
+      name: BRAND,
+      logo: { '@type': 'ImageObject', url: `${ORIGIN}/images/logo.png` }
+    },
+    mainEntityOfPage: `${ORIGIN}${path}`
+  };
+}
+
+function articleMetaHtml(path) {
+  const dates = CONTENT_DATES[path];
+  if (!dates) return '';
+  return `<p class="article-meta">Published <time datetime="${dates.published}">${esc(formatIsoDate(dates.published))}</time>. Updated <time datetime="${dates.modified}">${esc(formatIsoDate(dates.modified))}</time>.</p>`;
+}
 
 // A guide paragraph is either a plain string or a list of strings and
 // { to, label } links, so a sentence can point at a related page without
@@ -1174,6 +1218,7 @@ for (const size of SIZES) {
     const body = `
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/custom-canopies">Custom Canopies</a> / <span>${esc(size.slug)} Size Guide</span></nav>
       <h1>${esc(g.title)}</h1>
+      ${articleMetaHtml(`/sizes/${size.slug}`)}
       <p>${g.lead ? `${esc(size.blurb)} ${lead}` : lead}</p>
       ${extras}
       <h2>Dimensions &amp; footprint</h2>
@@ -1199,15 +1244,23 @@ for (const size of SIZES) {
       image: `${ORIGIN}/images/tents/${size.slug}-1wall.webp`,
       imageAlt: `${size.label} custom printed canopy tent — ${BRAND}`,
       body,
-      jsonLd: {
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
-          { '@type': 'ListItem', position: 2, name: 'Custom Canopies', item: `${ORIGIN}/custom-canopies` },
-          { '@type': 'ListItem', position: 3, name: `${size.slug} Size Guide`, item: `${ORIGIN}/sizes/${size.slug}` }
-        ]
-      }
+      jsonLd: [
+        articleJsonLd({
+          path: `/sizes/${size.slug}`,
+          headline: g.title,
+          description: g.metaDescription,
+          image: `${ORIGIN}/images/tents/${size.slug}-1wall.webp`
+        }),
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
+            { '@type': 'ListItem', position: 2, name: 'Custom Canopies', item: `${ORIGIN}/custom-canopies` },
+            { '@type': 'ListItem', position: 3, name: `${size.slug} Size Guide`, item: `${ORIGIN}/sizes/${size.slug}` }
+          ]
+        }
+      ]
     });
   });
 }
@@ -1822,7 +1875,29 @@ for (const page of PAGES) {
       // carry real terms — linked and reachable, but not indexed thin.
       robots: page.stub ? 'noindex, follow' : undefined,
       body: `<nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>${esc(page.nav)}</span></nav>
-        <h1>${esc(page.title)}</h1>${blocks}`
+        <h1>${esc(page.title)}</h1>${articleMetaHtml(`/${page.slug}`)}${blocks}`,
+      ...(CONTENT_DATES[`/${page.slug}`]
+        ? {
+            jsonLd: [
+              articleJsonLd({
+                path: `/${page.slug}`,
+                headline: page.title,
+                description: page.description,
+                image: existsSync(join(PUBLIC_DIR, 'images/og-apex-trade-show.jpg'))
+                  ? `${ORIGIN}/images/og-apex-trade-show.jpg`
+                  : undefined
+              }),
+              {
+                '@context': 'https://schema.org',
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
+                  { '@type': 'ListItem', position: 2, name: page.nav, item: `${ORIGIN}/${page.slug}` }
+                ]
+              }
+            ]
+          }
+        : {})
     });
   });
 }
