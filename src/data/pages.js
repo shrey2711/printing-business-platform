@@ -162,7 +162,7 @@ export const PAGES = [
     nav: 'Returns',
     title: 'Returns, Reprints & Reships',
     description:
-      'Report transit damage within 3 days for a reship. Print defects get a free reprint for 1 year. How Apex handles problems with a custom printed order; no refunds.',
+      'Report transit damage within 3 days for a reship. Print defects get a free reprint for 1 year. Apex handles problems with a custom printed order; no refunds.',
     blocks: [
       { p: 'We want your order to arrive right. Because every item is custom printed to order from a proof you approve, returns work differently than they would for a stock item — there is nothing generic to resend. If something is wrong, we fix it by reshipping or reprinting. We do not offer refunds.' },
       { h: 'After you approve your proof', p: 'Your order goes into production the moment you approve your proof. From that point the order cannot be canceled, and it is not refundable — production has already started on a one-off, made-for-you item.' },
