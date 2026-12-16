@@ -10,3 +10,13 @@ export const PRODUCTS_GUIDE = [
   ['SEG modular kits', 'Illuminated fabric booth frames for larger floor spaces, quoted to your layout. Kit A, B and C differ in which side and overhead panels they include.'],
   ['Signs, print & letters', 'Rigid signs, marketing print and channel letters are quoted per order — send the size and quantity and we return pricing and a proof.']
 ];
+
+// Quoted display types surfaced as cards on /products. Copy is the description
+// already published on the landing page (no new specs or prices).
+export const QUOTED_DISPLAY_CARDS = [
+  {
+    to: '/pop-up-displays',
+    title: 'Pop-Up Displays',
+    text: 'A portable backwall: an accordion-style frame that expands into a straight or curved wall and packs into a wheeled case. Quoted per order.'
+  }
+];

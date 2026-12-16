@@ -83,6 +83,15 @@ const shopMenu = [
     ]
   },
   {
+    label: 'Trade Show Displays',
+    to: '/trade-show-displays',
+    items: [
+      { label: 'SEG Displays', to: '/seg-displays' },
+      { label: 'Tension Fabric Displays', to: '/tension-fabric-displays' },
+      { label: 'Pop-Up Displays', to: '/pop-up-displays' }
+    ]
+  },
+  {
     label: 'Table Covers',
     to: '/table-covers',
     items: [

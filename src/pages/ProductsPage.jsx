@@ -6,7 +6,7 @@ import CategorySidebar from '../components/CategorySidebar';
 import ProductCard from '../components/ProductCard';
 import AccessoriesSection from '../components/AccessoriesSection';
 import useDocumentMeta from '../hooks/useDocumentMeta';
-import { PRODUCTS_GUIDE } from '../data/productsGuide';
+import { PRODUCTS_GUIDE, QUOTED_DISPLAY_CARDS } from '../data/productsGuide';
 import ContextLinks from '../components/ContextLinks';
 
 // Vary the wall configuration per tent so cards don't look identical.
@@ -111,6 +111,16 @@ export default function ProductsPage() {
         <section className="section-block">
           <h2>Which range do you need?</h2>
           {PRODUCTS_GUIDE.map(([h, t]) => (<div key={h}><h3>{h}</h3><p>{t}</p></div>))}
+          <div className="cat-cards">
+            {QUOTED_DISPLAY_CARDS.map((card) => (
+              <Link className="cat-card" to={card.to} key={card.to}>
+                <div className="cat-card-body">
+                  <strong>{card.title}</strong>
+                  <span>{card.text}</span>
+                </div>
+              </Link>
+            ))}
+          </div>
           <ContextLinks path="/products" />
         </section>
 

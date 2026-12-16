@@ -152,6 +152,11 @@ export const CONTEXT_LINKS = {
       ' is the printed repeating-logo graphic on its frame. For a single aisle graphic instead of a wall, ',
       { to: '/banner-stands', label: 'banner stands' },
       ' roll into a base.'
+    ],
+    [
+      'For a portable backwall, a ',
+      { to: '/pop-up-displays', label: 'pop-up display' },
+      ' is an accordion-style frame that expands into a straight or curved wall and packs into a wheeled case.'
     ]
   ],
   '/flags': [

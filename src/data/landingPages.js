@@ -143,6 +143,7 @@ export const LANDING_PAGES = [
       { q: 'What are the benefits of a fabric pop up display?', a: 'The kits on this page use SEG fabric graphics: dye-sublimated, flame-retardant 200g backlit fabric with a silicone edge that presses into the frame. The graphic is replaceable, and the kits include integrated LED lighting, so the fabric is backlit rather than lit only by the hall.' }
     ],
     related: [
+      { label: 'Pop up display size guide', to: '/blog/pop-up-display-size-guide' },
       { label: 'Tension Fabric Displays', to: '/tension-fabric-displays' },
       { label: 'SEG Displays', to: '/seg-displays' },
       { label: 'All Trade Show Displays', to: '/trade-show-displays' }
