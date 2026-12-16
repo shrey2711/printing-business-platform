@@ -178,6 +178,32 @@ check('retired location URLs still 301 (unchanged by the removal)', () => {
   return null;
 });
 
+// DEV-15: these five used to 301 onto a URL that answers 410. Each is now one
+// hop to a live state page, and that state page is served (not redirected).
+check('canopy city URLs 301 once to the live state page', () => {
+  const hops = [
+    ['/trade-show-canopies/atlanta', '/locations/georgia'],
+    ['/trade-show-canopies/dallas', '/locations/texas'],
+    ['/trade-show-canopies/las-vegas', '/locations/nevada'],
+    ['/trade-show-canopies/orlando', '/locations/florida'],
+    ['/locations/texas/dallas', '/locations/texas']
+  ];
+  const problems = [];
+  for (const [source, dest] of hops) {
+    const res = call(source);
+    if (!res || res.status !== 301) {
+      problems.push(`${source} returned ${res && res.status}`);
+      continue;
+    }
+    let loc;
+    try { loc = new URL(res.headers.get('location') || ''); } catch { problems.push(`${source} bad Location`); continue; }
+    if (loc.pathname !== dest) problems.push(`${source} -> ${loc.pathname}, expected ${dest}`);
+    const next = call(dest);
+    if (next !== undefined) problems.push(`${dest} answered ${next.status} after the 301`);
+  }
+  return problems.length ? problems.join('; ') : null;
+});
+
 // --- /products?category=<id> → the category's landing page -----------------
 // Only the exact path with that single parameter. Everything else still
 // serves /products (canonical stays /products; robots rules are unchanged).

@@ -734,7 +734,7 @@ export const locationRedirects = [
   },
   {
     "source": "/locations/texas/dallas",
-    "destination": "/trade-show-displays/dallas"
+    "destination": "/locations/texas"
   },
   {
     "source": "/locations/texas/austin",
@@ -1062,11 +1062,11 @@ export const locationRedirects = [
   },
   {
     "source": "/trade-show-canopies/las-vegas",
-    "destination": "/custom-canopy-tents-las-vegas"
+    "destination": "/locations/nevada"
   },
   {
     "source": "/trade-show-canopies/orlando",
-    "destination": "/custom-canopy-tents-orlando"
+    "destination": "/locations/florida"
   },
   {
     "source": "/trade-show-canopies/chicago",
@@ -1074,11 +1074,11 @@ export const locationRedirects = [
   },
   {
     "source": "/trade-show-canopies/atlanta",
-    "destination": "/custom-canopy-tents-atlanta"
+    "destination": "/locations/georgia"
   },
   {
     "source": "/trade-show-canopies/dallas",
-    "destination": "/custom-canopy-tents-dallas"
+    "destination": "/locations/texas"
   },
   {
     "source": "/trade-show-canopies/los-angeles",

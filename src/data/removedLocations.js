@@ -80,6 +80,15 @@ export function removedLocationRedirects() {
       });
     }
   }
+  // Five sources whose previous target now returns 410. Live state pages only.
+  const retarget = {
+    '/trade-show-canopies/atlanta': '/locations/georgia',
+    '/trade-show-canopies/dallas': '/locations/texas',
+    '/trade-show-canopies/las-vegas': '/locations/nevada',
+    '/trade-show-canopies/orlando': '/locations/florida',
+    '/locations/texas/dallas': '/locations/texas'
+  };
+  for (const row of out) if (retarget[row.source]) row.destination = retarget[row.source];
   cache = out;
   return out;
 }
