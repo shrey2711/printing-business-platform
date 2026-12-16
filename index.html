@@ -64,7 +64,9 @@
     <!-- Site-wide structured data. Single organization node typed OnlineStore
          (online-only — no physical storefront, so not `Store`/LocalBusiness).
          OnlineStore is a subtype of Organization, so it also carries the brand
-         org signals + logo — no separate, duplicate Organization node. -->
+         org signals + logo — no separate, duplicate Organization node.
+         priceRange is omitted: schema.org defines it on LocalBusiness only, and
+         "$$" is not a price this catalog publishes. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -87,7 +89,6 @@
         "areaServed": ["US", "CA"],
         "availableLanguage": "en"
       },
-      "priceRange": "$$",
       "knowsAbout": [
         "custom printed canopy tents",
         "retractable banner stands",
