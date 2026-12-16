@@ -1,6 +1,6 @@
 // Internal-linking map (Phase 4). Powers crawlable, descriptive cross-links:
 //   - each product page -> 3 relevant guides
-//   - each guide -> 4 relevant products (+ related articles by shared tag)
+//   - each guide -> 4 relevant products (+ topic-matched related articles)
 // Anchor text is always the real product/article title (never "click here").
 // Shared by scripts/prerender.mjs (SSR) and the client pages.
 
