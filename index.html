@@ -61,16 +61,17 @@
     <meta name="twitter:title" content="Apex Trade Show — Complete Trade Show Displays" />
     <meta name="twitter:description" content="Canopy tents, banner stands, backdrops, table covers and event branding — one supplier, free artwork proof." />
 
-    <!-- Site-wide structured data. Single organization node typed OnlineStore
-         (online-only — no physical storefront, so not `Store`/LocalBusiness).
-         OnlineStore is a subtype of Organization, so it also carries the brand
-         org signals + logo — no separate, duplicate Organization node.
+    <!-- Site-wide structured data. One node, typed Organization and OnlineStore
+         (online-only — no physical storefront, so not Store or LocalBusiness).
+         Organization is explicit so a checker that does not walk subtypes still
+         sees name, url, logo and contactPoint. sameAs is omitted: the repo and
+         the site have no social profile URLs.
          priceRange is omitted: schema.org defines it on LocalBusiness only, and
          "$$" is not a price this catalog publishes. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "OnlineStore",
+      "@type": ["Organization", "OnlineStore"],
       "@id": "https://www.apextradeshow.com/#organization",
       "name": "Apex Trade Show",
       "alternateName": "Apex Trade Show — Trade Show Displays & Event Branding",

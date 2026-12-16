@@ -29,8 +29,8 @@ const report = CITY_PRODUCT_PAGES.map((p) => {
 
   const schema = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
     .flatMap((m) => { try { const j = JSON.parse(m[1]); return Array.isArray(j) ? j : [j]; } catch { return []; } })
-    .map((n) => n['@type'])
-    .filter((t) => !['WebSite', 'OnlineStore'].includes(t));
+    .flatMap((n) => [].concat(n['@type'] || []))
+    .filter((t) => !['WebSite', 'OnlineStore', 'Organization'].includes(t));
 
   const links = [...new Set([...b.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1].replace(/\/$/, '') || '/'))]
     .filter((l) => l !== '/');
