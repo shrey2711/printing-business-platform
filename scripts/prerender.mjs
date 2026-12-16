@@ -542,6 +542,7 @@ routes.push(() => {
       <h2>Featured guide</h2>
       <ul><li><a href="${TENT_RULES_PATH}">${esc(TENT_RULES_META.h1)}</a> — ${esc(TENT_RULES_META.description)}</li></ul>
       ${cats}
+      <p>Every order includes a free artwork proof, and nothing prints until you approve it in writing. <a href="/free-artwork-proof">How the free artwork proof works</a>.</p>
       <p><a href="/products">Shop all trade show displays</a> · <a href="/quote">Request a quote</a></p>`,
     jsonLd: {
       '@context': 'https://schema.org',
@@ -1447,7 +1448,7 @@ for (const summary of productList) {
       ${Array.isArray(product.whatsIncluded) && product.whatsIncluded.length ? `<h2>What's in the box</h2><ul>${product.whatsIncluded.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
       ${Array.isArray(product.applications) && product.applications.length ? `<h2>Applications</h2><ul>${product.applications.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
       ${specsHtml}
-      <p><a href="/products/${product.slug}">${startingPrice != null ? `Configure your ${esc(product.name)} and get an instant price →` : `Configure your ${esc(product.name)} and request a quote →`}</a></p>
+      <p><a href="/products/${product.slug}">${startingPrice != null ? `Configure your ${esc(product.name)} and get an instant price →` : `Configure your ${esc(product.name)} and request a quote →`}</a> <a href="/free-artwork-proof">How the free artwork proof works</a></p>
       <h2>Frequently asked questions</h2>
       ${faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>${faqLinksHtml(f)}`).join('')}
       ${reviewsHtml}
@@ -1798,7 +1799,7 @@ routes.push(() =>
       <p>Most configurations — canopy tents, banner stands, backdrops and table covers — are priced
       instantly on the product pages. For large fleet orders, non-standard sizes or anything unusual,
       tell us the size, quantity and print coverage and upload your artwork — we'll come back with
-      pricing and a proof.</p>`
+      pricing and a proof. <a href="/free-artwork-proof">How the free artwork proof works</a>.</p>`
   })
 );
 

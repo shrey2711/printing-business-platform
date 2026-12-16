@@ -99,33 +99,45 @@ export const PAGES = [
     description:
       'Every Apex order includes a free artwork proof — see how proof-and-approval works: upload artwork, review the digital proof, approve in writing, then we print.',
     blocks: [
-      { p: 'Every Apex Trade Show order — canopy tent, banner stand, backdrop or table cover — includes a free digital artwork proof. It is your chance to see exactly how your artwork will print before anything goes to production. Nothing is printed until you approve the proof in writing, at no extra charge.' },
-      { h: 'How the free proof process works', list: [
-        'Configure your product (size, options and quantity) and place your order or request a quote.',
-        'Upload your print-ready artwork or logo — or add our design service and we build the artwork for you.',
-        'Our team prepares and checks your artwork and lays it out on the product.',
-        'We email you a digital proof showing how it will print.',
-        'You review the proof carefully and reply with any changes.',
-        'You give written approval — we only take written approval as final, never verbal.',
-        'Production begins, and your standard production time starts from that approval.'
+      { p: 'Every Apex order includes a free digital artwork proof, whether the item is priced online or quoted. It shows how the artwork will print before production. Nothing is printed or shipped until you approve it in writing, and the proof is not an extra charge.' },
+      { h: 'How the free proof process works', p: 'Canopy tents, banner stands, backdrops, table covers, banners and flags price instantly online. SEG modular kits, tension-fabric displays and pop-up displays are quoted per order. Either way, the proof is part of the order.' },
+      { list: [
+        'Configure size, options and quantity and place the order, or request a quote.',
+        'Upload artwork, or choose the design service where the product offers it and we build the file from your logo and direction.',
+        'We check the file, lay it out on the product, and email a digital proof. A proof-ready order shows that proof on your account.',
+        'Approve it or request changes in writing. A verbal yes does not start production.',
+        'Production time starts at written approval, not at checkout.'
       ] },
-      { h: 'What to check on your proof', p: 'Look over the proof closely before approving. On the proof, check:' },
-      { h: '', list: [
-        'Logo — the correct, current version, sharp and not stretched.',
-        'Spelling — company name, taglines, phone numbers, web and email addresses.',
-        'Colors — brand colors look right (tell us in notes if you need close matching).',
-        'Positioning — logos and text sit where you expect on each surface.',
-        'Seams — how artwork crosses panel seams on canopies and backdrops.',
-        'Orientation — nothing is upside-down or mirrored.',
-        'Wall placement — for canopies, artwork on the correct full or half walls.'
+      { h: 'Accepted file types', p: 'The order upload and the quote form use the same rules. Format, file size and PDF page count are checked when you attach the file. Colour space, resolution and outlined fonts are checked in prepress.' },
+      { list: [
+        'PDF or JPEG only, 300MB maximum. A PDF must be one page.',
+        'Export AI, EPS, PSD and INDD to PDF with fonts outlined. Email is accepted if you do not upload.',
+        'Build in CMYK and convert Pantone and other spot colours first. Dye sublimation prints solids, gradients, photos and full-bleed backgrounds.',
+        '150dpi at finished size is ample. Below that, a raster image can look soft, and we flag it before printing.',
+        'Build to the ordered size, with no bleed and no crop marks. Use the product template where one exists.'
       ] },
-      { h: 'Why approval is in writing', p: 'Written approval protects you: it confirms the exact file that goes to print, so what you receive matches what you signed off. Reprint turnaround, when needed, is measured from your written proof approval.' },
-      { h: 'Production time', p: 'Standard production is 6–8 business days after you approve your proof; a 2–3 day rush is available. Shipping/transit time is additional and depends on your destination.' },
-      { h: 'Ready to start?', p: 'Configure a product for instant pricing, upload your artwork, and we will send your free proof.' },
+      { h: 'What to check on your proof', p: 'Check spelling, colours, logo placement, phone numbers and web addresses. Confirm the logo is current and not stretched, that nothing is mirrored, and that seams fall where you expect. On a canopy, confirm the full or half walls. If brand-colour matching matters, say so in the order notes and we confirm it on the proof.' },
+      { h: 'Revisions', p: 'A proof-ready order offers "Approve & start production" or "Request changes". A change request needs a note of what to fix, and production waits. The updated proof returns to the same step. We do not publish a fixed number of rounds. Nothing prints until the approval is in writing.' },
+      { p: 'A proof is produced differently from the press print, so it will not match exactly. Screen colour and print can vary. If a precise colour matters, say so in the order notes and we confirm it on the proof.' },
+      { h: 'Why approval is in writing', p: 'Written approval is the file that goes to print. Reprint turnaround is measured from that approval. Mistakes in artwork you approved are not a warranty claim. A defect against the proof — wrong colours, banding or missing print — is covered by the reprint guarantee instead.' },
+      { h: 'What happens after you approve', p: 'The order goes into production the moment you approve. It cannot be canceled after that, and it is not refundable, because production has started on a one-off item. Rush printing and rush shipping fees are not refundable either. We do not offer refunds. A confirmed problem is fixed by a reship or a reprint.' },
+      { p: 'We ship across the United States and Canada to a business, venue or hotel. There is no storefront or will-call. Cost depends on destination, size and weight, and tracking is sent when it ships. Transit damage reported within three days, with photos, is reshipped. A print defect is reprinted free for one year. Frames are warranted 5 years and everything else 1 year.' },
+      { h: 'Production time', p: 'Standard production is 6–8 business days after you approve the proof, counted from that approval. A 2–3 business day rush, on products that offer it, shortens production only. It does not shorten courier transit.' },
+      { p: 'On canopy tents, 2–3 business day rush adds 50 percent and does not speed the carrier. On pleated and stretch table covers, rush is 15 percent. Vinyl banner art approved before 12pm PST starts production that business day, and before 4pm PST the next business day. Where design help is offered, it is a flat $35, and the proof still has to be approved.' },
+      { h: 'Frequently asked questions' },
+      { h: 'Is the artwork proof free?', p: 'Yes. Every order includes a free digital artwork proof, and nothing goes to production until you approve it in writing.' },
+      { h: 'Which files can I upload?', p: 'PDF or JPEG only, up to 300MB, one page if it is a PDF. Other formats have to be exported to PDF with fonts outlined.' },
+      { h: 'Can I request changes to the proof?', p: 'Yes. "Request changes" sends a written note, and production waits until you use "Approve & start production". A maximum number of rounds is not published.' },
+      { h: 'When does production start?', p: 'At written approval. Standard is 6–8 business days from then. Rush, where the product offers it, is 2–3 business days and does not speed the carrier.' },
+      { h: 'What happens if I approve a mistake?', p: 'The order cannot be canceled and is not refundable. Approved artwork errors are not a warranty claim. A print defect against the proof is reprinted free for one year.' },
+      { h: 'Will the printed colour match the proof exactly?', p: 'Not exactly. The proof and the press print are produced differently. Ask in the order notes if a close brand colour matters.' },
+      { h: 'Ready to start?', p: 'Configure a product or request a quote, then upload artwork. The free proof is sent before production. File prep is on the artwork guidelines page, and production versus transit is on the shipping page.' },
       { links: [
         { label: 'Shop all products', to: '/products' },
         { label: 'Artwork Guidelines', to: '/artwork-guidelines' },
-        { label: 'Request a quote', to: '/quote' }
+        { label: 'Request a quote', to: '/quote' },
+        { label: 'Shipping', to: '/shipping' },
+        { label: 'Returns, Reprints & Reships', to: '/returns' }
       ] }
     ]
   },
