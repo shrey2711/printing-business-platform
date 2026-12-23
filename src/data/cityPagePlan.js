@@ -25,6 +25,7 @@
 import { cityVenueName, SEO_CITIES, LOCAL_CATEGORIES } from './citySeo.js';
 import { CITY_DETAIL } from './cityDetail.js';
 import { states, provinces, territories } from './states.js';
+import { BATCH1_EXTRA, BATCH1_FAQS, isBatch1Page } from './batch1LocationPages.js';
 
 const HUB = 'trade-show-displays';
 
@@ -151,14 +152,26 @@ function buildPlan(city, cat, detail) {
     // Policy line the GEO audit requires on the hub: said once per city, on the
     // canonical page only, not on the four category pages.
     sections.push({ id: 'ordering', h2: `Ordering for ${city.city} shows`, paras: [`Indoor booths or outdoor activations, custom trade show displays and exhibition displays ship to ${city.city}, printed to order: 6–8 business days after you approve your free artwork proof (2–3 business day rush); transit time varies by destination. Apex has no special delivery arrangement with any venue.`] });
+    const extra = isBatch1Page(slug, city.slug) ? BATCH1_EXTRA[city.slug] : null;
+    if (extra) {
+      const ordering = sections.find((s) => s.id === 'ordering');
+      if (ordering) ordering.paras = [...(ordering.paras || []), extra.compliance, extra.shipping];
+    }
   } else {
     if (local && CATEGORY_LOCAL_H2[slug]) add({ id: 'local', h2: CATEGORY_LOCAL_H2[slug](city.city), paras: [local] }, true);
     if (section) add({ id: 'section', h2: section.h2, paras: [section.body], links: section.links });
     if (slug === 'trade-show-canopies' && detail.climate) add({ id: 'climate', h2: `Outdoor & climate tips for ${city.city}`, paras: [detail.climate] });
     if (slug === 'banner-stands' && detail.planning) add({ id: 'planning', h2: `Planning your ${city.city} booth`, paras: [detail.planning] });
+    const extra = isBatch1Page(slug, city.slug) ? BATCH1_EXTRA[city.slug] : null;
+    if (extra) {
+      add({ id: 'compliance', h2: extra.complianceH2, paras: [extra.compliance] }, true);
+      add({ id: 'batch-shipping', h2: extra.shippingH2, paras: [extra.shipping] }, true);
+    }
   }
 
-  const faqs = (detail.faqs || []).filter((f) => faqOwner(f.q) === slug && distinctive(f.a, city.slug));
+  const faqs = (isBatch1Page(slug, city.slug) && BATCH1_FAQS[city.slug])
+    ? BATCH1_FAQS[city.slug]
+    : (detail.faqs || []).filter((f) => faqOwner(f.q) === slug && distinctive(f.a, city.slug));
   const trimmedAnswer = isHub ? keep(detail.answer) : null;
   const answer = isHub ? (wordCount(trimmedAnswer || '') >= 20 ? trimmedAnswer : detail.answer) : null;
   // Fixed strings the renderers wrap around the plan (H1, grid and FAQ headings).

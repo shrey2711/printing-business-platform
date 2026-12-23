@@ -28,6 +28,9 @@ import {
 import { LOCAL_CATEGORIES, SEO_CITIES, cityDisplaysTitle, cityCatTitle, cityCatDescription, cityBreadcrumb, cityWithAbbr, cityVenueName, cityVenueWithAbbr } from '../src/data/citySeo.js';
 import { PRODUCTS_GUIDE, QUOTED_DISPLAY_CARDS } from '../src/data/productsGuide.js';
 import { cityPagePlan } from '../src/data/cityPagePlan.js';
+import {
+  isBatch1Page, BATCH1_VENUES, DEFAULT_KIT, CALCULATOR_DISCLAIMER, PROOF_POINTS
+} from '../src/data/batch1LocationPages.js';
 import { removedLocationRedirects, isStateLive, isCategoryCityLive } from '../src/data/removedLocations.js';
 import { GONE_LOCATION_PATHS, isGonePath } from '../src/data/goneLocations.js';
 import { CITY_PRODUCT_PAGES, nationalCategoryFor } from '../src/data/cityProductPages.js';
@@ -1050,6 +1053,32 @@ for (const lc of LOCAL_CATEGORIES) {
       const cityFaqHtml = cityFaqs.length
         ? `<h2>${esc(city.city)} ${esc(lc.label.toLowerCase())} FAQ</h2>${cityFaqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`
         : '';
+      const batch1 = isBatch1Page(lc.slug, city.slug);
+      const batchKind = lc.slug === 'trade-show-canopies' ? 'canopies' : 'displays';
+      const venueData = BATCH1_VENUES[city.slug];
+      const kit = DEFAULT_KIT(batchKind);
+      const q = `city=${encodeURIComponent(city.slug)}&category=${encodeURIComponent(lc.slug)}`;
+      const batchHtml = batch1 && venueData
+        ? `<aside class="loc-proof-bar">
+             <p>Planning ${esc(lc.label.toLowerCase())} for ${esc(city.city)}? Start with a free artwork proof, then request a quote if you need a delivery estimate.</p>
+             <ul>${PROOF_POINTS.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
+             <p><a href="/free-artwork-proof?${q}">Free artwork proof for ${esc(city.city)}</a> · <a href="/quote?${q}">Request a quote for ${esc(city.city)}</a></p>
+           </aside>
+           <p><strong>Show-date and artwork-proof deadline planner</strong></p>
+           <p>Choose an in-hands date to estimate a written artwork-proof approval deadline. <a href="/shipping">Shipping &amp; Delivery Times</a> explains production versus transit.</p>
+           <p>${batchKind === 'canopies'
+             ? 'Canopy tents and table covers: 6–8 business days standard production, or 2–3 business days rush production. Count backward from the in-hands date using that production window.'
+             : 'Displays, backdrops and banner stands list their own production lead times on each product page. See product page for exact production lead time. Planning estimates are labeled as estimates only.'}</p>
+           <p>Advance-warehouse receiving often needs an extra planning buffer. This planner can add a configurable 5-business-day warehouse note on top of production; confirm the show manual for the actual cutoff.</p>
+           <p>${esc(CALCULATOR_DISCLAIMER(city.city))}</p>
+           <p><strong>${batchKind === 'canopies' ? 'Canopy kit recommender' : 'Booth kit recommender'}</strong></p>
+           <p>Default recommended kit for this page:</p>
+           <ul>${kit.map((item) => `<li><a href="/products/${item.slug}">${esc(item.name)}</a> — ${esc(item.why)}</li>`).join('')}</ul>
+           <p><a href="/free-artwork-proof">Request a free artwork proof</a> · <a href="/quote">Request a quote</a></p>
+           <p><strong>Local venue explorer</strong></p>
+           <p>Fire-code checklist badge: <strong>${esc(venueData.fireCode)}</strong>. ${esc(venueData.fireNote)}</p>
+           ${venueData.venues.map((v) => `<p><strong>${esc(v.name)}</strong></p><p>${esc(v.profile)}</p><p>Advance-warehouse and move-in prep</p><ul>${v.checklist.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>`).join('')}`
+        : '';
       const boothLinks = `<p><a href="/custom-canopies">canopy tents</a> · <a href="/banner-stands">banner stands</a> · <a href="/backdrops">backdrops</a> · <a href="/table-covers">table covers</a> · <a href="/trade-show-displays">all trade show displays</a>.</p>`;
       // The city hub points DOWN at its product + city pages, and each of those
       // points back UP here. Only on the displays hub, and only where they exist.
@@ -1068,6 +1097,7 @@ for (const lc of LOCAL_CATEGORIES) {
         ${lc.slug === 'trade-show-displays' ? '' : `<p>Ships to ${esc(cityWithAbbr(city))}.</p>`}
         ${plan.hasDetail ? (plan.lead ? `<p>${esc(plan.lead)}</p>` : '') : `<p>${esc(dedupePeriods(lc.lead(city)))}</p>`}
         ${planHtml}
+        ${batchHtml}
         <h2>${esc(lc.label)} for ${esc(city.city)} events</h2>
         <ul>${productLis}</ul>
         ${cityBuyHtml}
@@ -1680,6 +1710,8 @@ routes.push(() => {
     <h2>Popular cities</h2>
     <p>Trade show displays printed and shipped to major convention cities, with local venue, industry and shipping details.</p>
     <ul>${SEO_CITIES.filter((c) => isCategoryCityLive('trade-show-displays', c.slug)).map((c) => `<li><a href="/trade-show-displays/${c.slug}">Trade show displays in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>
+    <h2>Canopy cities</h2>
+    <ul>${SEO_CITIES.filter((c) => isCategoryCityLive('trade-show-canopies', c.slug)).map((c) => `<li><a href="/trade-show-canopies/${c.slug}">Trade show canopies in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>
     <h2>United States</h2>
     <ul>${us.filter((t) => isStateLive(t.slug)).map((s) => `<li><a href="/locations/${s.slug}">Canopy tents in ${esc(s.name)}</a></li>`).join('')}</ul>
     <h2>Canada</h2>
@@ -1765,13 +1797,19 @@ for (const s of territories) {
         // City pages are removed; only a live city hub is linked, the rest are plain text.
         return seo && isCategoryCityLive('trade-show-displays', cs)
           ? `<li><a href="/trade-show-displays/${cs}">Trade show displays in ${esc(c)}, ${s.abbr}</a></li>`
-          : `<li>${esc(c)}, ${s.abbr}</li>`;
+          : (isCategoryCityLive('trade-show-canopies', cs)
+            ? `<li><a href="/trade-show-canopies/${cs}">Trade show canopies in ${esc(c)}, ${s.abbr}</a></li>`
+            : `<li>${esc(c)}, ${s.abbr}</li>`);
       })
       .join('');
     // State → City (§27): every SEO city in this state, linked to its canonical page.
     const seoInState = SEO_CITIES.filter((c) => c.stateSlug === s.slug && isCategoryCityLive('trade-show-displays', c.slug));
     const seoCitiesHtml = seoInState.length
       ? `<h2>Trade show display cities in ${esc(s.name)}</h2><ul>${seoInState.map((c) => `<li><a href="/trade-show-displays/${c.slug}">Trade show displays in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>`
+      : '';
+    const canopyInState = SEO_CITIES.filter((c) => c.stateSlug === s.slug && isCategoryCityLive('trade-show-canopies', c.slug));
+    const canopyCitiesHtml = canopyInState.length
+      ? `<h2>Canopy cities in ${esc(s.name)}</h2><ul>${canopyInState.map((c) => `<li><a href="/trade-show-canopies/${c.slug}">Trade show canopies in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>`
       : '';
     const products6 = `<ul>${coreProducts.slice(0, 6).map((p) => `<li><a href="/products/${p.slug}">${esc(p.name)}</a> — ${priceFrom(p)}</li>`).join('')}</ul>`;
     const sizesList = `<ul>${SIZES.map((z) => `<li><a href="/sizes/${z.slug}">${esc(z.label)} canopy tent</a></li>`).join('')}</ul>`;
@@ -1826,6 +1864,7 @@ for (const s of territories) {
       ${stateBuyHtml}
       ${regionNavHtml(s.slug)}
       ${seoCitiesHtml}
+      ${canopyCitiesHtml}
       <h2>Cities we serve in ${esc(s.name)}</h2><ul>${cityLinks}</ul>`;
     return render({
       path: `/locations/${s.slug}`,

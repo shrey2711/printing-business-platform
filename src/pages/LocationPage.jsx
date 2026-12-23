@@ -186,6 +186,19 @@ export default function LocationPage() {
         </section>
       )}
 
+      {SEO_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('trade-show-canopies', c.slug)).length > 0 && (
+        <section className="section-block-bare">
+          <h2 className="section-title">Canopy cities in {state.name}</h2>
+          <div className="loc-grid">
+            {SEO_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('trade-show-canopies', c.slug)).map((c) => (
+              <Link className="loc-chip" to={`/trade-show-canopies/${c.slug}`} key={`canopy-${c.slug}`}>
+                <span className="loc-abbr">{c.abbr}</span><span>{c.city} canopies</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="section-block-bare">
         <h2 className="section-title">Cities we serve in {state.name}</h2>
         <div className="loc-grid">
@@ -193,8 +206,13 @@ export default function LocationPage() {
             const cs = slugify(c);
             const seo = seoInState.find((x) => x.slug === cs);
             // City pages are removed: link only a live city hub, else plain text.
+            const canopyLive = isCategoryCityLive('trade-show-canopies', cs);
             return seo && isCategoryCityLive('trade-show-displays', cs) ? (
               <Link className="loc-chip" to={`/trade-show-displays/${cs}`} key={c}>
+                <span className="loc-abbr">{state.abbr}</span><span>{c}</span>
+              </Link>
+            ) : canopyLive ? (
+              <Link className="loc-chip" to={`/trade-show-canopies/${cs}`} key={c}>
                 <span className="loc-abbr">{state.abbr}</span><span>{c}</span>
               </Link>
             ) : (

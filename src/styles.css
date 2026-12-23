@@ -1233,6 +1233,26 @@ img { max-width: 100%; }
   
 }
 
+/* Batch 1 location tools — reserved space so hydration does not shift layout. */
+.loc-tool { border: 1px solid var(--line); border-radius: var(--r); padding: 1.25rem 1.35rem; background: var(--panel); }
+.loc-tool-title { font-size: 1.15rem; margin: 0 0 0.6rem; color: var(--navy); }
+.loc-tool-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 1rem 0; }
+.loc-tool label, .loc-tool legend { display: block; font-weight: 600; color: var(--navy); }
+.loc-tool fieldset { border: 1px solid var(--line); border-radius: var(--r-sm); padding: 0.75rem 0.9rem; }
+.loc-tool fieldset label { font-weight: 500; margin: 0.35rem 0; }
+.loc-tool input[type="date"] { display: block; margin-top: 0.35rem; padding: 0.4rem 0.5rem; }
+.loc-tool-result { font-weight: 600; }
+.loc-disclaimer { color: var(--muted); font-size: 0.95rem; }
+.loc-kit-list { padding-left: 1.2rem; }
+.loc-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0 1rem; }
+.loc-tab { border: 1px solid var(--line); background: #fff; border-radius: var(--r-pill); padding: 0.4rem 0.85rem; cursor: pointer; }
+.loc-tab.is-active { border-color: var(--red); color: var(--red-dark); font-weight: 600; }
+.loc-venue-panel { padding: 0.75rem 0; border-top: 1px solid var(--line); }
+.loc-venue-name { margin-bottom: 0.35rem; }
+.loc-checklist { list-style: none; padding-left: 0; }
+.loc-proof-bar { position: sticky; bottom: 0; z-index: 4; margin: 2rem 0 0; padding: 1rem 1.2rem; background: #fff; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-md); }
+.loc-proof-bar ul { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
+
 /* ---------- Reveal on scroll ---------- */
 /* CSS scroll-driven animation: no JavaScript, and where it is unsupported (or
    motion is reduced) everything is simply visible. */

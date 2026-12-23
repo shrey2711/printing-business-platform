@@ -11,6 +11,12 @@ import { cityDetailFor } from '../data/cityDetail';
 import { cityPagePlan } from '../data/cityPagePlan';
 import { isCategoryCityLive } from '../data/removedLocations';
 import { isCityCategoryIndexable, NOINDEX_FOLLOW } from '../data/indexability';
+import { isBatch1Page } from '../data/batch1LocationPages';
+import ShowDateDeadlineCalculator from '../components/location/ShowDateDeadlineCalculator';
+import BoothKitRecommender from '../components/location/BoothKitRecommender';
+import LocalVenueExplorer from '../components/location/LocalVenueExplorer';
+import LocalFaqAccordion from '../components/location/LocalFaqAccordion';
+import ContextualProofBar from '../components/location/ContextualProofBar';
 
 const sizeKey = (s) => s.replace('canopy-tent-', '');
 
@@ -108,6 +114,8 @@ export default function CityCategoryPage({ categoryKey }) {
   }
 
   const items = products.filter((p) => cat.productCats.includes(p.category));
+  const batch1 = isBatch1Page(cat.slug, city.slug);
+  const batchKind = cat.slug === 'trade-show-canopies' ? 'canopies' : 'displays';
   // Sibling category pages for the SAME city (cross-link the local cluster).
   const siblings = LOCAL_CATEGORIES.filter((l) => l.key !== cat.key && isCategoryCityLive(l.slug, city.slug));
   // A few other cities in the same category (nearby discovery).
@@ -141,6 +149,7 @@ export default function CityCategoryPage({ categoryKey }) {
       </section>
 
       {plan.answer && <p className="answer-block">{plan.answer}</p>}
+      {batch1 && <ContextualProofBar citySlug={city.slug} categorySlug={cat.slug} city={city.city} categoryLabel={cat.label} />}
       {plan.sections.map((sec) => (
         <section className="section-block" key={sec.id}>
           <h2>{sec.h2}</h2>
@@ -168,6 +177,14 @@ export default function CityCategoryPage({ categoryKey }) {
           )}
         </section>
       ))}
+
+      {batch1 && (
+        <>
+          <ShowDateDeadlineCalculator city={city.city} kind={batchKind} />
+          <BoothKitRecommender kind={batchKind} />
+          <LocalVenueExplorer citySlug={city.slug} />
+        </>
+      )}
 
       <section className="size-section">
         <div className="section-head"><h2>{cat.label} for {city.city} events</h2></div>
@@ -218,14 +235,18 @@ export default function CityCategoryPage({ categoryKey }) {
       </section>
 
       {shownFaqs.length > 0 && (
-        <section className="faq-section">
-          <div className="section-head"><h2>{city.city} {cat.label.toLowerCase()} FAQ</h2></div>
-          <div className="faq-list">
-            {shownFaqs.map((f) => (
-              <details className="faq-item" key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>
-            ))}
-          </div>
-        </section>
+        batch1
+          ? <LocalFaqAccordion city={city.city} categoryLabel={cat.label} faqs={shownFaqs} />
+          : (
+            <section className="faq-section">
+              <div className="section-head"><h2>{city.city} {cat.label.toLowerCase()} FAQ</h2></div>
+              <div className="faq-list">
+                {shownFaqs.map((f) => (
+                  <details className="faq-item" key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>
+                ))}
+              </div>
+            </section>
+          )
       )}
 
       <section className="section-block">

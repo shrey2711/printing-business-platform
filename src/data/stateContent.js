@@ -522,6 +522,15 @@ export const STATE_LOCAL_BUYING = {
       { to: '/step-and-repeat-backdrop-chicago', label: 'Step and repeat backdrops in Chicago' }
     ]
   },
+  alberta: {
+    h2: 'Edmonton canopy tents, separate from the provincial overview',
+    paragraphs: [
+      'Edmonton outdoor pads, EXPO Centre lots and Capital Region roadshows use a dedicated canopy page under this Alberta overview. The city page covers 10x10, 10x15 and 10x20 printed tents, prairie ballast notes and CAD or USD canopy pricing. Production is 6–8 business days after written proof approval, with a 2–3 business day rush; courier transit is separate. There is no Edmonton storefront.'
+    ],
+    links: [
+      { to: '/trade-show-canopies/edmonton', label: 'Custom canopy tents in Edmonton' }
+    ]
+  },
   california: {
     h2: 'Los Angeles banners, separate from the canopy overview',
     paragraphs: [

@@ -102,7 +102,10 @@ export const SEO_CITIES = [
   { slug: 'san-diego', city: 'San Diego', abbr: 'CA', stateName: 'California', stateSlug: 'california', tier: 2, priority: 2, venueTag: 'Convention Center', venue: 'the San Diego Convention Center', scene: 'Comic-Con and biotech expos' },
   { slug: 'boston', city: 'Boston', abbr: 'MA', stateName: 'Massachusetts', stateSlug: 'massachusetts', tier: 2, priority: 2, venueTag: 'BCEC', venue: 'the Boston Convention & Exhibition Center', scene: 'biotech, medical and technology conferences' },
 
-  { slug: 'san-antonio', city: 'San Antonio', abbr: 'TX', stateName: 'Texas', stateSlug: 'texas', tier: 2, venueTag: 'Convention Center', venue: 'the Henry B. González Convention Center', scene: 'Texas conventions and events' }
+  { slug: 'san-antonio', city: 'San Antonio', abbr: 'TX', stateName: 'Texas', stateSlug: 'texas', tier: 2, venueTag: 'Convention Center', venue: 'the Henry B. González Convention Center', scene: 'Texas conventions and events' },
+
+  { slug: 'edmonton', city: 'Edmonton', abbr: 'AB', stateName: 'Alberta', stateSlug: 'alberta', tier: 1, priority: 1, venueTag: 'EXPO Centre', venue: 'the Edmonton EXPO Centre and Edmonton Convention Centre', scene: 'Capital Region trade shows, agricultural exhibitions and summer festivals' },
+  { slug: 'toronto', city: 'Toronto', abbr: 'ON', stateName: 'Ontario', stateSlug: 'ontario', tier: 1, priority: 1, venueTag: 'MTCC', venue: 'the Metro Toronto Convention Centre and Enercare Centre', scene: 'Canada’s financial, technology and retail convention hub' }
 ];
 
 // §7 SEO title for the "Trade Show Displays" city page: a descriptive suffix

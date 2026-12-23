@@ -47,17 +47,17 @@ export const CITY_DETAIL = {
     },
     // Las Vegas-specific meta description for the /trade-show-displays page.
     metaDescription:
-      'Custom trade show displays for LVCC booths in Las Vegas — banner stands, backdrops and table covers for CES, SEMA and MAGIC, with a free proof and US shipping.',
+      'Custom trade show displays for LVCC and Venetian Expo booths in Las Vegas — banner stands, backdrops and table covers, made to order with a free proof.',
     specTable: specTableFor('Las Vegas'),
     // ~40-word answer-first summary (also used for the AEO answer block).
     answer:
-      'Las Vegas is the busiest trade-show city in the United States, hosting CES, MAGIC, World of Concrete and SEMA at the Las Vegas Convention Center, Caesars Forum and The Venetian Expo. Apex prints custom trade show displays for exhibitions across the city and ships them to Las Vegas.',
+      'Las Vegas concentrates B2B trade shows, mega-expos and industry summits along the Resort Corridor. Apex fabricates custom trade show displays to order and ships them to Las Vegas advance warehouses, Strip hotels and Nevada business addresses.',
     overview: [
-      'No city runs more major trade shows than Las Vegas. Between the Las Vegas Convention Center, Caesars Forum, The Venetian Expo and the Mandalay Bay Convention Center, the city turns over enormous exhibitions almost every week of the year — CES alone draws well over 100,000 attendees. For an exhibitor that means fierce competition for attention on the floor, and a booth that has to read clearly from across a packed hall.',
-      'Because so many shows here are national and international, your display is often the first impression a buyer gets of your brand. Sharp, full-color graphics on a canopy, banner stand or backdrop do more work in Las Vegas than almost anywhere else. Apex prints every piece to order and ships it to your Las Vegas hotel, venue or business address, so you can arrive to a booth that matches the scale of the room.'
+      'Inside sprawling halls where thousands of exhibitors compete for distracted buyers, a washed-out banner or undersized backdrop gets swallowed. Winning floor conversations in Southern Nevada takes crisp architecture, a headline readable from across a wide aisle, and hardware that survives rapid tear-downs.',
+      'Every graphic goes through a complimentary digital proof, and nothing prints until the marketing team approves the layout in writing. Apex ships finished displays to a designated warehouse, hotel business center or Nevada office.'
     ],
     whyExhibit:
-      'Las Vegas concentrates more qualified buyers into a few days than months of outreach elsewhere. The convention corridor along Paradise Road and the Strip keeps attendees, hotels and show floors within a short ride of each other, so foot traffic stays high from open to close. Exhibiting here puts you in front of decision-makers who flew in specifically to source and compare — but only if your booth stands out. A cohesive set of branded displays (a printed backdrop behind the booth, retractable banners at the aisle, a table cover on the demo table, and a canopy for any outdoor or sponsor activation) gives a small footprint the presence of a much larger stand.',
+      'Las Vegas concentrates qualified buyers into a few convention days along Paradise Road and the Strip. Attendees, hotels and show floors stay close together, so foot traffic stays high. A cohesive display kit — backdrop, retractable banners, table cover and a canopy for outdoor activations — helps a small footprint stand out to decision-makers who flew in to source and compare.',
     conventionCenters: [
       { name: 'Las Vegas Convention Center (LVCC)', desc: 'One of the largest convention facilities in North America at roughly 4.6 million square feet after the West Hall expansion. Home to CES, and connected by the underground Loop people-mover.' },
       { name: 'The Venetian Expo', desc: 'A large Strip-connected exhibition hall (formerly the Sands Expo) hosting MAGIC, apparel and consumer shows alongside the Venetian and Palazzo hotels.' },
@@ -92,7 +92,7 @@ export const CITY_DETAIL = {
     productSections: [
       {
         h2: 'Trade Show Booth Displays in Las Vegas',
-        body: 'A Las Vegas booth has to read from across a hall the size of several football fields, so build it from a few coordinated exhibition displays rather than one busy structure. A step & repeat or tension-fabric backdrop carries the brand at eye level, retractable banner stands hold your clearest single message at the aisle, a printed table cover finishes the demo table, and a canopy covers any outdoor or parking-lot component. Ordering these custom trade show displays from one supplier keeps every panel color-matched, which is what makes a 10×10 on the CES or MAGIC floor look deliberate beside far larger stands. Everything packs into a case or tube for the flight in, printed to order with a free artwork proof.',
+        body: 'Sightlines inside the Las Vegas Convention Center run so far that a washed-out wall disappears between halls. Spec a step and repeat or tension-fabric backdrop as the booth back, put one short headline on retractable banner stands at the aisle, dress the demo table with a printed table cover, and keep a canopy for Strip-adjacent lots. Those custom trade show displays, trade show booth displays and exhibition displays should share one color story so a compact 10×10 still looks intentional next to island stands. Hardware packs into a flight case and prints only after the free artwork proof is approved.',
         links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
       },
       {
@@ -218,20 +218,20 @@ export const CITY_DETAIL = {
     },
     // Chicago-specific meta description for the /trade-show-displays page.
     metaDescription:
-      'Custom trade show displays in Chicago — banner stands, backdrops and table covers for McCormick Place booths, made to order with a free proof and US shipping.',
+      'Custom trade show displays for McCormick Place and Rosemont booths in Chicago — banner stands, backdrops and table covers, made to order with a free proof.',
     specTable: specTableFor('Chicago'),
     answer:
-      'Chicago hosts North America’s largest convention center, McCormick Place, and marquee shows like IMTS, RSNA and the National Restaurant Association Show. Apex prints custom displays and ships them to Chicago for exhibitors across the city.',
+      'Chicago sits at the center of North American industrial, manufacturing, food-service, dental and medical conventions. Apex produces custom-printed trade show displays to order and ships them to Chicago offices, hotels and convention advance warehouses.',
     overview: [
-      'Chicago is a heavyweight of the US trade-show calendar. McCormick Place is the largest convention center on the continent, and the city’s central location and rail/air connections make it a natural meeting point for national manufacturing, medical and food-industry shows. Rosemont’s Donald E. Stephens Convention Center adds a busy secondary venue near O’Hare.',
-      'Exhibitors here face big halls and sophisticated audiences, so crisp, well-lit branding matters. Apex prints each piece to order and ships it to your Chicago venue, an advance warehouse or your business address, ready for move-in.'
+      'Chicagoland exhibitors work a million-square-foot hall floor along Lake Michigan or a compact tabletop demo near O’Hare. The right exhibit hardware affects drayage, setup time and lead volume. McCormick Place, Rosemont and Navy Pier each ask for a different kit.',
+      'Apex Trade Show produces custom-printed exhibits to order. Every order begins with a complimentary digital proof, and nothing enters the print queue until you sign off on layout, bleed and color alignment in writing.'
     ],
     whyExhibit:
-      'Few cities concentrate industrial and professional buyers like Chicago. McCormick Place alone hosts shows that define their industries — manufacturing technology, radiology, restaurants and housewares — and the metro’s dense corporate base means strong local attendance on top of national travellers. A cohesive display kit lets a compact booth read clearly across a very large hall, where a bare table disappears.',
+      'Chicago concentrates industrial and professional buyers across manufacturing, healthcare, food service and association meetings. McCormick Place, the Donald E. Stephens Convention Center and Navy Pier keep exhibitors, hotels and show floors in one metro, so a cohesive display kit helps a compact booth read clearly where a bare table disappears.',
     conventionCenters: [
-      { name: 'McCormick Place', desc: 'The largest convention center in North America, with around 2.6 million square feet of exhibit space across four connected buildings on the lakefront south of downtown.' },
-      { name: 'Donald E. Stephens Convention Center', desc: 'A large venue in Rosemont next to O’Hare, convenient for shows that draw fly-in attendees and exhibitors.' },
-      { name: 'Navy Pier — Festival Hall', desc: 'A lakefront exhibition space downtown used for consumer expos, art fairs and mid-size events.' }
+      { name: 'McCormick Place', desc: 'North America’s largest convention complex, with interconnected North, South, West and Lakeside buildings on the Near South Side. Long aisles reward tall, high-contrast SEG or tension-fabric graphics.' },
+      { name: 'Donald E. Stephens Convention Center', desc: 'A Rosemont hall minutes from O’Hare that draws regional B2B conferences, automotive expos and association shows with evening-before move-in patterns.' },
+      { name: 'Navy Pier — Festival Hall', desc: 'A vaulted lakefront hall used for art fairs, consumer expos and corporate summits where compact modular kits keep dense aisles tidy.' }
     ],
     industries: [
       ['Manufacturing & industrial', 'IMTS and similar shows make Chicago the US stage for machine tools, automation and industrial equipment.'],
@@ -260,7 +260,7 @@ export const CITY_DETAIL = {
     productSections: [
       {
         h2: 'Trade Show Booth Displays in Chicago',
-        body: 'McCormick Place is the largest convention center in North America, and the practical lesson for a 10×10 or 10×20 exhibitor is that scale is won with contrast, not square footage. A tall tension-fabric or step & repeat backdrop gives the booth a solid brand wall visible down a long aisle, retractable banner stands carry a short message at reading height, a printed table cover finishes the demo station, and a canopy handles any lakefront or plaza activation. Ordering these custom trade show displays together keeps colors matched across fabric and hardware, so the exhibition displays read as one designed stand. Everything ships to Chicago in a case or tube, printed to order.',
+        body: 'A Chicago trade show booth wins McCormick Place aisles with contrast, not square footage. Build custom trade show displays from a tension-fabric or step and repeat backdrop, retractable banner stands at reading height, a printed table cover on the demo station, and a weighted canopy for any lakefront plaza. Ordering these trade show booth displays and exhibition displays together keeps Chicago colors matched so a 10×10 still looks deliberate beside larger stands. Lightweight aluminum frames also trim parcel weight before drayage is billed, and the kit packs into cases for Rosemont or Navy Pier.',
         links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
       },
       {
@@ -626,20 +626,20 @@ export const CITY_DETAIL = {
     },
     // Los Angeles-specific meta description for the /trade-show-displays page.
     metaDescription:
-      'Custom trade show displays in Los Angeles — banner stands, backdrops and table covers for LACC and Long Beach booths, made to order with a free artwork proof.',
+      'Custom trade show displays for LACC, Anaheim and Pasadena expos in Los Angeles — banner stands, backdrops and table covers, made to order with a free proof.',
     specTable: specTableFor('Los Angeles'),
     answer:
-      'Los Angeles is a top West Coast convention market, anchored by the LA Convention Center and shaped by entertainment, apparel and technology. Apex prints custom trade show displays and ships them to Los Angeles.',
+      'Southern California’s exhibition calendar runs year-round, from Downtown LA launches to Anaheim and Pasadena showcases. Apex crafts made-to-order trade show displays and ships them to Los Angeles offices, studios, hotels and convention warehouses.',
     overview: [
-      'Los Angeles blends a large downtown convention hall with the industries that define Southern California — entertainment and media, apparel, technology and wellness. The Los Angeles Convention Center hosts the LA Auto Show and major consumer and B2B events downtown, while nearby Long Beach and Anaheim add substantial exhibition capacity across the metro.',
-      'Exhibiting here rewards displays that look modern under bright lighting and hold up outdoors in the SoCal sun. Apex prints the whole kit to order — canopies, banner stands, backdrops, table covers — and ships it to your LA venue, hotel or business address, ready to set up.'
+      'In a region dominated by entertainment, branding and visual storytelling, attendees judge booth quality in seconds, and almost every booth ends up in social video or press photography. The Los Angeles Convention Center, Anaheim Convention Center and Pasadena halls each need a different kit.',
+      'Before fabric is printed, you receive a complimentary digital artwork proof so photography, typography and brand colors look sharp under hall lighting and camera flashes. Apex ships the finished kit to your LA studio, hotel or business address.'
     ],
     whyExhibit:
-      'LA offers scale and a media-savvy audience. The region’s entertainment, apparel and tech sectors mean buyers expect a polished brand presence, and the year-round mild weather makes outdoor and pop-up activations genuinely practical. Between the convention center, studio and venue events, and the apparel and design districts, a cohesive display kit — backdrop, banners, table cover, and a canopy for outdoor space — helps you present at the level LA audiences expect.',
+      'Los Angeles offers scale and a media-savvy audience across entertainment, apparel, technology and wellness. Buyers expect a polished brand presence, and mild weather makes outdoor and pop-up activations practical. Between the convention center, studio events and design districts, a cohesive display kit helps you present at the level LA attendees expect.',
     conventionCenters: [
-      { name: 'Los Angeles Convention Center (LACC)', desc: 'Downtown LA’s main hall at roughly 720,000 square feet, hosting the LA Auto Show and major consumer, gaming and technology events beside Crypto.com Arena.' },
-      { name: 'Long Beach Convention & Entertainment Center', desc: 'A waterfront venue south of downtown popular for mid-size trade shows, conferences and consumer expos.' },
-      { name: 'Pasadena Convention Center', desc: 'A mid-size venue in the San Gabriel Valley used for regional shows and specialty conventions.' }
+      { name: 'Los Angeles Convention Center (LACC)', desc: 'Downtown LA’s South and West Halls beside L.A. Live host automotive, gaming, pop-culture and B2B industry shows. Wide corridors reward glare-free SEG and matte fabric walls.' },
+      { name: 'Anaheim Convention Center', desc: 'Orange County’s large exhibit facility for natural-products, music-gear and healthcare conventions, where modular frames help 10×20 and 20×20 kits reconfigure between shows.' },
+      { name: 'Pasadena Convention Center', desc: 'A San Gabriel Valley venue used for regional shows, boutique B2B forums and specialty conventions that often run on tight one-day schedules.' }
     ],
     industries: [
       ['Entertainment & media', 'Film, TV, gaming and streaming drive a deep calendar of media and content-technology events.'],
@@ -668,7 +668,7 @@ export const CITY_DETAIL = {
     productSections: [
       {
         h2: 'Trade Show Booth Displays in Los Angeles',
-        body: 'An LA exhibition booth is judged the way everything in this city is judged — on how it photographs. Build it from a few clean custom trade show displays rather than a cluttered structure: a seamless tension-fabric or step & repeat backdrop as the wall, retractable banner stands carrying short copy at the aisle, a printed table cover on the demo table, and a canopy for anything outdoors. Ordering the set together keeps color matched across fabrics, so the booth reads as one designed environment on the floor and in the photos attendees post. Everything is printed to order, packs into a case or tube, and ships across the LA metro.',
+        body: 'An LA trade show booth is judged on how it photographs. Build custom trade show displays from a seamless tension-fabric or step and repeat backdrop, retractable banner stands with short aisle copy, a printed table cover on the demo table, and a canopy for outdoor activations. Ordering these trade show booth displays and exhibition displays together keeps color matched, so the booth reads as one designed environment on the floor and in attendee photos. Everything prints to order after a free artwork proof and ships across the LA metro in a case or tube.',
         links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
       },
       {
@@ -1557,20 +1557,20 @@ export const CITY_DETAIL = {
       'table-covers': 'A printed table cover gives a Vancouver exhibitor branded surface on a rented registration or sampling table, which at a busy consumer show is where most conversations start. Fitted covers stay tidy under demo laptops and product samples, fold into a carry-on, and go through a washer between shows — handy for exhibitors who work the spring home show, a summer festival and an autumn conference in the same year.'
     },
     metaDescription:
-      'Custom trade show displays for Vancouver Convention Centre booths — canopies, banner stands, backdrops and table covers, made to order with a free proof.',
+      'Custom trade show displays for Vancouver Convention Centre booths — banner stands, backdrops and table covers, made to order with a free proof and CAD pricing.',
     specTable: specTableFor('Vancouver'),
     answer:
-      'Vancouver is Canada’s West Coast convention centre, hosting Web Summit Vancouver, the Vancouver International Auto Show and the BC Home + Garden Show at the Vancouver Convention Centre on Coal Harbour. Apex prints custom trade show displays and ships them to Vancouver, with pricing in Canadian dollars.',
+      'Exhibiting along Burrard Inlet puts a brand in front of British Columbia, Pacific coast and Asia-Pacific buyers. Apex supplies made-to-order trade show displays shipped to Vancouver offices, hotels and convention marshalling yards.',
     overview: [
-      'The Vancouver Convention Centre’s two waterfront buildings — the West building with its living green roof and the East building beside the Canada Place cruise terminal — anchor a convention calendar spanning technology, film and screen production, mining, clean energy, tourism and the Port of Vancouver’s shipping and logistics trade. Consumer shows fill the halls in spring, and international conferences arrive through the rest of the year.',
-      'Exhibitors here range from local start-ups to global brands flying in for a single show, so displays need to look finished, travel light and set up quickly. Apex prints canopies, banner stands, backdrops and table covers to order and ships them to your Vancouver hotel, the Convention Centre’s receiving dock or a business address anywhere in Metro Vancouver, priced in CAD if you prefer.'
+      'Between clean-tech summits, natural-resource forums, marine expos and consumer lifestyle shows, Metro Vancouver floor space is competitive and booths sit close together. A wrinkle-resistant exhibit helps a team stop aisle traffic from the first badge scan at the Vancouver Convention Centre, PNE Forum or a Burnaby ballroom.',
+      'Because every graphic is printed after you approve a complimentary digital proof in writing, the booth arrives calibrated to the brand palette and layout. Apex ships to a Lower Mainland office, downtown hotel or designated show warehouse, with canopy pricing available in CAD.'
     ],
     whyExhibit:
-      'Vancouver gives exhibitors access to Canadian and Asia-Pacific buyers in one place: the city is Canada’s gateway to the Pacific, headquarters to many mining and resource companies, and a major centre for film, visual effects and software. Large technology and consumer shows draw tens of thousands of visitors to the waterfront halls, while the surrounding hotels host a steady run of association meetings and industry conferences. A coordinated set of displays — backdrop, banner stands, table cover and a canopy for summer outdoor events — lets a small team present like a large one.',
+      'Vancouver gives exhibitors access to Canadian and Asia-Pacific buyers in one convention market. Mining, clean energy, marine, technology and consumer shows fill waterfront halls, while Burnaby and Richmond hotels host association tabletop events. A coordinated display kit helps a compact booth present like a larger stand.',
     conventionCenters: [
-      { name: 'Vancouver Convention Centre', desc: 'Two connected waterfront buildings on Coal Harbour — the West building, known for its living roof, and the East building beside Canada Place — hosting the city’s largest trade shows and conferences.' },
-      { name: 'PNE Forum & Pacific Coliseum', desc: 'Event halls on the Hastings Park fairgrounds in East Vancouver, used for consumer shows, sales and community expos.' },
-      { name: 'Downtown hotel ballrooms', desc: 'Hotels around Coal Harbour and the downtown core host association meetings, breakout sessions and smaller industry conferences within walking distance of the Convention Centre.' }
+      { name: 'Vancouver Convention Centre', desc: 'East and West buildings on the Coal Harbour waterfront host flagship conferences, mining conventions and green-building expos. Daylight along the seawall favors matte tension fabric and SEG graphics.' },
+      { name: 'PNE Forum & Pacific Coliseum', desc: 'Hastings Park halls in East Vancouver used for consumer shows, regional food markets and home-and-garden fairs with fast-moving foot traffic.' },
+      { name: 'Burnaby and Richmond conference hotels', desc: 'Ballrooms near Metrotown and YVR host technology, forestry and healthcare tabletop showcases that favor compact stands and slim pop-up walls.' }
     ],
     industries: [
       ['Technology & software', 'A large start-up and software sector, and a flagship Web Summit event, bring international technology audiences to the city.'],
@@ -1598,7 +1598,7 @@ export const CITY_DETAIL = {
     productSections: [
       {
         h2: 'Trade Show Booth Displays in Vancouver',
-        body: 'A strong Vancouver booth is usually a handful of coordinated exhibition displays rather than a custom-built structure, which suits the 10×10 and 10×20 spaces most exhibitors book at the Vancouver Convention Centre. Start with a step & repeat or tension-fabric backdrop as the booth wall, add one or two retractable banner stands at the aisle, dress the demo table with a printed table cover, and bring a canopy for summer outdoor events — together they work as custom trade show displays built around your brand. Ordering the set from one supplier keeps colours matched across every piece, so a compact booth looks deliberate and complete. Everything travels in cases that fit a car or a checked bag, and each item is printed to order with a free artwork proof before it ships to Vancouver.',
+        body: 'A Vancouver trade show booth is usually a handful of coordinated exhibition displays for 10×10 and 10×20 spaces at the Convention Centre. Start with a step and repeat or tension-fabric backdrop, add retractable banner stands at the aisle, dress the demo table with a printed table cover, and bring a canopy for summer outdoor events. Ordering these custom trade show displays and trade show booth displays together keeps colours matched so a compact booth looks deliberate. Cases fit a car or checked bag, and each item prints to order after a free artwork proof before it ships to Vancouver.',
         links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
       },
       {
@@ -1676,7 +1676,7 @@ export const CITY_DETAIL = {
     productSections: [
       {
         h2: 'Trade Show Booth Displays in Nashville',
-        body: 'Nashville puts two audiences in front of you — healthcare executives at Music City Center conventions and the music, hospitality and publishing worlds that fill the rest of the calendar — and a coordinated set of exhibition displays works for both. A step & repeat or tension-fabric backdrop builds the brand wall, retractable banner stands carry a single clear message at the aisle, a printed table cover finishes the demo or signing table, and a canopy covers the outdoor activations that downtown and Broadway-adjacent events invite. Buying these custom trade show displays together keeps colors matched. It all prints to order, packs down into a case or tube, and ships to Nashville.',
+        body: 'Nashville puts two audiences in front of you — healthcare executives at Music City Center conventions and the music, hospitality and publishing worlds that fill the rest of the calendar — and a coordinated set of exhibition displays works for both. Music City Center aisles reward a step and repeat or tension-fabric booth wall, portable retractable banner stands with one clear aisle message, a printed table cover on the demo or signing table, and a canopy for Broadway-adjacent outdoor activations. Buying these custom trade show displays together keeps colors matched across a medical meeting and a music-industry booth. It all prints to order, packs down into a case or tube, and ships to Nashville.',
         links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
       },
       {
@@ -1854,6 +1854,167 @@ export const CITY_DETAIL = {
       {
         h2: 'Custom Trade Show Table Covers in Charlotte',
         body: 'Most Charlotte booth conversations happen seated at a table with a proposal, a rate sheet or a parts catalog between you — which makes the table the most-photographed and most-used surface you have. A custom printed table cover replaces rented house linen with your colors and logo at exactly the height Charlotte buyers read, on a demo station and a registration desk alike. Fitted stretch covers pull taut for the polished look finance and energy exhibitors want; pleated covers give a traditional draped front for association and healthcare events. Both close on all four sides to hide storage, print full-color, fold flat, and machine wash after a humid Carolina show weekend.',
+        links: [{ label: 'Table covers', to: '/table-covers' }, { label: 'Pleated table covers', to: '/products/pleated-table-covers' }, { label: 'Stretch table covers', to: '/products/stretch-table-covers' }]
+      }
+    ]
+  },
+
+  edmonton: {
+    categoryLocal: {
+      'trade-show-canopies': 'Edmonton canopies work across EXPO Centre lots, river-valley festivals and Capital Region roadshows in Nisku, Leduc and Sherwood Park. Prairie weather shifts quickly: summer sun, afternoon squalls and gusts across open pavement all argue for a printed top, walls that drop fast, and ballast on every leg. A 10×10 covers a standard pad; a 10×20 reads as a pavilion on a wide outdoor aisle. Configure walls with the tent so the first event already has shade and a logo backdrop.',
+      'banner-stands': 'Edmonton exhibitors often move between the Convention Centre, hotel ballrooms and an outdoor pad in the same week. Retractable banner stands ride in a padded case between those rooms, X-stands cover registration desks, and a tabletop banner brands a counter without taking floor space. Keep headlines short so visitors crossing a high-bay hall can read the offer while walking. A slim case also fits a pickup used for Capital Region roadshows.',
+      'trade-show-backdrops': 'Capital Region energy, agriculture and construction shows photograph equipment demos and speaker sessions. A step and repeat wall gives those photos a repeating logo; a tension-fabric wall gives a booth a seamless back under bright hall lighting. Both frames pack for a drive up the QEII or a short hop from the EXPO Centre hotels. Replaceable graphics let a dealer refresh messaging between a spring expo and a fall association meeting.',
+      'table-covers': 'Edmonton booths lean on the table for literature, samples and tablet demos. A fitted stretch cover stays put when a door opens onto a windy lot, while a pleated cover suits a quieter indoor association table. Both hide crates through a long move-in and wash after a dusty outdoor weekend. Pairing the cover with a matching banner keeps the booth readable from the aisle. A spare cover is easy to pack when a crew works two Capital Region dates in one week.'
+    },
+    categoryMeta: {
+      'trade-show-canopies': 'Order custom printed canopy tents shipped to Edmonton, AB. 10x10, 10x15 and 10x20 branded pop-up tents with CAD pricing and free artwork proofs.',
+      'banner-stands': 'Retractable banner stands for Edmonton Convention Centre and EXPO Centre booths. Portable aisle displays printed to order with a free artwork proof.',
+      'trade-show-backdrops': 'Step and repeat and tension fabric backdrops for Edmonton trade shows. Seamless photo-ready walls printed to order with a free artwork proof.',
+      'table-covers': 'Custom printed table covers for Edmonton booths and outdoor pads. Fitted and pleated covers that stay tidy in prairie wind, with a free proof.'
+    },
+    metaDescription:
+      'Custom trade show displays for Edmonton EXPO Centre and Convention Centre booths, printed to order with a free artwork proof and shipping across Alberta.',
+    specTable: specTableFor('Edmonton'),
+    answer:
+      'Edmonton hosts energy, agriculture, construction and summer festival events at the EXPO Centre and Convention Centre. Apex prints custom displays and canopy tents and ships them to Edmonton and the Capital Region.',
+    overview: [
+      'Edmonton’s business calendar spans heavy-industry yards, agricultural showcases, construction expos and a busy summer festival season. Exhibitors work indoor halls and outdoor pads, so hardware has to handle sun, squalls and gusts across open lots.',
+      'Apex manufactures made-to-order graphics and ships them to Edmonton businesses, job sites and venue docks. Nothing goes to press until you sign off on a complimentary digital proof.'
+    ],
+    whyExhibit:
+      'Edmonton concentrates energy, agriculture, construction and public-sector buyers in one Capital Region market. Convention halls, outdoor exhibitor pads and community festivals keep exhibitors busy from spring through fall. A coordinated kit of canopy, banners, backdrop and table cover helps a small crew present clearly indoors and out.',
+    conventionCenters: [
+      { name: 'Edmonton EXPO Centre', desc: 'Northlands halls and grounds host energy forums, farm and ranch exhibitions, home shows and outdoor-adjacent lot activations.' },
+      { name: 'Edmonton Convention Centre', desc: 'A downtown venue overlooking the river valley, used for B2B summits and association meetings.' },
+      { name: 'Churchill Square and river-valley grounds', desc: 'Downtown festival and market spaces where outdoor booths need shade, wind walls and weighted canopy legs.' }
+    ],
+    industries: [
+      ['Energy and industrial', 'Equipment yards, energy forums and supplier roadshows fill the Capital Region calendar.'],
+      ['Agriculture', 'Farm and ranch exhibitions bring producers and equipment dealers to Edmonton halls and lots.'],
+      ['Construction', 'Construction expos and job-site demonstrations need portable branding that survives outdoor pads.'],
+      ['Festivals and community events', 'Summer festivals, charity runs and markets put canopies on plazas and park paths.']
+    ],
+    climate:
+      'Edmonton has a continental prairie climate: warm summer days, sudden afternoon storms, and cold winters that push most exhibiting indoors. Outdoor season still matters, because festival lots and EXPO Centre grounds see strong sun and gusty wind. Weight every canopy leg on pavement, keep walls ready to drop, and choose dye-sublimated fabric that holds color through repeated outdoor use. Chinook swings can change a mild afternoon into a windy evening with little warning.',
+    planning:
+      'Large Edmonton shows route freight through the official contractor, often with an advance warehouse before move-in. Portable displays pack into a case or tube and avoid much of that handling. Approve artwork early: canopy tents and table covers run 6–8 business days after proof approval, or 2–3 business days with rush, before courier transit to Alberta.',
+    bestDisplays:
+      'For an indoor Edmonton booth, start with a tension-fabric backdrop or step and repeat, add retractable banner stands at the aisle, and finish the table with a fitted cover. For EXPO Centre lots, festivals and Capital Region roadshows, a weighted canopy with printed walls is the outdoor kit. Tabletop and X-stand banners suit hotel ballrooms and registration desks.',
+    faqs: [
+      { q: 'Do you ship trade show displays and canopies to Edmonton?', a: 'Yes. Apex ships custom-printed displays and canopy tents to Edmonton and across Alberta — to a business, hotel, job site or venue dock. Everything is made to order with a free artwork proof, and canopy production runs 6–8 business days (2–3 with rush) before transit.' },
+      { q: 'Can Edmonton businesses order in Canadian dollars?', a: 'Yes. Canopy pricing is available in CAD or USD, and the team can confirm totals and shipping estimates for Edmonton deliveries before you place an order.' },
+      { q: 'How early should I order for an Edmonton show?', a: 'Count backward from the in-hands date. Canopy tents and table covers take 6–8 business days after written proof approval, or 2–3 with rush, plus courier transit to Alberta.' },
+      { q: 'Can trade show canopies be shipped to the Edmonton EXPO Centre?', a: 'Yes. Apex ships to any Edmonton address you provide, including the EXPO Centre. We do not have a special delivery arrangement with the venue, so give us the exact receiving address and follow the show’s current freight, labeling and delivery-window requirements, or use the official advance warehouse.' },
+      { q: 'Which displays work best inside the Edmonton Convention Centre?', a: 'Fabric backdrops, retractable banner stands and fitted table covers work best inside the Edmonton Convention Centre because they set up without tools. Use a tension-fabric wall as the booth back and keep canopies for outdoor pads.' },
+      { q: 'Do outdoor canopy tents need weights in Edmonton?', a: 'Yes. Prairie gusts arrive quickly and many festival plazas are paved, so a weight bag on every leg is the usual requirement. Stakes work only on turf where the organizer allows them.' },
+      { q: 'Do you print step and repeat backdrops for Edmonton events?', a: 'Yes. Step and repeat backdrops and tension-fabric walls are printed to order for Edmonton booths, speaker sessions and sponsor photos, then shipped to your venue or business address.' },
+      { q: 'Is rush production available for Edmonton exhibitors?', a: 'Yes. A 2–3 business day rush is available on canopy tents and table covers at checkout. Rush shortens printing only; courier transit to Alberta is added afterward.' }
+    ],
+    productSections: [
+      {
+        h2: 'Trade Show Booth Displays in Edmonton',
+        body: 'An Edmonton trade show booth often splits time between an indoor hall and an outdoor pad. Build custom trade show displays from a tension-fabric or step and repeat backdrop, retractable banner stands at the aisle, a printed table cover on the demo table, and a weighted canopy for lot activations. Ordering these trade show booth displays and exhibition displays together keeps colors matched across a 10×10 indoor space and a festival footprint. Everything prints to order after a free artwork proof and ships to Edmonton in cases that fit a car or cargo van.',
+        links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
+      },
+      {
+        h2: 'Custom Canopy Tents in Edmonton',
+        body: 'Custom canopy tents are the outdoor workhorse for Edmonton EXPO Centre lots, river-valley festivals and Capital Region roadshows. A printed 10×10 covers a standard pad, a 10×15 fits a counter plus seating, and a 10×20 reads as a pavilion on a wide aisle. Weight every leg on pavement, add half walls or a full back wall for wind and glare, and pair the tent with flags for roadside visibility. Configure walls online for instant pricing; dye-sublimated tops hold color through repeated prairie use and pack down for the next Nisku or Sherwood Park stop.',
+        links: [{ label: 'Custom canopy tents', to: '/custom-canopies' }, { label: '10×10 canopy tent', to: '/products/canopy-tent-10x10' }, { label: '10×15 canopy tent', to: '/products/canopy-tent-10x15' }, { label: '10×20 canopy tent', to: '/products/canopy-tent-10x20' }]
+      },
+      {
+        h2: 'Trade Show Backdrops & Backdrop Printing in Edmonton',
+        body: 'Edmonton energy, agriculture and construction events photograph demos and speaker sessions, so backdrop printing does booth duty and press duty. A step and repeat repeats the logo for sponsor photos; a straight tension-fabric wall gives one seamless graphic for a clean booth back under bright hall lights. Both frames pack for a drive across the Capital Region and take a replaceable print, so the next campaign is a reprint rather than a new frame. The same wall can move from an EXPO Centre booth to an evening association reception without hiring install labor on site.',
+        links: [{ label: 'Trade show backdrops', to: '/backdrops' }, { label: 'Step & repeat backdrop', to: '/products/step-and-repeat-backdrop' }, { label: 'Tension fabric display', to: '/products/straight-tension-fabric-display' }]
+      },
+      {
+        h2: 'Banner Stands & Retractable Banner Stands in Edmonton',
+        body: 'Banner stands move easily between the Edmonton Convention Centre, hotel ballrooms and an outdoor pad. Retractable banner stands hold an aisle headline in a weighted base; X-stand banners cover registration desks; tabletop banners brand a counter. All three set up without tools, pack into slim cases, and take replaceable graphics so one set of hardware can work several Capital Region events before anything needs reprinting. A padded case also rides in a pickup used for Leduc or Nisku supplier days, which keeps a small Edmonton team from booking extra freight for a short hop.',
+        links: [{ label: 'Banner stands', to: '/banner-stands' }, { label: 'Standard retractable', to: '/products/standard-retractable-banner' }, { label: 'X-stand banner', to: '/products/x-stand-banner' }, { label: 'Table top banner', to: '/products/table-top-banner-stand' }]
+      },
+      {
+        h2: 'Custom Trade Show Table Covers in Edmonton',
+        body: 'A custom printed table cover turns a rented Edmonton demo or registration table into branded space. Fitted stretch covers stay taut when a hall door opens onto a windy lot; pleated covers suit a quieter indoor association table. Both close on four sides to hide crates, print full color, pack flat, and machine wash after a dusty outdoor weekend. Pair a cover with a matching banner and the booth reads as one design from the aisle and from the conversation at the table. The cover also hides sample cases during a long EXPO Centre move-in.',
+        links: [{ label: 'Table covers', to: '/table-covers' }, { label: 'Pleated table covers', to: '/products/pleated-table-covers' }, { label: 'Stretch table covers', to: '/products/stretch-table-covers' }]
+      }
+    ]
+  },
+
+  toronto: {
+    categoryLocal: {
+      'trade-show-canopies': 'Toronto outdoor exhibiting clusters around Exhibition Place lots, waterfront festivals and plaza activations rather than a year-round desert calendar. Lake Ontario wind is the constant, and most downtown sites are paved, so ballast every canopy leg. A printed top gives shade on long summer days and a dry counter when a lake breeze brings a shower. Order walls with the tent so the first GTA event already has a logo backdrop.',
+      'banner-stands': 'Toronto exhibitors often walk from a downtown hotel to MTCC or ride GO Transit to an airport-corridor hall. Retractable banner stands travel in a padded case that fits a trunk or rolling cart, which matters when freight elevators and marshalling yards slow bulky crates. X-stands cover breakout rooms; tabletop banners brand a counter in a crowded aisle. Replaceable graphics let a team change the headline between a mining conference and a retail show.',
+      'trade-show-backdrops': 'GTA conferences photograph keynotes, investor meetings and sponsor step-offs. A step and repeat wall keeps a logo grid readable in a cropped photo; a tension-fabric wall gives an MTCC or Enercare booth a seamless back under hall lighting. Both frames pack into rolling cases that move from freight elevators to the booth without a forklift. The same hardware can serve a downtown gala the evening after the show floor closes.',
+      'table-covers': 'Toronto booths use the table for literature, devices and bilingual handouts. A fitted stretch cover stays tidy under demo hardware; a pleated cover suits a formal financial-district reception. Both hide storage through a downtown move-in and wash between MTCC, Enercare and Mississauga shows. A matching runner can finish a narrow counter when a full cover would hide product samples. Packing flat matters when the kit has to ride a freight elevator rather than a crate.'
+    },
+    categoryMeta: {
+      'trade-show-canopies': 'Custom canopy tents for Toronto and GTA festivals, Exhibition Place lots and outdoor activations. Dye-sub graphics, instant pricing and a free proof.',
+      'banner-stands': 'Retractable banner stands for MTCC, Enercare Centre and Mississauga expos. Portable aisle displays printed to order with a free artwork proof.',
+      'trade-show-backdrops': 'Step and repeat and tension fabric backdrops for Toronto trade shows and galas. Seamless photo-ready walls with a free artwork proof.',
+      'table-covers': 'Custom printed table covers for Toronto and GTA booths. Fitted and pleated covers that pack flat for downtown move-in, with a free proof.'
+    },
+    metaDescription:
+      'Custom trade show displays for MTCC and Enercare Centre booths in Toronto — banner stands, backdrops and table covers, made to order with a free proof.',
+    specTable: specTableFor('Toronto'),
+    answer:
+      'Toronto and the Greater Toronto Area host national conventions at MTCC, Enercare Centre and airport-corridor halls. Apex prints custom trade show displays and ships them across Toronto, Mississauga, Vaughan and Markham.',
+    overview: [
+      'As Canada’s financial, technology, mining and retail headquarters, the GTA runs a nonstop slate of conventions, investor summits and consumer expos. Downtown ballrooms and Pearson-area halls create crowded aisles, tight loading docks and buyers who expect agency-grade presentation.',
+      'Apex produces custom-printed exhibits to order. Before printing starts, you receive a complimentary digital proof so logos, type and bilingual English/French lines can be checked in writing. Finished displays ship to GTA offices, downtown hotels and venue warehouses.'
+    ],
+    whyExhibit:
+      'Toronto concentrates finance, technology, mining, healthcare and retail buyers in one metro. MTCC beside Union Station, Enercare Centre on the Exhibition Place waterfront, and the International Centre near Pearson keep exhibitors moving between freight elevators, GO Transit and Highway 401 halls. A coordinated display kit helps a compact booth present clearly in crowded GTA aisles where bilingual handouts and agency-grade graphics are expected.',
+    conventionCenters: [
+      { name: 'Metro Toronto Convention Centre', desc: 'North and South Buildings beside Union Station host mining, tech, healthcare and financial conferences with downtown marshalling and freight elevators.' },
+      { name: 'Enercare Centre', desc: 'Exhibition Place halls on the Lake Ontario waterfront house large consumer, boat, home and food-service exhibitions.' },
+      { name: 'International Centre and Toronto Congress Centre', desc: 'Airport-corridor halls in Mississauga and Etobicoke used for manufacturing, logistics, franchise and wholesale buying shows.' }
+    ],
+    industries: [
+      ['Finance and professional services', 'Investor summits and association meetings fill downtown Toronto halls throughout the year.'],
+      ['Technology', 'National tech conferences and software events draw GTA and international buyers to MTCC.'],
+      ['Mining and resources', 'Toronto’s mining headquarters cluster supports major exploration and investment conferences.'],
+      ['Retail and consumer goods', 'Enercare Centre hosts large consumer, home and food-service exhibitions with weekend crowds.'],
+      ['Manufacturing and logistics', 'Airport-corridor halls serve wholesale, franchise and industrial buying shows.']
+    ],
+    climate:
+      'Toronto has four distinct seasons: humid summers, cold snowy winters, and shoulder months with lake wind off Ontario. Most flagship shows are indoors, but Exhibition Place lots and waterfront festivals still need weighted canopies and walls that drop quickly. Winter move-ins mean protecting graphics from snow and salt in transit. Dye-sublimated fabric packs cleanly and rehangs without vinyl glare under hall lights.',
+    planning:
+      'MTCC and other large GTA venues use scheduled marshalling and official freight contractors, often with an advance warehouse before move-in. Portable displays pack into rolling cases that suit downtown elevators. Approve artwork early: table covers and canopy tents run 6–8 business days after proof approval, or 2–3 business days with rush, before courier transit across Ontario.',
+    bestDisplays:
+      'For an MTCC booth, start with an SEG or tension-fabric wall that can ride a freight elevator, add retractable banner stands at the aisle, and finish the table with a fitted cover that can carry bilingual English and French lines. For Enercare consumer shows, high-contrast graphics and double-sided aisle signs help in weekend crowds along the Exhibition Place avenues. For Mississauga and Etobicoke halls, modular kits that assemble without tools suit two-day B2B sprints off Highway 401. Keep a weighted canopy for Exhibition Place lots where lake wind is the constant.',
+    faqs: [
+      { q: 'Do you ship trade show displays to Toronto?', a: 'Yes. Apex ships custom-printed trade show displays across Toronto and the GTA — to a commercial office, downtown hotel or designated advance warehouse. Everything is made to order with a free artwork proof, and production timing is listed on each product page before transit.' },
+      { q: 'Can you print bilingual English and French graphics for Toronto events?', a: 'Yes. Because every graphic is custom printed from your approved digital proof, you can include English, French or dual-language layouts on a backdrop, banner stand or table cover.' },
+      { q: 'How early should GTA teams approve artwork?', a: 'Subtract courier transit days and the item’s production window from the advance-warehouse cutoff or hotel delivery date. Approving the digital proof promptly locks in the production slot. Table covers and canopies run 6–8 business days (2–3 with rush).' },
+      { q: 'Can trade show displays be shipped to the Metro Toronto Convention Centre?', a: 'Yes. Apex ships to any Toronto address you provide, including MTCC. We do not have a special delivery arrangement with the venue, so give us the exact receiving address and follow the show’s current freight, labeling and delivery-window requirements, or use the official advance warehouse.' },
+      { q: 'Which displays work best inside MTCC and Enercare Centre?', a: 'Lightweight SEG systems, tension-fabric walls, retractable banner stands and fitted table covers work best inside MTCC and Enercare Centre because they travel in rolling cases and set up without tools.' },
+      { q: 'Do outdoor canopy tents work for Toronto events?', a: 'Yes. A printed canopy suits Exhibition Place lots and waterfront festivals. Weight every leg for lake wind, and add walls for shade and a logo backdrop. Keep canopies for outdoor pads rather than indoor inline booths.' },
+      { q: 'Do you print step and repeat backdrops for Toronto shows?', a: 'Yes. Step and repeat backdrops and tension-fabric walls are printed to order for Toronto booths, keynotes and sponsor photos, then shipped to your venue or business address.' },
+      { q: 'Is rush production available for Toronto exhibitors?', a: 'Yes. A 2–3 business day rush is available on many instant-priced products, including table covers and canopies. Rush shortens printing only; courier transit across the GTA is added afterward.' }
+    ],
+    productSections: [
+      {
+        h2: 'Trade Show Booth Displays in Toronto',
+        body: 'Downtown Toronto move-in is a freight-elevator problem as much as a design problem. An SEG or tension-fabric backdrop, retractable banner stands, a printed table cover and a weighted canopy for Exhibition Place lots give a compact MTCC footprint the presence of a larger stand. Those custom trade show displays, trade show booth displays and exhibition displays should share one palette, including bilingual lines where the audience needs them. Rolling cases beat wood crates on Union Station docks, and every graphic prints to order after the free artwork proof before it ships to a GTA hotel or warehouse.',
+        links: [{ label: 'Shop all trade show displays', to: '/trade-show-displays' }, { label: 'Trade show booth packages', to: '/trade-show-booth-packages' }]
+      },
+      {
+        h2: 'Custom Canopy Tents in Toronto',
+        body: 'Custom canopy tents come into their own at Toronto outdoor events on Exhibition Place lots, waterfront festivals, community events and GTA plaza activations. Lake Ontario wind and paved downtown sites mean ballast on every leg. A printed 10×10 covers a standard pad, a 10×15 adds seating, and a 10×20 reads across a wide outdoor aisle. Configure printed walls online for instant pricing; dye-sublimated tops hold color through a humid Toronto summer and pack away for the next event. Half walls cut glare on demo tablets without closing the booth to foot traffic, and a full back wall adds a clean logo field.',
+        links: [{ label: 'Custom canopy tents', to: '/custom-canopies' }, { label: '10×10 canopy tent', to: '/products/canopy-tent-10x10' }, { label: '10×15 canopy tent', to: '/products/canopy-tent-10x15' }, { label: '10×20 canopy tent', to: '/products/canopy-tent-10x20' }]
+      },
+      {
+        h2: 'Trade Show Backdrops & Backdrop Printing in Toronto',
+        body: 'Toronto conferences photograph keynotes, investor meetings and sponsor step-offs, so backdrop printing is part of the booth plan. A step and repeat repeats the logo for press and social photos; a straight tension-fabric wall gives one seamless graphic for an MTCC or Enercare booth back. Both frames pack into rolling cases for freight elevators and take replaceable prints, so the next GTA campaign is a reprint rather than a new frame. The same wall can move from the show floor to an evening reception without a second crate or a hired install crew.',
+        links: [{ label: 'Trade show backdrops', to: '/backdrops' }, { label: 'Step & repeat backdrop', to: '/products/step-and-repeat-backdrop' }, { label: 'Tension fabric display', to: '/products/straight-tension-fabric-display' }]
+      },
+      {
+        h2: 'Banner Stands & Retractable Banner Stands in Toronto',
+        body: 'Banner stands are the pieces that survive a downtown Toronto week. Retractable banner stands hold an aisle headline in a weighted base; X-stand banners cover breakout rooms; tabletop banners brand a counter without eating floor space. All three set up without tools, fit a trunk or rolling cart, and take replaceable graphics so one set of hardware can work MTCC, Enercare and a Mississauga hall before anything needs reprinting. That portability matters when a team is moving between Union Station hotels and an airport-corridor venue on the same Toronto show day without a freight elevator booking.',
+        links: [{ label: 'Banner stands', to: '/banner-stands' }, { label: 'Standard retractable', to: '/products/standard-retractable-banner' }, { label: 'X-stand banner', to: '/products/x-stand-banner' }, { label: 'Table top banner', to: '/products/table-top-banner-stand' }]
+      },
+      {
+        h2: 'Custom Trade Show Table Covers in Toronto',
+        body: 'A custom printed table cover turns a rented Toronto demo or registration table into branded space. Fitted stretch covers stay tidy under devices and bilingual handouts; pleated covers suit a formal reception. Both close on four sides to hide storage through a downtown move-in, print full color, pack flat, and machine wash between MTCC, Enercare and airport-corridor shows. Pair a cover with a matching banner and the booth reads as one design from the aisle and from the conversation at the table. A spare cover is easy to keep in the rolling case for the next GTA date.',
         links: [{ label: 'Table covers', to: '/table-covers' }, { label: 'Pleated table covers', to: '/products/pleated-table-covers' }, { label: 'Stretch table covers', to: '/products/stretch-table-covers' }]
       }
     ]

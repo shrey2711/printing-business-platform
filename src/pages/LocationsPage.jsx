@@ -37,6 +37,21 @@ export default function LocationsPage() {
         </div>
       </section>
 
+      <section className="section-block-bare">
+        <h2 className="section-title">Canopy cities</h2>
+        <p className="muted" style={{ marginTop: '-0.4rem', marginBottom: '0.9rem' }}>
+          Custom canopy tents printed and shipped to cities with a live canopy page.
+        </p>
+        <div className="loc-grid">
+          {SEO_CITIES.filter((c) => isCategoryCityLive('trade-show-canopies', c.slug)).map((c) => (
+            <Link className="loc-chip" to={`/trade-show-canopies/${c.slug}`} key={`canopy-${c.slug}`}>
+              <span className="loc-abbr">{c.abbr}</span>
+              <span>{c.city} canopies</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {regions.map((region) => {
         const inRegion = territories.filter((s) => s.region === region && INDEXED_STATES.has(s.slug));
         if (!inRegion.length) return null;
