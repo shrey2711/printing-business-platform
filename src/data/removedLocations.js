@@ -32,6 +32,14 @@ export const isStateLive = (stateSlug) => INDEXED_STATES.has(stateSlug);
 // None of these had a click or an impression in Search Console over 90 days.
 const THIN_CATEGORIES = new Set(['trade-show-backdrops', 'table-covers']);
 
+// Batch 1 (2026-12-23) opens only these Location × Product URLs for the two
+// newly added cities. Other Edmonton/Toronto category combinations stay gated
+// until a later batch, even if uniqueness would otherwise pass.
+const BATCH1_CITY_CATEGORIES = {
+  edmonton: new Set(['trade-show-canopies']),
+  toronto: new Set(['trade-show-displays'])
+};
+
 // Whether a category x city page existed before the 2026-10-28 removal. Only
 // the redirect generator below uses this, so retired URLs keep the 301
 // destinations they already had (owner rule: do not change those redirects).
@@ -41,6 +49,10 @@ const categoryCityPlanned = (catSlug, citySlug) => {
   if (!(city && lc && city.tier <= 2 && planOf(city, lc).indexable)) return false;
   if (productPageFor(catSlug, citySlug)) return false;
   if (THIN_CATEGORIES.has(catSlug)) return false;
+  const batch1 = BATCH1_CITY_CATEGORIES[citySlug];
+  if (batch1 && !batch1.has(catSlug)) return false;
+  // Batch 1 must not newly expose pages that were already redirected on main.
+  if (catSlug === 'trade-show-displays' && citySlug === 'nashville') return false;
   return true;
 };
 
@@ -89,6 +101,13 @@ export function removedLocationRedirects() {
     '/locations/texas/dallas': '/locations/texas'
   };
   for (const row of out) if (retarget[row.source]) row.destination = retarget[row.source];
+  // Keep pre-existing legacy destinations unchanged. Batch 1 only restores the
+  // two 410 display URLs and adds new Edmonton/Toronto category URLs.
+  const preserve = {
+    '/locations/alberta/edmonton': '/locations/alberta',
+    '/locations/ontario/toronto': '/locations/ontario'
+  };
+  for (const row of out) if (preserve[row.source]) row.destination = preserve[row.source];
   cache = out;
   return out;
 }

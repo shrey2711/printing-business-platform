@@ -1101,6 +1101,10 @@ export const locationRedirects = [
     "destination": "/custom-canopies"
   },
   {
+    "source": "/trade-show-canopies/toronto",
+    "destination": "/trade-show-displays/toronto"
+  },
+  {
     "source": "/trade-show-displays/nashville",
     "destination": "/trade-show-displays"
   },
@@ -1130,6 +1134,10 @@ export const locationRedirects = [
   },
   {
     "source": "/trade-show-displays/san-antonio",
+    "destination": "/trade-show-displays"
+  },
+  {
+    "source": "/trade-show-displays/edmonton",
     "destination": "/trade-show-displays"
   },
   {
@@ -1175,6 +1183,14 @@ export const locationRedirects = [
   {
     "source": "/banner-stands/san-antonio",
     "destination": "/banner-stands"
+  },
+  {
+    "source": "/banner-stands/edmonton",
+    "destination": "/banner-stands"
+  },
+  {
+    "source": "/banner-stands/toronto",
+    "destination": "/trade-show-displays/toronto"
   },
   {
     "source": "/trade-show-backdrops/las-vegas",
@@ -1277,6 +1293,14 @@ export const locationRedirects = [
     "destination": "/backdrops"
   },
   {
+    "source": "/trade-show-backdrops/edmonton",
+    "destination": "/backdrops"
+  },
+  {
+    "source": "/trade-show-backdrops/toronto",
+    "destination": "/trade-show-displays/toronto"
+  },
+  {
     "source": "/table-covers/las-vegas",
     "destination": "/custom-table-covers-las-vegas"
   },
@@ -1375,5 +1399,13 @@ export const locationRedirects = [
   {
     "source": "/table-covers/san-antonio",
     "destination": "/table-covers"
+  },
+  {
+    "source": "/table-covers/edmonton",
+    "destination": "/table-covers"
+  },
+  {
+    "source": "/table-covers/toronto",
+    "destination": "/trade-show-displays/toronto"
   }
 ];

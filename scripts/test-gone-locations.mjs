@@ -1,7 +1,7 @@
 // Gate for the location pages removed for good on 2026-10-28 (owner decision;
 // list in src/data/goneLocations.js). Each must answer 410 Gone and leave no
 // trace on the site. Fails when:
-//  (a) the gone list is not the 70 removed URLs, or overlaps a kept page;
+//  (a) the gone list is not the 68 removed URLs, or overlaps a kept page;
 //  (b) any sitemap lists a gone URL;
 //  (c) any built HTML page links to a gone URL (relative or absolute href),
 //      or a prerendered file exists for one (Vercel would serve it as a 200);
@@ -26,7 +26,7 @@ const notes = [];
 if (!existsSync(`${DIST}/index.html`)) { console.error('dist/ missing — run npm run build first'); process.exit(1); }
 
 // (a) The list itself.
-if (GONE_LOCATION_PATHS.length !== 70) fails.push(`gone list has ${GONE_LOCATION_PATHS.length} entries, expected 70`);
+if (GONE_LOCATION_PATHS.length !== 68) fails.push(`gone list has ${GONE_LOCATION_PATHS.length} entries, expected 68`);
 if (GONE_PATHS.size !== GONE_LOCATION_PATHS.length) fails.push('gone list has duplicates');
 for (const p of GONE_LOCATION_PATHS) {
   if (!/^\/[a-z0-9/-]+$/.test(p) || p.endsWith('/')) fails.push(`malformed gone path ${p}`);
@@ -36,7 +36,8 @@ for (const p of GONE_LOCATION_PATHS) {
 const KEPT = [
   '/locations', '/step-and-repeat-backdrop-chicago', '/custom-canopy-tents-chicago', '/custom-banners-los-angeles',
   '/locations/colorado', '/locations/indiana', '/locations/louisiana', '/locations/massachusetts', '/locations/tennessee',
-  '/trade-show-displays/chicago', '/trade-show-displays/los-angeles', '/trade-show-canopies/seattle', '/trade-show-canopies/miami',
+  '/trade-show-displays/chicago', '/trade-show-displays/los-angeles', '/trade-show-displays/vancouver', '/trade-show-displays/las-vegas',
+  '/trade-show-displays/toronto', '/trade-show-canopies/edmonton', '/trade-show-canopies/seattle', '/trade-show-canopies/miami',
   '/custom-canopy-tents-los-angeles', '/retractable-banner-stands-los-angeles', '/retractable-banner-stands-chicago',
   '/custom-table-covers-los-angeles', '/step-and-repeat-backdrop-los-angeles', '/tension-fabric-display-los-angeles',
   '/tension-fabric-display-chicago', '/locations/california', '/locations/florida', '/locations/georgia', '/locations/illinois',

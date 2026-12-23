@@ -147,8 +147,8 @@ const expect410 = (path) => {
   if (res.headers.get('location')) return `${path} carries a Location header — a 410 is not a redirect`;
   return null;
 };
-check('the gone list holds the 70 removed location URLs', () =>
-  GONE_LOCATION_PATHS.length === 70 && new Set(GONE_LOCATION_PATHS).size === 70 ? null : `${GONE_LOCATION_PATHS.length} entries`);
+check('the gone list holds the 68 removed location URLs', () =>
+  GONE_LOCATION_PATHS.length === 68 && new Set(GONE_LOCATION_PATHS).size === 68 ? null : `${GONE_LOCATION_PATHS.length} entries`);
 check('every gone location URL answers 410', () => {
   const broken = GONE_LOCATION_PATHS.map(expect410).filter(Boolean);
   return broken.length ? `${broken.length} wrong, e.g. ${broken[0]}` : null;
@@ -168,7 +168,8 @@ check('no gone URL is a known route (it would have a prerendered file)', () => {
 check('the kept location pages are still served', () => {
   const kept = ['/locations', '/step-and-repeat-backdrop-chicago', '/custom-canopy-tents-chicago', '/custom-banners-los-angeles',
     '/locations/colorado', '/locations/indiana', '/locations/louisiana', '/locations/massachusetts', '/locations/tennessee',
-    '/trade-show-displays/chicago', '/trade-show-displays/los-angeles', '/trade-show-canopies/seattle', '/locations/california'];
+    '/trade-show-displays/chicago', '/trade-show-displays/los-angeles', '/trade-show-displays/vancouver', '/trade-show-displays/las-vegas',
+    '/trade-show-displays/toronto', '/trade-show-canopies/edmonton', '/trade-show-canopies/seattle', '/locations/california'];
   const broken = kept.map(expectServed).filter(Boolean);
   return broken.length ? broken.join('; ') : null;
 });
