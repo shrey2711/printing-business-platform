@@ -20,7 +20,7 @@ const ORIGIN = 'https://www.apextradeshow.com';
 // Which URL prefixes are "location" pages.
 const isLocationPath = (p) =>
   p.startsWith('/locations/') ||
-  /^\/(trade-show-canopies|trade-show-displays|banner-stands)\/[^/]+$/.test(p);
+  /^\/(trade-show-canopies|trade-show-displays|banner-stands|banners)\/[^/]+$/.test(p);
 
 // Enumerate prerendered pages under dist by walking index.html files.
 const pages = [];

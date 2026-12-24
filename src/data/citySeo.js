@@ -1,5 +1,6 @@
 import { brand } from '../config/brand.js';
 import { INDEXED_STATES } from './stateContent.js';
+import { BANNER_CITIES } from './batch2LocationPages.js';
 
 // City × category local SEO landing pages (from Apex_Trade_Show_US_City_SEO_Keywords.xlsx).
 //
@@ -63,6 +64,16 @@ export const LOCAL_CATEGORIES = [
     productCats: ['table-covers'],
     lead: (c) =>
       `Fitted and pleated table covers printed in your brand colors for ${c.city} booths and events. Turn a rented table at ${c.venue} into finished brand space — made to order and shipped to your ${c.city} address.`
+  },
+  {
+    key: 'banners',
+    slug: 'banners',
+    label: 'Custom Banners',
+    hub: '/banners',
+    hubLabel: 'Banners',
+    productCats: ['banners'],
+    lead: (c) =>
+      `Custom printed banners for ${c.city} businesses, events and job sites. Vinyl, mesh, blockout and fabric banners ship to ${c.city} after you approve a free artwork proof.`
   }
 ];
 
@@ -200,6 +211,6 @@ export const cityWithAbbr = (c) => {
   return (/[.]$/.test(name) || name.includes(c.abbr)) ? name : `${name}, ${c.abbr}`;
 };
 
-export const getSeoCity = (slug) => SEO_CITIES.find((c) => c.slug === slug) || null;
+export const getSeoCity = (slug) => SEO_CITIES.find((c) => c.slug === slug) || BANNER_CITIES.find((c) => c.slug === slug) || null;
 export const getLocalCategory = (key) => LOCAL_CATEGORIES.find((c) => c.key === key) || null;
 export const getLocalCategoryBySlug = (slug) => LOCAL_CATEGORIES.find((c) => c.slug === slug) || null;

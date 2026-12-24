@@ -61,6 +61,7 @@ const expectServed = (path) => {
 };
 
 // --- the defect this file exists for ----------------------------------------
+check('an unapproved banner city URL 404s', () => expect404('/banners/edmonton'));
 check('an unknown .html path 404s', () => expect404('/spam-page.html'));
 check('an unknown .php path 404s', () => expect404('/nonexistent.php'));
 check('an old affiliate URL 404s', () => expect404('/ejaculation-trainer-alpha-package.html'));
@@ -147,13 +148,13 @@ const expect410 = (path) => {
   if (res.headers.get('location')) return `${path} carries a Location header — a 410 is not a redirect`;
   return null;
 };
-check('the gone list holds the 68 removed location URLs', () =>
-  GONE_LOCATION_PATHS.length === 68 && new Set(GONE_LOCATION_PATHS).size === 68 ? null : `${GONE_LOCATION_PATHS.length} entries`);
+check('the gone list holds the 66 removed location URLs', () =>
+  GONE_LOCATION_PATHS.length === 66 && new Set(GONE_LOCATION_PATHS).size === 66 ? null : `${GONE_LOCATION_PATHS.length} entries`);
 check('every gone location URL answers 410', () => {
   const broken = GONE_LOCATION_PATHS.map(expect410).filter(Boolean);
   return broken.length ? `${broken.length} wrong, e.g. ${broken[0]}` : null;
 });
-check('a gone URL with a trailing slash answers 410', () => expect410('/trade-show-displays/orlando/'));
+check('a gone URL with a trailing slash answers 410', () => expect410('/trade-show-displays/boston/'));
 check('a gone URL with a query string answers 410', () => expect410('/locations/arizona?utm_source=x'));
 check('the 410 body is HTML with no robots noindex', () => {
   const res = call('/custom-banners-atlanta');
@@ -169,7 +170,8 @@ check('the kept location pages are still served', () => {
   const kept = ['/locations', '/step-and-repeat-backdrop-chicago', '/custom-canopy-tents-chicago', '/custom-banners-los-angeles',
     '/locations/colorado', '/locations/indiana', '/locations/louisiana', '/locations/massachusetts', '/locations/tennessee',
     '/trade-show-displays/chicago', '/trade-show-displays/los-angeles', '/trade-show-displays/vancouver', '/trade-show-displays/las-vegas',
-    '/trade-show-displays/toronto', '/trade-show-canopies/edmonton', '/trade-show-canopies/seattle', '/locations/california'];
+    '/trade-show-displays/toronto', '/trade-show-canopies/edmonton', '/trade-show-canopies/seattle', '/locations/california',
+    '/trade-show-canopies/miami', '/trade-show-displays/orlando', '/trade-show-displays/new-york', '/banners/calgary', '/banners/winnipeg'];
   const broken = kept.map(expectServed).filter(Boolean);
   return broken.length ? broken.join('; ') : null;
 });

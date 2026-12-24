@@ -67,6 +67,32 @@ const CANOPY_KITS = {
 };
 
 export const kitFor = (kind, footprint, priority) => {
+  if (kind === 'banners') {
+    if (priority === 'wind' || footprint === 'fence-wind') {
+      return [
+        { slug: 'mesh-banner', name: 'Mesh Banner', why: 'Lets wind pass through on fences, perimeters and open sites.' },
+        { slug: '13oz-vinyl-banner', name: '13oz Vinyl Banner', why: 'Solid alternative for sheltered outdoor walls; tie off every grommet.' }
+      ];
+    }
+    if (priority === 'two-sided' || footprint === 'indoor-event') {
+      return [
+        { slug: 'fabric-banner-9oz-wrinkle-free', name: '9oz Wrinkle-Free Fabric Banner', why: 'Soft, smooth finish for indoor sponsor walls, stages and receptions.' },
+        { slug: '18oz-blockout-banner', name: '18oz Blockout Banner', why: 'Blocks show-through where people view the banner from both sides.' },
+        { slug: 'standard-retractable-banner', name: 'Standard Retractable Banner', why: 'Freestanding sign for entrances and registration desks.' }
+      ];
+    }
+    if (footprint === 'outdoor-general') {
+      return [
+        { slug: '13oz-vinyl-banner', name: '13oz Vinyl Banner', why: 'General-purpose indoor/outdoor banner with grommets for tying off.' },
+        { slug: 'a-frame-sign', name: 'A-Frame Sign', why: 'Sidewalk or entrance directional sign beside the banner.' }
+      ];
+    }
+    return [
+      { slug: 'fabric-banner-9oz-wrinkle-free', name: '9oz Wrinkle-Free Fabric Banner', why: 'Booth backdrop with a clean fabric finish.' },
+      { slug: 'deluxe-retractable-banner', name: 'Deluxe Retractable Banner', why: 'Taller freestanding graphic beside the booth.' },
+      { slug: 'stretch-table-covers', name: 'Stretch Table Covers', why: 'Finishes the front table to match the banner.' }
+    ];
+  }
   if (kind === 'canopies') {
     if (footprint === '10x15') return CANOPY_KITS['10x15-indoor'];
     if (footprint === '10x20') return CANOPY_KITS['10x20-festival'];
@@ -79,7 +105,7 @@ export const kitFor = (kind, footprint, priority) => {
   return DISPLAY_KITS['10x10-impact'];
 };
 
-export const DEFAULT_KIT = (kind) => kitFor(kind, kind === 'canopies' ? '10x10' : '10x10', kind === 'canopies' ? 'wind' : 'portable');
+export const DEFAULT_KIT = (kind) => kitFor(kind, kind === 'canopies' ? '10x10' : (kind === 'banners' ? 'indoor-event' : '10x10'), kind === 'canopies' ? 'wind' : (kind === 'banners' ? 'standard' : 'portable'));
 
 export const BATCH1_VENUES = {
   vancouver: {
@@ -320,3 +346,13 @@ export const PROOF_POINTS = [
   'Ships across the US and Canada; canopy pricing is available in USD or CAD',
   'Transit damage reported within 3 days is reshipped under the returns policy'
 ];
+
+export const proofPointsFor = (categorySlug) => (
+  categorySlug === 'banners'
+    ? [
+        'Free digital artwork proof before anything prints',
+        'Ships across the US and Canada to a business, venue or hotel address',
+        'Transit damage reported within 3 days is reshipped under the returns policy'
+      ]
+    : PROOF_POINTS
+);

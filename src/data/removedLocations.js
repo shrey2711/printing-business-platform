@@ -40,10 +40,15 @@ const BATCH1_CITY_CATEGORIES = {
   toronto: new Set(['trade-show-displays'])
 };
 
+// Batch 2 opens only /banners/calgary and /banners/winnipeg. Every other
+// /banners/<city> stays unrouted (404) and is not given a 301.
+const BATCH2_BANNER_CITIES = new Set(['calgary', 'winnipeg']);
+
 // Whether a category x city page existed before the 2026-10-28 removal. Only
 // the redirect generator below uses this, so retired URLs keep the 301
 // destinations they already had (owner rule: do not change those redirects).
 const categoryCityPlanned = (catSlug, citySlug) => {
+  if (catSlug === 'banners') return BATCH2_BANNER_CITIES.has(citySlug);
   const city = SEO_CITIES.find((c) => c.slug === citySlug);
   const lc = LOCAL_CATEGORIES.find((l) => l.slug === catSlug);
   if (!(city && lc && city.tier <= 2 && planOf(city, lc).indexable)) return false;
@@ -82,6 +87,8 @@ export function removedLocationRedirects() {
     }
   }
   for (const lc of LOCAL_CATEGORIES) {
+    // Unapproved /banners/<city> URLs stay 404 rather than gaining a new 301.
+    if (lc.slug === 'banners') continue;
     for (const city of SEO_CITIES) {
       if (categoryCityPlanned(lc.slug, city.slug)) continue;
       const hubLive = categoryCityPlanned(HUB.slug, city.slug);

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { DEFAULT_KIT, kitFor } from '../../data/batch1LocationPages';
+import { BANNER_PRIORITIES, BANNER_USE_CASES } from '../../data/batch2LocationPages';
 
 const DISPLAY_FOOTPRINTS = [
   ['10x10', '10×10 Inline'],
@@ -24,21 +25,24 @@ const CANOPY_ENV = [
   ['festival', 'Roadside / Festival Visibility']
 ];
 
-export default function BoothKitRecommender({ kind }) {
+export default function BoothKitRecommender({ kind, citySlug }) {
   const canopy = kind === 'canopies';
-  const [footprint, setFootprint] = useState(canopy ? '10x10' : '10x10');
-  const [priority, setPriority] = useState(canopy ? 'wind' : 'portable');
+  const banners = kind === 'banners';
+  const bannerUses = BANNER_USE_CASES[citySlug] || BANNER_USE_CASES.calgary;
+  const [footprint, setFootprint] = useState(banners ? 'indoor-event' : '10x10');
+  const [priority, setPriority] = useState(canopy ? 'wind' : (banners ? 'standard' : 'portable'));
   const kit = useMemo(() => kitFor(kind, footprint, priority), [kind, footprint, priority]);
   const fallback = DEFAULT_KIT(kind);
+  const title = canopy ? 'Canopy kit recommender' : (banners ? 'Banner kit recommender' : 'Booth kit recommender');
 
   return (
     <section className="section-block loc-tool" id="kit-recommender">
-      <p className="loc-tool-title"><strong>{canopy ? 'Canopy kit recommender' : 'Booth kit recommender'}</strong></p>
-      <p>Pick a footprint and priority to highlight matching Apex products. Default recommendations stay listed for visitors who do not use the controls.</p>
+      <p className="loc-tool-title"><strong>{title}</strong></p>
+      <p>Pick a {banners ? 'use case and priority' : 'footprint and priority'} to highlight matching Apex products. Default recommendations stay listed for visitors who do not use the controls.</p>
       <div className="loc-tool-grid">
         <fieldset>
-          <legend>Footprint</legend>
-          {(canopy ? CANOPY_FOOTPRINTS : DISPLAY_FOOTPRINTS).map(([id, label]) => (
+          <legend>{banners ? 'Use case' : 'Footprint'}</legend>
+          {(banners ? bannerUses : (canopy ? CANOPY_FOOTPRINTS : DISPLAY_FOOTPRINTS)).map(([id, label]) => (
             <label key={id}>
               <input type="radio" name="footprint" checked={footprint === id} onChange={() => setFootprint(id)} /> {label}
             </label>
@@ -46,7 +50,7 @@ export default function BoothKitRecommender({ kind }) {
         </fieldset>
         <fieldset>
           <legend>{canopy ? 'Environment' : 'Priority'}</legend>
-          {(canopy ? CANOPY_ENV : DISPLAY_PRIORITIES).map(([id, label]) => (
+          {(banners ? BANNER_PRIORITIES : (canopy ? CANOPY_ENV : DISPLAY_PRIORITIES)).map(([id, label]) => (
             <label key={id}>
               <input type="radio" name="priority" checked={priority === id} onChange={() => setPriority(id)} /> {label}
             </label>
