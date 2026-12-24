@@ -26,6 +26,7 @@ import { cityVenueName, SEO_CITIES, LOCAL_CATEGORIES } from './citySeo.js';
 import { CITY_DETAIL } from './cityDetail.js';
 import { states, provinces, territories } from './states.js';
 import { BATCH1_EXTRA, BATCH1_FAQS, isBatch1Page } from './batch1LocationPages.js';
+import { batch2PageFor } from './batch2LocationPages.js';
 
 const HUB = 'trade-show-displays';
 
@@ -121,6 +122,19 @@ export const MIN_UNIQUE_CATEGORY = 0.815;
 const RENDER_OVERHEAD = 0; // the plan text already includes the renderer's fixed strings
 const wordCount = (t) => (t.match(/[A-Za-z0-9]+/g) || []).length;
 
+function batch2Plan(page) {
+  const sections = (page.sections || []).map((sec, i) => ({
+    id: `b2-${i}`,
+    h2: sec.h2,
+    paras: [...(sec.paras || []), ...(sec.after || [])],
+    bullets: (sec.bullets || []).map((b) => [b, '']),
+    blocks: sec.blocks || []
+  }));
+  const faqs = page.faqs || [];
+  const text = [page.h1, ...(page.intro || []), ...sections.flatMap((s) => [s.h2, ...(s.paras || []), ...(s.bullets || []).map((b) => b[0]), ...(s.blocks || []).flatMap((b) => [b.h3, ...(b.paras || [])])]), ...faqs.flatMap((f) => [f.q, f.a]), ...(page.extraSections || []).flatMap((s) => [s.h2, ...(s.paras || [])])].filter(Boolean).join(' ');
+  return { lead: page.intro?.[0] || '', answer: null, sections, faqs, text, hasDetail: true, extraSections: page.extraSections || [], related: page.related || [], intro: page.intro || [], h1: page.h1, title: page.title, description: page.description };
+}
+
 function buildPlan(city, cat, detail) {
   const slug = cat.slug;
   const isHub = slug === HUB;
@@ -189,6 +203,7 @@ function uniques() {
   if (uniqueMap) return uniqueMap;
   const rows = [];
   for (const c of SEO_CITIES) for (const lc of LOCAL_CATEGORIES) {
+    if (lc.slug === 'banners') continue;
     const d = CITY_DETAIL[c.slug];
     rows.push({ key: `${c.slug}/${lc.slug}`, sh: shingles6(buildPlan(c, lc, d).text) });
   }
@@ -207,6 +222,8 @@ function shingles6(t) {
 }
 
 export function cityPagePlan(city, cat, detail) {
+  const batch2 = batch2PageFor(cat.slug, city.slug);
+  if (batch2) return { ...batch2Plan(batch2), unique: 1, indexable: true };
   const plan = buildPlan(city, cat, detail);
   const unique = uniques().get(`${city.slug}/${cat.slug}`) ?? 0;
   return { ...plan, unique, indexable: !!detail && unique >= (cat.slug === HUB ? MIN_UNIQUE : MIN_UNIQUE_CATEGORY) };

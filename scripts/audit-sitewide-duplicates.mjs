@@ -9,11 +9,12 @@ import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { states, provinces, territories } from '../src/data/states.js';
 import { SEO_CITIES } from '../src/data/citySeo.js';
+import { BANNER_CITIES } from '../src/data/batch2LocationPages.js';
 import { blogListingDistPath } from '../src/lib/blogPagination.js';
 
 const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const MIN = Number((process.argv.find((a) => a.startsWith('--min=')) || '=50').split('=')[1]);
-const places = new Set([...[...states, ...provinces, ...territories].flatMap((r) => [r.name, ...r.cities]), ...SEO_CITIES.map((c) => c.city)]);
+const places = new Set([...[...states, ...provinces, ...territories].flatMap((r) => [r.name, ...r.cities]), ...SEO_CITIES.map((c) => c.city), ...BANNER_CITIES.map((c) => c.city)]);
 const placeRe = new RegExp(`\\b(?:${[...places].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'gi');
 
 const urls = new Set();

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { territories, regions } from '../data/states';
 import { SEO_CITIES } from '../data/citySeo';
+import { BANNER_CITIES } from '../data/batch2LocationPages';
 import { isCategoryCityLive } from '../data/removedLocations';
 import { INDEXED_STATES } from '../data/stateContent';
 import useDocumentMeta from '../hooks/useDocumentMeta';
@@ -47,6 +48,21 @@ export default function LocationsPage() {
             <Link className="loc-chip" to={`/trade-show-canopies/${c.slug}`} key={`canopy-${c.slug}`}>
               <span className="loc-abbr">{c.abbr}</span>
               <span>{c.city} canopies</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="section-block-bare">
+        <h2 className="section-title">Banner cities</h2>
+        <p className="muted" style={{ marginTop: '-0.4rem', marginBottom: '0.9rem' }}>
+          Custom banners printed and shipped to cities with a live banner page.
+        </p>
+        <div className="loc-grid">
+          {BANNER_CITIES.filter((c) => isCategoryCityLive('banners', c.slug)).map((c) => (
+            <Link className="loc-chip" to={`/banners/${c.slug}`} key={`banner-${c.slug}`}>
+              <span className="loc-abbr">{c.abbr}</span>
+              <span>{c.city} banners</span>
             </Link>
           ))}
         </div>

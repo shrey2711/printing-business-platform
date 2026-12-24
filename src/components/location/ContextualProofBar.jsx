@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { PROOF_POINTS } from '../../data/batch1LocationPages';
+import { proofPointsFor } from '../../data/batch1LocationPages';
 
 export default function ContextualProofBar({ citySlug, categorySlug, city, categoryLabel }) {
   const q = `city=${encodeURIComponent(citySlug)}&category=${encodeURIComponent(categorySlug)}`;
@@ -9,7 +9,7 @@ export default function ContextualProofBar({ citySlug, categorySlug, city, categ
         Planning {categoryLabel.toLowerCase()} for {city}? Start with a free artwork proof, then request a quote if you need a delivery estimate.
       </p>
       <ul>
-        {PROOF_POINTS.map((p) => <li key={p}>{p}</li>)}
+        {proofPointsFor(categorySlug).map((p) => <li key={p}>{p}</li>)}
       </ul>
       <div className="hero-actions">
         <Link className="btn btn-red" to={`/free-artwork-proof?${q}`}>Free artwork proof for {city}</Link>

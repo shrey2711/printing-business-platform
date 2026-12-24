@@ -590,6 +590,7 @@ function App() {
         <Route path="/trade-show-canopies/:city" element={<CityCategoryPage categoryKey="canopies" />} />
         <Route path="/trade-show-displays/:city" element={<CityCategoryPage categoryKey="displays" />} />
         <Route path="/banner-stands/:city" element={<CityCategoryPage categoryKey="banner-stands" />} />
+        <Route path="/banners/:city" element={<CityCategoryPage categoryKey="banners" />} />
         <Route path="/trade-show-backdrops/:city" element={<CityCategoryPage categoryKey="backdrops" />} />
         <Route path="/table-covers/:city" element={<CityCategoryPage categoryKey="table-covers" />} />
         <Route path="/about" element={<InfoPage slug="about" />} />

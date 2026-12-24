@@ -12,15 +12,36 @@ import { cityPagePlan } from '../data/cityPagePlan';
 import { isCategoryCityLive } from '../data/removedLocations';
 import { isCityCategoryIndexable, NOINDEX_FOLLOW } from '../data/indexability';
 import { isBatch1Page } from '../data/batch1LocationPages';
+import { isBatch2Page, batch2PageFor, BANNER_CITIES } from '../data/batch2LocationPages';
 import ShowDateDeadlineCalculator from '../components/location/ShowDateDeadlineCalculator';
 import BoothKitRecommender from '../components/location/BoothKitRecommender';
 import LocalVenueExplorer from '../components/location/LocalVenueExplorer';
 import LocalFaqAccordion from '../components/location/LocalFaqAccordion';
 import ContextualProofBar from '../components/location/ContextualProofBar';
+import RichCopy from '../components/location/RichCopy';
 
 const sizeKey = (s) => s.replace('canopy-tent-', '');
 
-// One template for every /trade-show-canopies|trade-show-displays|banner-stands/[city]
+const kindFor = (catSlug) => (catSlug === 'trade-show-canopies' ? 'canopies' : (catSlug === 'banners' ? 'banners' : 'displays'));
+
+function Batch2Sections({ sections }) {
+  return (sections || []).map((sec) => (
+    <section className="section-block" key={sec.h2}>
+      <h2>{sec.h2}</h2>
+      {(sec.paras || []).map((t, i) => (<p key={i}><RichCopy text={t} /></p>))}
+      {(sec.blocks || []).map((b) => (
+        <div key={b.h3}>
+          <h3>{b.h3}</h3>
+          {(b.paras || []).map((t, i) => (<p key={i}><RichCopy text={t} /></p>))}
+        </div>
+      ))}
+      {sec.bullets && <ul>{sec.bullets.map((b) => (<li key={b}><RichCopy text={b} /></li>))}</ul>}
+      {(sec.after || []).map((t, i) => (<p key={`a${i}`}><RichCopy text={t} /></p>))}
+    </section>
+  ));
+}
+
+// One template for every /trade-show-canopies|trade-show-displays|banner-stands|banners/[city]
 // page. categoryKey identifies which local category; :city comes from the route.
 
 // Which editorial block shows on which of a city's five pages is decided in
@@ -48,13 +69,16 @@ export default function CityCategoryPage({ categoryKey }) {
   // noindex until it earns depth.
   // Rule lives in src/data/indexability.js (shared with the sitemap).
   const indexed = isCityCategoryIndexable(city, cat, plan);
-  const metaDesc = (cat.slug === 'trade-show-displays' && detail?.metaDescription)
-    ? detail.metaDescription
-    : (detail?.categoryMeta?.[cat.slug] || cityCatDescription(cat.label, city));
+  const batch2 = cat && city ? batch2PageFor(cat.slug, city.slug) : null;
+  const metaDesc = batch2
+    ? batch2.description
+    : ((cat.slug === 'trade-show-displays' && detail?.metaDescription)
+      ? detail.metaDescription
+      : (detail?.categoryMeta?.[cat.slug] || cityCatDescription(cat.label, city)));
 
   useDocumentMeta(
     city
-      ? (cat.slug === 'trade-show-displays' ? cityDisplaysTitle(city) : cityCatTitle(cat.label, city))
+      ? (batch2 ? batch2.title : (cat.slug === 'trade-show-displays' ? cityDisplaysTitle(city) : cityCatTitle(cat.label, city)))
       : cat?.label || 'Location',
     city ? metaDesc : undefined,
     city
@@ -71,7 +95,7 @@ export default function CityCategoryPage({ categoryKey }) {
             '@type': 'WebPage',
             '@id': `${brand.origin}/${cat.slug}/${city.slug}#webpage`,
             url: `${brand.origin}/${cat.slug}/${city.slug}`,
-            name: `${cat.label} in ${cityWithAbbr(city)}`,
+            name: batch2 ? batch2.h1 : `${cat.label} in ${cityWithAbbr(city)}`,
             description: metaDesc,
             isPartOf: { '@id': `${brand.origin}/#website` },
             about: { '@id': `${brand.origin}/#organization` }
@@ -100,7 +124,16 @@ export default function CityCategoryPage({ categoryKey }) {
   );
 
   // A page that cannot reach the uniqueness bar is removed; mirror the edge 301.
+  // Unapproved /banners/<city> URLs stay unrouted at the edge (404).
   if (cat && city && !isCategoryCityLive(cat.slug, city.slug)) {
+    if (cat.slug === 'banners') {
+      return (
+        <main className="page">
+          <p className="muted">We couldn't find that location.</p>
+          <Link className="btn btn-red" to="/banners">Browse banners</Link>
+        </main>
+      );
+    }
     return <Navigate to={cat.slug === 'trade-show-displays' ? '/trade-show-displays' : (isCategoryCityLive('trade-show-displays', city.slug) ? `/trade-show-displays/${city.slug}` : cat.hub)} replace />;
   }
 
@@ -115,11 +148,12 @@ export default function CityCategoryPage({ categoryKey }) {
 
   const items = products.filter((p) => cat.productCats.includes(p.category));
   const batch1 = isBatch1Page(cat.slug, city.slug);
-  const batchKind = cat.slug === 'trade-show-canopies' ? 'canopies' : 'displays';
+  const interactive = batch1 || isBatch2Page(cat.slug, city.slug);
+  const batchKind = kindFor(cat.slug);
   // Sibling category pages for the SAME city (cross-link the local cluster).
   const siblings = LOCAL_CATEGORIES.filter((l) => l.key !== cat.key && isCategoryCityLive(l.slug, city.slug));
   // A few other cities in the same category (nearby discovery).
-  const otherCities = SEO_CITIES.filter((c) => c.slug !== city.slug && isCategoryCityLive(cat.slug, c.slug)).slice(0, 8);
+  const otherCities = [...SEO_CITIES, ...BANNER_CITIES].filter((c) => c.slug !== city.slug && isCategoryCityLive(cat.slug, c.slug)).slice(0, 8);
 
   return (
     <main className="page">
@@ -134,8 +168,10 @@ export default function CityCategoryPage({ categoryKey }) {
 
       <section className="loc-hero">
         <span className="eyebrow">Ships to {cityWithAbbr(city)}</span>
-        <h1>{cat.label} in {cityWithAbbr(city)}</h1>
-        {plan.hasDetail ? (plan.lead ? <p className="lead">{plan.lead}</p> : null) : <p className="lead">{cat.lead(city)}</p>}
+        <h1>{batch2 ? batch2.h1 : `${cat.label} in ${cityWithAbbr(city)}`}</h1>
+        {batch2
+          ? batch2.intro.map((t, i) => <p className={i === 0 ? 'lead' : undefined} key={i}><RichCopy text={t} /></p>)
+          : (plan.hasDetail ? (plan.lead ? <p className="lead">{plan.lead}</p> : null) : <p className="lead">{cat.lead(city)}</p>)}
         <div className="hero-actions" style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
           <Link className="btn btn-red" to={cat.hub}>Shop {cat.label.toLowerCase()}</Link>
           <Link className="btn btn-outline" to="/quote">Request a quote</Link>
@@ -149,8 +185,8 @@ export default function CityCategoryPage({ categoryKey }) {
       </section>
 
       {plan.answer && <p className="answer-block">{plan.answer}</p>}
-      {batch1 && <ContextualProofBar citySlug={city.slug} categorySlug={cat.slug} city={city.city} categoryLabel={cat.label} />}
-      {plan.sections.map((sec) => (
+      {interactive && <ContextualProofBar citySlug={city.slug} categorySlug={cat.slug} city={city.city} categoryLabel={cat.label} />}
+      {batch2 ? <Batch2Sections sections={batch2.sections} /> : plan.sections.map((sec) => (
         <section className="section-block" key={sec.id}>
           <h2>{sec.h2}</h2>
           {(sec.paras || []).map((t, i) => (<p key={i}>{t}</p>))}
@@ -178,10 +214,10 @@ export default function CityCategoryPage({ categoryKey }) {
         </section>
       ))}
 
-      {batch1 && (
+      {interactive && (
         <>
           <ShowDateDeadlineCalculator city={city.city} kind={batchKind} />
-          <BoothKitRecommender kind={batchKind} />
+          <BoothKitRecommender kind={batchKind} citySlug={city.slug} />
           <LocalVenueExplorer citySlug={city.slug} />
         </>
       )}
@@ -235,7 +271,7 @@ export default function CityCategoryPage({ categoryKey }) {
       </section>
 
       {shownFaqs.length > 0 && (
-        batch1
+        interactive
           ? <LocalFaqAccordion city={city.city} categoryLabel={cat.label} faqs={shownFaqs} />
           : (
             <section className="faq-section">
@@ -247,6 +283,19 @@ export default function CityCategoryPage({ categoryKey }) {
               </div>
             </section>
           )
+      )}
+
+      {batch2?.extraSections && <Batch2Sections sections={batch2.extraSections} />}
+
+      {batch2?.related?.length > 0 && (
+        <section className="section-block">
+          <h2>Related Pages</h2>
+          <p className="info-links">
+            {batch2.related.map((l, i) => (
+              <span key={l.to}>{i > 0 ? ' · ' : ''}<Link to={l.to}>{l.label}</Link></span>
+            ))}
+          </p>
+        </section>
       )}
 
       <section className="section-block">

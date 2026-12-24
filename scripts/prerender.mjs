@@ -29,8 +29,11 @@ import { LOCAL_CATEGORIES, SEO_CITIES, cityDisplaysTitle, cityCatTitle, cityCatD
 import { PRODUCTS_GUIDE, QUOTED_DISPLAY_CARDS } from '../src/data/productsGuide.js';
 import { cityPagePlan } from '../src/data/cityPagePlan.js';
 import {
-  isBatch1Page, BATCH1_VENUES, DEFAULT_KIT, CALCULATOR_DISCLAIMER, PROOF_POINTS
+  isBatch1Page, BATCH1_VENUES, DEFAULT_KIT, CALCULATOR_DISCLAIMER, PROOF_POINTS, proofPointsFor
 } from '../src/data/batch1LocationPages.js';
+import {
+  isBatch2Page, batch2PageFor, BATCH2_VENUES, BANNER_CITIES, richHtml as batch2RichHtml
+} from '../src/data/batch2LocationPages.js';
 import { removedLocationRedirects, isStateLive, isCategoryCityLive } from '../src/data/removedLocations.js';
 import { GONE_LOCATION_PATHS, isGonePath } from '../src/data/goneLocations.js';
 import { CITY_PRODUCT_PAGES, nationalCategoryFor } from '../src/data/cityProductPages.js';
@@ -763,10 +766,11 @@ for (const cp of CATEGORY_PAGES) {
       ? `<h2>Frequently asked questions</h2>${cp.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`
       : '';
     // Link the hub to its Tier-1 city landing pages so they sit in the crawl graph.
-    const localForHub = { 'custom-canopies': 'canopies', 'trade-show-displays': 'displays', 'banner-stands': 'banner-stands', 'backdrops': 'backdrops', 'table-covers': 'table-covers' }[cp.slug];
+    const localForHub = { 'custom-canopies': 'canopies', 'trade-show-displays': 'displays', 'banner-stands': 'banner-stands', 'backdrops': 'backdrops', 'table-covers': 'table-covers', banners: 'banners' }[cp.slug];
     const lc = localForHub && LOCAL_CATEGORIES.find((l) => l.key === localForHub);
+    const hubCities = lc ? [...SEO_CITIES, ...BANNER_CITIES].filter((c) => isCategoryCityLive(lc.slug, c.slug)) : [];
     const cities = lc
-      ? `<h2>${esc(lc.label)} by city</h2><ul>${SEO_CITIES.filter((c) => isCategoryCityLive(lc.slug, c.slug)).map((c) => `<li><a href="/${lc.slug}/${c.slug}">${esc(lc.label)} in ${esc(c.city)}, ${esc(c.abbr)}</a></li>`).join('')}</ul>`
+      ? `<h2>${esc(lc.label)} by city</h2><ul>${hubCities.map((c) => `<li><a href="/${lc.slug}/${c.slug}">${esc(lc.label)} in ${esc(c.city)}, ${esc(c.abbr)}</a></li>`).join('')}</ul>`
       : '';
     // Buying-decision sections: how to choose within the category, sized and
     // specified from the product records rather than restating the intro.
@@ -1008,14 +1012,15 @@ const endSentence = (s) => (/[.!?]$/.test(s.trim()) ? s.trim() : `${s.trim()}.`)
 // a "…in {city}." template would otherwise read "…in Washington, D.C..".
 const dedupePeriods = (s) => s.replace(/\.{2,}/g, '.');
 for (const lc of LOCAL_CATEGORIES) {
-  for (const city of SEO_CITIES) {
+  const citiesForCat = lc.slug === 'banners' ? BANNER_CITIES : SEO_CITIES;
+  for (const city of citiesForCat) {
     // A page that cannot reach the uniqueness bar is not written; it 301s to
     // the nearest live page (src/data/removedLocations.js).
     if (!isCategoryCityLive(lc.slug, city.slug)) continue;
     routes.push(() => {
       const items = productList.filter((p) => lc.productCats.includes(p.category));
       const siblings = LOCAL_CATEGORIES.filter((l) => l.key !== lc.key && isCategoryCityLive(l.slug, city.slug));
-      const others = SEO_CITIES.filter((c) => c.slug !== city.slug && isCategoryCityLive(lc.slug, c.slug)).slice(0, 8);
+      const others = [...SEO_CITIES, ...BANNER_CITIES].filter((c) => c.slug !== city.slug && isCategoryCityLive(lc.slug, c.slug)).slice(0, 8);
       // §21 image SEO: the prerendered grid carries the real product photo, so
       // the crawled page is not text-only. Alt text describes the PRODUCT (it
       // is what the photo shows) rather than repeating "{label} in {city}" on
@@ -1054,24 +1059,36 @@ for (const lc of LOCAL_CATEGORIES) {
         ? `<h2>${esc(city.city)} ${esc(lc.label.toLowerCase())} FAQ</h2>${cityFaqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`
         : '';
       const batch1 = isBatch1Page(lc.slug, city.slug);
-      const batchKind = lc.slug === 'trade-show-canopies' ? 'canopies' : 'displays';
-      const venueData = BATCH1_VENUES[city.slug];
+      const batch2 = batch2PageFor(lc.slug, city.slug);
+      const batchKind = lc.slug === 'trade-show-canopies' ? 'canopies' : (lc.slug === 'banners' ? 'banners' : 'displays');
+      const venueData = BATCH1_VENUES[city.slug] || BATCH2_VENUES[city.slug];
       const kit = DEFAULT_KIT(batchKind);
       const q = `city=${encodeURIComponent(city.slug)}&category=${encodeURIComponent(lc.slug)}`;
-      const batchHtml = batch1 && venueData
+      const interactive = (batch1 || batch2) && venueData;
+      const batch2SectionHtml = (sec) => `<h2>${esc(sec.h2)}</h2>`
+        + (sec.paras || []).map((t) => `<p>${batch2RichHtml(t, esc)}</p>`).join('')
+        + (sec.blocks || []).map((b) => `<h3>${esc(b.h3)}</h3>${(b.paras || []).map((t) => `<p>${batch2RichHtml(t, esc)}</p>`).join('')}`).join('')
+        + (sec.bullets ? `<ul>${sec.bullets.map((b) => `<li>${batch2RichHtml(b, esc)}</li>`).join('')}</ul>` : '')
+        + (sec.after || []).map((t) => `<p>${batch2RichHtml(t, esc)}</p>`).join('');
+      const batch2Html = batch2
+        ? `${(batch2.intro || []).map((t) => `<p>${batch2RichHtml(t, esc)}</p>`).join('')}${(batch2.sections || []).map(batch2SectionHtml).join('')}`
+        : '';
+      const batchHtml = interactive
         ? `<aside class="loc-proof-bar">
              <p>Planning ${esc(lc.label.toLowerCase())} for ${esc(city.city)}? Start with a free artwork proof, then request a quote if you need a delivery estimate.</p>
-             <ul>${PROOF_POINTS.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
+             <ul>${proofPointsFor(lc.slug).map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
              <p><a href="/free-artwork-proof?${q}">Free artwork proof for ${esc(city.city)}</a> · <a href="/quote?${q}">Request a quote for ${esc(city.city)}</a></p>
            </aside>
            <p><strong>Show-date and artwork-proof deadline planner</strong></p>
            <p>Choose an in-hands date to estimate a written artwork-proof approval deadline. <a href="/shipping">Shipping &amp; Delivery Times</a> explains production versus transit.</p>
            <p>${batchKind === 'canopies'
              ? 'Canopy tents and table covers: 6–8 business days standard production, or 2–3 business days rush production. Count backward from the in-hands date using that production window.'
-             : 'Displays, backdrops and banner stands list their own production lead times on each product page. See product page for exact production lead time. Planning estimates are labeled as estimates only.'}</p>
+             : (batchKind === 'banners'
+               ? '13oz vinyl, mesh and 18oz blockout: artwork approved before 12pm PST ships the same business day; before 4pm PST ships the next business day; over 100 pieces adds 2 business days. The 9oz fabric banner is 6–8 business days standard, with a 2–3 day rush. Production time is not delivery time; transit is an estimate.'
+               : 'Displays, backdrops and banner stands list their own production lead times on each product page. Most of those pages show 6–8 business days standard and a 2–3 day rush. Planning estimates are labeled as estimates only.')}</p>
            <p>Advance-warehouse receiving often needs an extra planning buffer. This planner can add a configurable 5-business-day warehouse note on top of production; confirm the show manual for the actual cutoff.</p>
            <p>${esc(CALCULATOR_DISCLAIMER(city.city))}</p>
-           <p><strong>${batchKind === 'canopies' ? 'Canopy kit recommender' : 'Booth kit recommender'}</strong></p>
+           <p><strong>${batchKind === 'canopies' ? 'Canopy kit recommender' : (batchKind === 'banners' ? 'Banner kit recommender' : 'Booth kit recommender')}</strong></p>
            <p>Default recommended kit for this page:</p>
            <ul>${kit.map((item) => `<li><a href="/products/${item.slug}">${esc(item.name)}</a> — ${esc(item.why)}</li>`).join('')}</ul>
            <p><a href="/free-artwork-proof">Request a free artwork proof</a> · <a href="/quote">Request a quote</a></p>
@@ -1091,29 +1108,39 @@ for (const lc of LOCAL_CATEGORIES) {
       const crumbNav = crumbs.map((c, i) => i === crumbs.length - 1
         ? `<span>${esc(c.name)}</span>`
         : `<a href="${c.url}">${esc(c.name)}</a>`).join(' / ');
+      const extraHtml = batch2?.extraSections ? batch2.extraSections.map(batch2SectionHtml).join('') : '';
+      const relatedHtml = batch2?.related?.length
+        ? `<h2>Related Pages</h2><p>${batch2.related.map((l) => `<a href="${l.to}">${esc(l.label)}</a>`).join(' · ')}</p>`
+        : '';
       const body = `
         <nav aria-label="Breadcrumb">${crumbNav}</nav>
-        <h1>${esc(lc.label)} in ${esc(cityWithAbbr(city))}</h1>
-        ${lc.slug === 'trade-show-displays' ? '' : `<p>Ships to ${esc(cityWithAbbr(city))}.</p>`}
-        ${plan.hasDetail ? (plan.lead ? `<p>${esc(plan.lead)}</p>` : '') : `<p>${esc(dedupePeriods(lc.lead(city)))}</p>`}
-        ${planHtml}
+        <h1>${esc(batch2 ? batch2.h1 : `${lc.label} in ${cityWithAbbr(city)}`)}</h1>
+        ${lc.slug === 'trade-show-displays' && !batch2 ? '' : `<p>Ships to ${esc(cityWithAbbr(city))}.</p>`}
+        ${batch2 ? '' : (plan.hasDetail ? (plan.lead ? `<p>${esc(plan.lead)}</p>` : '') : `<p>${esc(dedupePeriods(lc.lead(city)))}</p>`)}
+        ${batch2 ? batch2Html : planHtml}
         ${batchHtml}
         <h2>${esc(lc.label)} for ${esc(city.city)} events</h2>
         <ul>${productLis}</ul>
         ${cityBuyHtml}
         ${cityFaqHtml}
+        ${extraHtml}
+        ${relatedHtml}
         <p>${siblingLinks}</p>
         ${boothLinks}
         <p>Guides: ${CITY_BOOTH_GUIDES.map((g) => `<a href="/blog/${g.slug}">${esc(g.label)}</a>`).join(' · ')}</p>
         <p>Elsewhere: ${others.map((c) => `<a href="/${lc.slug}/${c.slug}">${esc(c.city)}</a>`).join(' · ')}</p>`;
-      const catMetaDesc = (lc.slug === 'trade-show-displays' && detail?.metaDescription)
-        ? detail.metaDescription
-        : (detail?.categoryMeta?.[lc.slug] || cityCatDescription(lc.label, city));
+      const catMetaDesc = batch2
+        ? batch2.description
+        : ((lc.slug === 'trade-show-displays' && detail?.metaDescription)
+          ? detail.metaDescription
+          : (detail?.categoryMeta?.[lc.slug] || cityCatDescription(lc.label, city)));
       return render({
         path: `/${lc.slug}/${city.slug}`,
-        title: lc.slug === 'trade-show-displays'
-          ? cityDisplaysTitle(city)
-          : (() => { const t = cityCatTitle(lc.label, city); return t.includes(' | ') ? t : `${t} | ${BRAND}`; })(),
+        title: batch2
+          ? batch2.title
+          : (lc.slug === 'trade-show-displays'
+            ? cityDisplaysTitle(city)
+            : (() => { const t = cityCatTitle(lc.label, city); return t.includes(' | ') ? t : `${t} | ${BRAND}`; })()),
         description: catMetaDesc,
         image: items.map(productPhoto).find(Boolean) || productPhoto(coreProducts[0]),
         imageAlt: `${lc.label} shipped to ${city.city} — ${BRAND}`,
@@ -1134,7 +1161,7 @@ for (const lc of LOCAL_CATEGORIES) {
             '@type': 'WebPage',
             '@id': `${ORIGIN}/${lc.slug}/${city.slug}#webpage`,
             url: `${ORIGIN}/${lc.slug}/${city.slug}`,
-            name: `${lc.label} in ${cityWithAbbr(city)}`,
+            name: batch2 ? batch2.h1 : `${lc.label} in ${cityWithAbbr(city)}`,
             description: catMetaDesc,
             isPartOf: { '@id': `${ORIGIN}/#website` },
             about: { '@id': `${ORIGIN}/#organization` }
@@ -1712,6 +1739,8 @@ routes.push(() => {
     <ul>${SEO_CITIES.filter((c) => isCategoryCityLive('trade-show-displays', c.slug)).map((c) => `<li><a href="/trade-show-displays/${c.slug}">Trade show displays in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>
     <h2>Canopy cities</h2>
     <ul>${SEO_CITIES.filter((c) => isCategoryCityLive('trade-show-canopies', c.slug)).map((c) => `<li><a href="/trade-show-canopies/${c.slug}">Trade show canopies in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>
+    <h2>Banner cities</h2>
+    <ul>${BANNER_CITIES.filter((c) => isCategoryCityLive('banners', c.slug)).map((c) => `<li><a href="/banners/${c.slug}">Custom banners in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>
     <h2>United States</h2>
     <ul>${us.filter((t) => isStateLive(t.slug)).map((s) => `<li><a href="/locations/${s.slug}">Canopy tents in ${esc(s.name)}</a></li>`).join('')}</ul>
     <h2>Canada</h2>
@@ -1811,6 +1840,10 @@ for (const s of territories) {
     const canopyCitiesHtml = canopyInState.length
       ? `<h2>Canopy cities in ${esc(s.name)}</h2><ul>${canopyInState.map((c) => `<li><a href="/trade-show-canopies/${c.slug}">Trade show canopies in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>`
       : '';
+    const bannerInState = BANNER_CITIES.filter((c) => c.stateSlug === s.slug && isCategoryCityLive('banners', c.slug));
+    const bannerCitiesHtml = bannerInState.length
+      ? `<h2>Banner cities in ${esc(s.name)}</h2><ul>${bannerInState.map((c) => `<li><a href="/banners/${c.slug}">Custom banners in ${esc(cityWithAbbr(c))}</a></li>`).join('')}</ul>`
+      : '';
     const products6 = `<ul>${coreProducts.slice(0, 6).map((p) => `<li><a href="/products/${p.slug}">${esc(p.name)}</a> — ${priceFrom(p)}</li>`).join('')}</ul>`;
     const sizesList = `<ul>${SIZES.map((z) => `<li><a href="/sizes/${z.slug}">${esc(z.label)} canopy tent</a></li>`).join('')}</ul>`;
     const sizePhotos = SIZES
@@ -1865,6 +1898,7 @@ for (const s of territories) {
       ${regionNavHtml(s.slug)}
       ${seoCitiesHtml}
       ${canopyCitiesHtml}
+      ${bannerCitiesHtml}
       <h2>Cities we serve in ${esc(s.name)}</h2><ul>${cityLinks}</ul>`;
     return render({
       path: `/locations/${s.slug}`,
@@ -2263,7 +2297,9 @@ const rec = (file, key) => ({ file, key });
 const block = (re) => ({ file: 'scripts/prerender.mjs', find: re, outermost: true });
 const lm = (loc, sources) => LASTMOD.resolve(loc, sources);
 const productSrc = (slug) => [rec('backend/data/products.js', slug)];
-const citySrc = (slug) => [rec('src/data/citySeo.js', slug), rec('src/data/cityDetail.js', slug), { ...rec('src/data/cityContent.js', slug), optional: true }];
+const citySrc = (slug) => (BANNER_CITIES.some((c) => c.slug === slug)
+  ? [rec('src/data/batch2LocationPages.js', slug)]
+  : [rec('src/data/citySeo.js', slug), rec('src/data/cityDetail.js', slug), { ...rec('src/data/cityContent.js', slug), optional: true }, { ...rec('src/data/batch2LocationPages.js', slug), optional: true }]);
 const smUrl = (loc, priority, changefreq, lastmod) => {
   const o = seoMap[loc];
   if (o?.robots && /noindex/i.test(o.robots)) return null; // dropped from sitemap

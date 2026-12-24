@@ -1,10 +1,13 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { BATCH1_VENUES } from '../../data/batch1LocationPages';
+import { BATCH2_VENUES } from '../../data/batch2LocationPages';
 
 export default function LocalVenueExplorer({ citySlug }) {
-  const data = BATCH1_VENUES[citySlug];
+  const data = BATCH1_VENUES[citySlug] || BATCH2_VENUES[citySlug];
   const [active, setActive] = useState(data?.venues?.[0]?.id || '');
   const [checked, setChecked] = useState({});
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setReady(true); }, []);
   if (!data) return null;
 
   const toggle = (venueId, item) => {
@@ -13,7 +16,7 @@ export default function LocalVenueExplorer({ citySlug }) {
   };
 
   return (
-    <section className="section-block loc-tool" id="venue-explorer">
+    <section className={`section-block loc-tool${ready ? ' loc-venue-ready' : ''}`} id="venue-explorer">
       <p className="loc-tool-title"><strong>Local venue explorer</strong></p>
       <p>
         Fire-code checklist badge: <strong>{data.fireCode}</strong>. {data.fireNote}
