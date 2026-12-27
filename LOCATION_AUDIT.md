@@ -7,9 +7,9 @@ FLAGGED for owner review._
 
 ## Summary
 
-- Location pages total: **20**
-- Indexable: **20**  ·  noindex (already gated): **0**
-- In a sitemap: **20**
+- Location pages total: **28**
+- Indexable: **28**  ·  noindex (already gated): **0**
+- In a sitemap: **28**
 - Flagged for review (indexed + highly templated): **0**
 - Duplication% = share of 6-word shingles that also appear on another location page.
 
@@ -31,23 +31,31 @@ invented) or downgrade them to noindex.
 
 | Path | Words | Dup% | Unique H | Index | Sitemap | Links | Flag |
 |---|---|---|---|---|---|---|---|
-| /trade-show-displays/chicago | 688 | 24% | 8 | index | yes | 56 | Keep/index (distinct content) |
-| /locations/alberta | 202 | 23% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/georgia | 200 | 23% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /trade-show-displays/los-angeles | 728 | 23% | 10 | index | yes | 58 | Keep/index (distinct content) |
-| /locations/british-columbia | 209 | 22% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/illinois | 241 | 21% | 4 | index | yes | 35 | Keep/index (distinct content) |
-| /locations/indiana | 229 | 21% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/louisiana | 222 | 21% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/tennessee | 218 | 21% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /trade-show-canopies/seattle | 468 | 21% | 6 | index | yes | 48 | Keep/index (distinct content) |
-| /locations/colorado | 237 | 20% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/massachusetts | 227 | 20% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/nevada | 239 | 20% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/washington | 233 | 20% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /trade-show-canopies/miami | 499 | 20% | 7 | index | yes | 48 | Keep/index (distinct content) |
-| /locations/florida | 240 | 19% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/new-york | 257 | 19% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/quebec | 240 | 19% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/texas | 261 | 18% | 3 | index | yes | 33 | Keep/index (distinct content) |
-| /locations/california | 295 | 17% | 4 | index | yes | 35 | Keep/index (distinct content) |
+| /trade-show-displays/toronto | 1603 | 32% | 13 | index | yes | 71 | Keep/index (distinct content) |
+| /trade-show-displays/vancouver | 1627 | 32% | 13 | index | yes | 72 | Keep/index (distinct content) |
+| /trade-show-displays/chicago | 1595 | 31% | 14 | index | yes | 76 | Keep/index (distinct content) |
+| /trade-show-displays/los-angeles | 1541 | 31% | 13 | index | yes | 78 | Keep/index (distinct content) |
+| /trade-show-displays/orlando | 1587 | 30% | 15 | index | yes | 90 | Keep/index (distinct content) |
+| /trade-show-canopies/edmonton | 1248 | 29% | 12 | index | yes | 64 | Keep/index (distinct content) |
+| /trade-show-displays/las-vegas | 1625 | 29% | 13 | index | yes | 72 | Keep/index (distinct content) |
+| /banners/calgary | 1485 | 28% | 14 | index | yes | 71 | Keep/index (distinct content) |
+| /locations/massachusetts | 267 | 27% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /locations/tennessee | 260 | 27% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /trade-show-canopies/seattle | 1488 | 27% | 14 | index | yes | 76 | Keep/index (distinct content) |
+| /banners/winnipeg | 1563 | 26% | 16 | index | yes | 70 | Keep/index (distinct content) |
+| /locations/british-columbia | 264 | 26% | 4 | index | yes | 44 | Keep/index (distinct content) |
+| /locations/georgia | 232 | 26% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /trade-show-displays/new-york | 1546 | 26% | 14 | index | yes | 89 | Keep/index (distinct content) |
+| /trade-show-canopies/miami | 1615 | 25% | 14 | index | yes | 76 | Keep/index (distinct content) |
+| /locations/indiana | 268 | 24% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /locations/louisiana | 258 | 24% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /locations/washington | 286 | 24% | 4 | index | yes | 44 | Keep/index (distinct content) |
+| /locations/colorado | 271 | 23% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /locations/florida | 306 | 23% | 5 | index | yes | 46 | Keep/index (distinct content) |
+| /locations/nevada | 294 | 23% | 4 | index | yes | 44 | Keep/index (distinct content) |
+| /locations/new-york | 311 | 23% | 4 | index | yes | 43 | Keep/index (distinct content) |
+| /locations/quebec | 287 | 22% | 3 | index | yes | 42 | Keep/index (distinct content) |
+| /locations/texas | 288 | 21% | 3 | index | yes | 41 | Keep/index (distinct content) |
+| /locations/alberta | 343 | 20% | 6 | index | yes | 46 | Keep/index (distinct content) |
+| /locations/illinois | 381 | 16% | 5 | index | yes | 45 | Keep/index (distinct content) |
+| /locations/california | 469 | 14% | 5 | index | yes | 45 | Keep/index (distinct content) |

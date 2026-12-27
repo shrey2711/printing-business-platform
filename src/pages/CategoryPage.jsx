@@ -7,6 +7,9 @@ import { brand } from '../config/brand';
 import { getCategoryPage, SUBCATEGORIES } from '../data/categoryPages';
 import { LANDING_PAGES } from '../data/landingPages';
 import { CITY_PRODUCT_PAGES } from '../data/cityProductPages';
+import { SEO_CITIES, LOCAL_CATEGORIES } from '../data/citySeo';
+import { BANNER_CITIES } from '../data/batch2LocationPages';
+import { isCategoryCityLive } from '../data/removedLocations';
 import ContextLinks from '../components/ContextLinks';
 
 const cardPreview = {
@@ -239,6 +242,25 @@ export default function CategoryPage({ slug }) {
           <p>{guideCopy(g.p)}</p>
         </section>
       ))}
+
+      {(() => {
+        const localForHub = { 'custom-canopies': 'canopies', 'trade-show-displays': 'displays', 'banner-stands': 'banner-stands', 'backdrops': 'backdrops', 'table-covers': 'table-covers', banners: 'banners' }[page.slug];
+        const lc = localForHub && LOCAL_CATEGORIES.find((l) => l.key === localForHub);
+        const hubCities = lc ? [...SEO_CITIES, ...BANNER_CITIES].filter((c) => isCategoryCityLive(lc.slug, c.slug)) : [];
+        if (!hubCities.length) return null;
+        return (
+          <section className="section-block-bare">
+            <h2 className="section-title">{lc.label} by city</h2>
+            <div className="loc-grid">
+              {hubCities.map((c) => (
+                <Link className="loc-chip" to={`/${lc.slug}/${c.slug}`} key={c.slug}>
+                  <span className="loc-abbr">{c.abbr}</span><span>{c.city}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
 
       {page.faqs?.length > 0 && (
         <section className="section-block">

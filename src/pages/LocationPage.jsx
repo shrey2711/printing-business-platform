@@ -4,6 +4,7 @@ import { isCategoryCityLive } from '../data/removedLocations';
 import { list as getProducts } from '../services/cms/productService';
 import { getState, slugify } from '../data/states';
 import { SEO_CITIES } from '../data/citySeo';
+import { BANNER_CITIES } from '../data/batch2LocationPages';
 import {
   PRIORITY_STATES, INDEXED_STATES, stateContent, ORDERING_STEPS, LOCAL_FACTS, BUYING_GUIDE_NOTE, STATE_OUTDOOR, STATE_LOCAL_BUYING, distinctIntro,
   SIZE_COMPARISON, OUTDOOR_CONSIDERATIONS, ARTWORK_NOTES, STATE_FAQS
@@ -193,6 +194,19 @@ export default function LocationPage() {
             {SEO_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('trade-show-canopies', c.slug)).map((c) => (
               <Link className="loc-chip" to={`/trade-show-canopies/${c.slug}`} key={`canopy-${c.slug}`}>
                 <span className="loc-abbr">{c.abbr}</span><span>{c.city} canopies</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {BANNER_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('banners', c.slug)).length > 0 && (
+        <section className="section-block-bare">
+          <h2 className="section-title">Banner cities in {state.name}</h2>
+          <div className="loc-grid">
+            {BANNER_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('banners', c.slug)).map((c) => (
+              <Link className="loc-chip" to={`/banners/${c.slug}`} key={`banner-${c.slug}`}>
+                <span className="loc-abbr">{c.abbr}</span><span>{c.city} banners</span>
               </Link>
             ))}
           </div>

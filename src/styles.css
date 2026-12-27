@@ -1248,9 +1248,11 @@ img { max-width: 100%; }
 .loc-tab { border: 1px solid var(--line); background: #fff; border-radius: var(--r-pill); padding: 0.4rem 0.85rem; cursor: pointer; }
 .loc-tab.is-active { border-color: var(--red); color: var(--red-dark); font-weight: 600; }
 .loc-venue-panel { padding: 0.75rem 0; border-top: 1px solid var(--line); }
+/* After hydration, tabs show one panel. All panels stay in the prerendered HTML. */
+.loc-venue-ready .loc-venue-panel:not(.is-active) { display: none; }
 .loc-venue-name { margin-bottom: 0.35rem; }
 .loc-checklist { list-style: none; padding-left: 0; }
-.loc-proof-bar { position: sticky; bottom: 0; z-index: 4; margin: 2rem 0 0; padding: 1rem 1.2rem; background: #fff; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-md); }
+.loc-proof-bar { margin: 1.25rem 0 0; padding: 1rem 1.2rem; background: #fff; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-md); }
 .loc-proof-bar ul { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
 
 /* ---------- Reveal on scroll ---------- */

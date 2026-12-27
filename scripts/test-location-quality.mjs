@@ -43,7 +43,7 @@ for (const loc of smUrls) {
 }
 
 // 4: no noindex location page is in a sitemap (scan the location trees explicitly).
-const LOC_PREFIXES = ['/locations', '/trade-show-displays', '/trade-show-canopies', '/banner-stands', '/trade-show-backdrops', '/table-covers'];
+const LOC_PREFIXES = ['/locations', '/trade-show-displays', '/trade-show-canopies', '/banner-stands', '/trade-show-backdrops', '/table-covers', '/banners'];
 import('fs').then(({ readdirSync }) => {
   const cityish = [];
   (function walk(d) {

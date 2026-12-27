@@ -8,6 +8,7 @@ import { CITY_DETAIL } from '../../src/data/cityDetail.js';
 import { cityPagePlan } from '../../src/data/cityPagePlan.js';
 import { isGonePath } from '../../src/data/goneLocations.js';
 import { isCategoryCityLive } from '../../src/data/removedLocations.js';
+import { isBatch2Page } from '../../src/data/batch2LocationPages.js';
 
 const HUB = LOCAL_CATEGORIES.find((l) => l.slug === 'trade-show-displays');
 // Hubs removed on 2026-10-28 (src/data/goneLocations.js) answer 410 and are
@@ -15,7 +16,11 @@ const HUB = LOCAL_CATEGORIES.find((l) => l.slug === 'trade-show-displays');
 export const hubIndexable = (city) =>
   cityPagePlan(city, HUB, CITY_DETAIL[city.slug]).indexable
   && !isGonePath(`/${HUB.slug}/${city.slug}`)
-  && isCategoryCityLive(HUB.slug, city.slug);
+  && isCategoryCityLive(HUB.slug, city.slug)
+  // Batch 2 replaces the master displays-hub architecture with unique draft
+  // copy and interactive modules. Those pages stay indexed; the city-family
+  // audits that require the Los Angeles master shape skip them.
+  && !isBatch2Page(HUB.slug, city.slug);
 
 // Category pages (/banner-stands/{city} …) that still exist after the removal
 // of pages that could not reach the uniqueness bar (src/data/removedLocations.js).
