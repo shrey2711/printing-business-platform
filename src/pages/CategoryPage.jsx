@@ -8,7 +8,7 @@ import { getCategoryPage, SUBCATEGORIES } from '../data/categoryPages';
 import { LANDING_PAGES } from '../data/landingPages';
 import { CITY_PRODUCT_PAGES } from '../data/cityProductPages';
 import { SEO_CITIES, LOCAL_CATEGORIES } from '../data/citySeo';
-import { BANNER_CITIES } from '../data/batch2LocationPages';
+import { BANNER_PAGE_CITIES } from '../data/batch3LocationPages';
 import { isCategoryCityLive } from '../data/removedLocations';
 import ContextLinks from '../components/ContextLinks';
 
@@ -246,7 +246,7 @@ export default function CategoryPage({ slug }) {
       {(() => {
         const localForHub = { 'custom-canopies': 'canopies', 'trade-show-displays': 'displays', 'banner-stands': 'banner-stands', 'backdrops': 'backdrops', 'table-covers': 'table-covers', banners: 'banners' }[page.slug];
         const lc = localForHub && LOCAL_CATEGORIES.find((l) => l.key === localForHub);
-        const hubCities = lc ? [...SEO_CITIES, ...BANNER_CITIES].filter((c) => isCategoryCityLive(lc.slug, c.slug)) : [];
+        const hubCities = lc ? [...SEO_CITIES, ...BANNER_PAGE_CITIES].filter((c, i, arr) => isCategoryCityLive(lc.slug, c.slug) && arr.findIndex((x) => x.slug === c.slug) === i) : [];
         if (!hubCities.length) return null;
         return (
           <section className="section-block-bare">

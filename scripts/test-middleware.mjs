@@ -148,8 +148,8 @@ const expect410 = (path) => {
   if (res.headers.get('location')) return `${path} carries a Location header — a 410 is not a redirect`;
   return null;
 };
-check('the gone list holds the 66 removed location URLs', () =>
-  GONE_LOCATION_PATHS.length === 66 && new Set(GONE_LOCATION_PATHS).size === 66 ? null : `${GONE_LOCATION_PATHS.length} entries`);
+check('the gone list holds the 64 removed location URLs', () =>
+  GONE_LOCATION_PATHS.length === 64 && new Set(GONE_LOCATION_PATHS).size === 64 ? null : `${GONE_LOCATION_PATHS.length} entries`);
 check('every gone location URL answers 410', () => {
   const broken = GONE_LOCATION_PATHS.map(expect410).filter(Boolean);
   return broken.length ? `${broken.length} wrong, e.g. ${broken[0]}` : null;
@@ -171,7 +171,8 @@ check('the kept location pages are still served', () => {
     '/locations/colorado', '/locations/indiana', '/locations/louisiana', '/locations/massachusetts', '/locations/tennessee',
     '/trade-show-displays/chicago', '/trade-show-displays/los-angeles', '/trade-show-displays/vancouver', '/trade-show-displays/las-vegas',
     '/trade-show-displays/toronto', '/trade-show-canopies/edmonton', '/trade-show-canopies/seattle', '/locations/california',
-    '/trade-show-canopies/miami', '/trade-show-displays/orlando', '/trade-show-displays/new-york', '/banners/calgary', '/banners/winnipeg'];
+    '/trade-show-canopies/miami', '/trade-show-displays/orlando', '/trade-show-displays/new-york', '/banners/calgary', '/banners/winnipeg',
+    '/trade-show-displays/dallas', '/trade-show-canopies/houston', '/banners/toronto', '/banners/vancouver'];
   const broken = kept.map(expectServed).filter(Boolean);
   return broken.length ? broken.join('; ') : null;
 });

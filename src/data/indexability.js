@@ -23,7 +23,8 @@ import { SEO_CITIES, LOCAL_CATEGORIES } from './citySeo.js';
 import { CITY_DETAIL } from './cityDetail.js';
 import { cityPagePlan } from './cityPagePlan.js';
 import { isCategoryCityLive, removedRedirectFor } from './removedLocations.js';
-import { isBatch2Page, BANNER_CITIES } from './batch2LocationPages.js';
+import { isBatch2Page } from './batch2LocationPages.js';
+import { isBatch3Page, BANNER_PAGE_CITIES } from './batch3LocationPages.js';
 
 export const NOINDEX_FOLLOW = 'noindex, follow';
 
@@ -32,7 +33,7 @@ export const isLegacyCityIndexable = (citySlug) => PRIORITY_CITIES.has(citySlug)
 // `plan` is optional: callers that already computed cityPagePlan pass it in.
 export const isCityCategoryIndexable = (city, cat, plan) => {
   if (!city || !cat) return false;
-  if (isBatch2Page(cat.slug, city.slug)) return city.tier <= 2;
+  if (isBatch2Page(cat.slug, city.slug) || isBatch3Page(cat.slug, city.slug)) return city.tier <= 2;
   const p = plan || cityPagePlan(city, cat, CITY_DETAIL[city.slug]);
   return !!(city.tier <= 2 && p && p.indexable);
 };
@@ -63,9 +64,11 @@ export function indexableLocationPaths() {
     }
   }
   const banners = LOCAL_CATEGORIES.find((l) => l.slug === 'banners');
-  for (const city of BANNER_CITIES) {
+  for (const city of BANNER_PAGE_CITIES) {
     if (banners && isCategoryCityLive('banners', city.slug) && isCityCategoryIndexable(city, banners)) {
-      out.push({ kind: 'city-category', path: `/banners/${city.slug}`, city, cat: banners });
+      if (!out.some((row) => row.path === `/banners/${city.slug}`)) {
+        out.push({ kind: 'city-category', path: `/banners/${city.slug}`, city, cat: banners });
+      }
     }
   }
   return out;
@@ -79,7 +82,7 @@ export function locationRobotsFor(path) {
   if (parts[0] === 'locations' && parts.length === 3) return legacyCityRobots(parts[2]) || '';
   if (parts.length === 2) {
     const cat = LOCAL_CATEGORIES.find((l) => l.slug === parts[0]);
-    const city = SEO_CITIES.find((c) => c.slug === parts[1]) || BANNER_CITIES.find((c) => c.slug === parts[1]);
+    const city = SEO_CITIES.find((c) => c.slug === parts[1]) || BANNER_PAGE_CITIES.find((c) => c.slug === parts[1]);
     if (cat && city) return cityCategoryRobots(city, cat) || '';
   }
   return null;

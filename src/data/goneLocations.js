@@ -1,6 +1,6 @@
 // Location pages removed for good: they answer HTTP 410 Gone.
 //
-// Owner decision 2026-10-28. These 66 location URLs were not indexed by Google
+// Owner decision 2026-10-28. These 64 location URLs were not indexed by Google
 // and were classed "no search value" in the Search Console audit of that day
 // (location-pages-2026-10-28.md: 0 clicks and 0 impressions in 28 days). They
 // are removed outright rather than redirected, so Google drops them quickly
@@ -48,7 +48,6 @@ export const GONE_LOCATION_PATHS = [
   '/locations/arizona',
   '/locations/ontario',
   '/trade-show-canopies/new-york',
-  '/trade-show-canopies/houston',
   '/trade-show-canopies/san-francisco',
   '/trade-show-canopies/vancouver',
   '/trade-show-canopies/nashville',
@@ -61,7 +60,6 @@ export const GONE_LOCATION_PATHS = [
   '/trade-show-canopies/san-diego',
   '/trade-show-canopies/boston',
   '/trade-show-displays/atlanta',
-  '/trade-show-displays/dallas',
   '/trade-show-displays/houston',
   '/trade-show-displays/san-francisco',
   '/trade-show-displays/seattle',

@@ -9,6 +9,7 @@ import { cityPagePlan } from '../../src/data/cityPagePlan.js';
 import { isGonePath } from '../../src/data/goneLocations.js';
 import { isCategoryCityLive } from '../../src/data/removedLocations.js';
 import { isBatch2Page } from '../../src/data/batch2LocationPages.js';
+import { isBatch3Page } from '../../src/data/batch3LocationPages.js';
 
 const HUB = LOCAL_CATEGORIES.find((l) => l.slug === 'trade-show-displays');
 // Hubs removed on 2026-10-28 (src/data/goneLocations.js) answer 410 and are
@@ -20,7 +21,9 @@ export const hubIndexable = (city) =>
   // Batch 2 replaces the master displays-hub architecture with unique draft
   // copy and interactive modules. Those pages stay indexed; the city-family
   // audits that require the Los Angeles master shape skip them.
-  && !isBatch2Page(HUB.slug, city.slug);
+  && !isBatch2Page(HUB.slug, city.slug)
+  // Batch 3 Dallas uses unique draft copy and interactive modules, same as Batch 2.
+  && !isBatch3Page(HUB.slug, city.slug);
 
 // Category pages (/banner-stands/{city} …) that still exist after the removal
 // of pages that could not reach the uniqueness bar (src/data/removedLocations.js).

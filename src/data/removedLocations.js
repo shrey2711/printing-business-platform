@@ -40,9 +40,10 @@ const BATCH1_CITY_CATEGORIES = {
   toronto: new Set(['trade-show-displays'])
 };
 
-// Batch 2 opens only /banners/calgary and /banners/winnipeg. Every other
-// /banners/<city> stays unrouted (404) and is not given a 301.
-const BATCH2_BANNER_CITIES = new Set(['calgary', 'winnipeg']);
+// Batch 2 opened /banners/calgary and /banners/winnipeg. Batch 3 adds
+// /banners/toronto and /banners/vancouver. Every other /banners/<city> stays
+// unrouted (404) and is not given a 301.
+const BATCH2_BANNER_CITIES = new Set(['calgary', 'winnipeg', 'toronto', 'vancouver']);
 
 // Whether a category x city page existed before the 2026-10-28 removal. Only
 // the redirect generator below uses this, so retired URLs keep the 301

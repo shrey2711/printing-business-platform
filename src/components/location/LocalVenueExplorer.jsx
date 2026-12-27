@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import { BATCH1_VENUES } from '../../data/batch1LocationPages';
 import { BATCH2_VENUES } from '../../data/batch2LocationPages';
+import { venuesForPath } from '../../data/batch3LocationPages';
 
-export default function LocalVenueExplorer({ citySlug }) {
-  const data = BATCH1_VENUES[citySlug] || BATCH2_VENUES[citySlug];
+export default function LocalVenueExplorer({ citySlug, pagePath }) {
+  const data = venuesForPath(pagePath, citySlug, BATCH1_VENUES, BATCH2_VENUES);
   const [active, setActive] = useState(data?.venues?.[0]?.id || '');
   const [checked, setChecked] = useState({});
   const [ready, setReady] = useState(false);

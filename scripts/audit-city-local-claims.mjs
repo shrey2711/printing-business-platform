@@ -14,6 +14,7 @@
 
 import { readFileSync, existsSync } from 'fs';
 import { LOCAL_CATEGORIES, SEO_CITIES } from '../src/data/citySeo.js';
+import { BANNER_PAGE_CITIES } from '../src/data/batch3LocationPages.js';
 
 const DIST = 'dist';
 const list = process.argv.includes('--list');
@@ -53,7 +54,10 @@ const text = (h) => h
 
 let checked = 0;
 for (const cat of LOCAL_CATEGORIES) {
-  for (const city of SEO_CITIES) {
+  const cities = cat.slug === 'banners'
+    ? [...SEO_CITIES, ...BANNER_PAGE_CITIES].filter((c, i, arr) => arr.findIndex((x) => x.slug === c.slug) === i)
+    : SEO_CITIES;
+  for (const city of cities) {
     const file = `${DIST}/${cat.slug}/${city.slug}/index.html`;
     if (!existsSync(file)) continue;
     const body = text(readFileSync(file, 'utf8'));

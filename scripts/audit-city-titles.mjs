@@ -13,6 +13,7 @@ import { readFileSync, existsSync, readdirSync } from 'fs';
 import { SEO_CITIES, cityWithAbbr } from '../src/data/citySeo.js';
 import { CITY_DETAIL } from '../src/data/cityDetail.js';
 import { hubIndexable } from './lib/hub-gate.mjs';
+import { BATCH3_PATHS, batch3PageForPath } from '../src/data/batch3LocationPages.js';
 
 const DIST = 'dist';
 const CAT = 'trade-show-displays';
@@ -76,9 +77,20 @@ for (const city of rolled) {
   if (list) console.log(`${String(t.length).padStart(3)}  ${t}`);
 }
 
+for (const path of BATCH3_PATHS) {
+  const page = batch3PageForPath(path);
+  const file = `${DIST}${path}/index.html`;
+  if (!existsSync(file)) { fails.push(`${path}: Batch 3 page not built`); continue; }
+  const t = titleOf(file);
+  if (t !== page.title) fails.push(`${path}: title "${t}" != draft title "${page.title}"`);
+  if (t.length < MIN || t.length > MAX) fails.push(`${path}: title is ${t.length} chars (want ${MIN}-${MAX}): "${t}"`);
+  const owners = allTitles.get(t) || [];
+  if (owners.length > 1) fails.push(`${path}: title is not unique — also used by ${owners.filter((o) => o !== path).join(', ')}`);
+}
+
 if (fails.length) {
   console.error(`\n✗ TITLE AUDIT FAILED — ${fails.length} issue(s):`);
   fails.forEach((f) => console.error(`  ✗ ${f}`));
   process.exit(1);
 }
-console.log(`✓ TITLES OK — ${rolled.length} city titles are unique site-wide, ${MIN}-${MAX} chars, lead with the head term, name the city once and repeat no keyword.`);
+console.log(`✓ TITLES OK — ${rolled.length} city titles are unique site-wide, ${MIN}-${MAX} chars, lead with the head term, name the city once and repeat no keyword. Batch 3 titles match the approved drafts.`);

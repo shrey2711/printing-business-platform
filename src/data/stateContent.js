@@ -537,7 +537,8 @@ export const STATE_LOCAL_BUYING = {
       'Los Angeles has a banner buying page that this statewide canopy note does not replace. It covers 13oz scrim vinyl, 18oz blockout, mesh and 9oz fabric for a storefront, a fence line or a graphic inside the Los Angeles Convention Center. Vinyl and mesh enter production the same business day when the proof is approved before 12pm PST, or the next business day when approval lands before 4pm PST, and more than 100 pieces adds two business days. The 9oz fabric banner’s product line says it ships in 3–5 business days. Courier transit is additional. The charge follows destination, size and weight, and the box goes to a business, a venue or a hotel. There is no will-call.'
     ],
     links: [
-      { to: '/custom-banners-los-angeles', label: 'Custom banners in Los Angeles' }
+      { to: '/custom-banners-los-angeles', label: 'Custom banners in Los Angeles' },
+      { to: '/retractable-banner-stands-los-angeles', label: 'Banner stands in Los Angeles' }
     ]
   }
 };
