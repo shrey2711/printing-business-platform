@@ -9,7 +9,8 @@ import { PAGES } from '../../src/data/pages.js';
 import { BOOTH_PACKAGES_META } from '../../src/data/boothPackages.js';
 import { territories } from '../../src/data/states.js';
 import { SEO_CITIES, LOCAL_CATEGORIES, cityWithAbbr } from '../../src/data/citySeo.js';
-import { BANNER_CITIES } from '../../src/data/batch2LocationPages.js';
+import { batch2PageFor, richHtml as batchRichHtml } from '../../src/data/batch2LocationPages.js';
+import { batch3PageFor, batch3CityProductPage, BANNER_PAGE_CITIES } from '../../src/data/batch3LocationPages.js';
 
 const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -41,8 +42,20 @@ export function siteFooterHtml({ cms, cmsList }) {
   return `<footer class="site-footer"><div class="footer-grid"><div><span class="ft-logo"><img src="/images/logo.webp" alt="${esc(brand.name)}" width="203" height="46" /></span><p class="ft-blurb">${esc(cms('footer.blurb') || brand.description)}</p><form class="email-capture email-capture--footer" novalidate><h4 class="ec-title">Setup tips and new products</h4><p class="ec-blurb">Occasional email on booth setup, sizing and new products. No more than a couple a month.</p><div class="ec-row"><label class="visually-hidden" for="ec-footer">Email address</label><input id="ec-footer" type="email" class="ec-input" placeholder="you@company.com" autocomplete="email" required /><button class="btn btn-primary ec-submit" type="submit">Subscribe</button></div><p class="ec-consent">We use your address to send the emails described above and nothing else. Unsubscribe from any email. See our <a href="/privacy">privacy policy</a>.</p></form></div><div><h4>Shop</h4><div class="ft-links"><a href="/trade-show-displays">Trade Show Displays</a><a href="/custom-canopies">Canopy Tents</a><a href="/banner-stands">Banner Stands</a><a href="/banners">Banners</a><a href="/backdrops">Backdrops</a><a href="/table-covers">Table Covers</a><a href="/rigid-signs">Rigid Signs</a><a href="/marketing-essentials">Marketing Essentials</a><a href="/channel-letters">Channel Letters</a><a href="/seg-displays">SEG Displays</a><a href="/tension-fabric-displays">Tension Fabric Displays</a><a href="/pop-up-displays">Pop-Up Displays</a><a href="/flags">Flags</a><a href="/trade-show-booth-packages">Booth Packages</a><a href="/resources">Learning Center</a><a href="/blog">Blog</a><a href="/locations">Locations</a></div></div><div><h4>Account &amp; Support</h4><div class="ft-links"><a href="/login">Sign In</a><a href="/register">Create Account</a><a href="/account">My Orders</a><a href="/quote">Request a Quote</a><a href="/contact">Contact Us</a></div></div><div><h4>Company</h4><div class="ft-links"><a href="/about">About Apex Trade Show</a><a href="/artwork-guidelines">Artwork Guidelines</a><a href="/free-artwork-proof">Free Artwork Proof</a><a href="/shipping">Shipping</a><a href="/returns">Returns</a><a href="/warranty">Warranty</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div><div><h4>Contact</h4><p class="ft-muted">Customer Service Hours:</p><p>${esc(cms('footer.hours') || brand.hours)}</p><p class="ft-muted">Email:</p><p><a href="mailto:${esc(email)}">${esc(email)}</a></p><p><a href="tel:${esc(phoneHref)}">${esc(phone)}</a></p>${socialHtml}</div></div><div class="footer-legal">© ${year} ${esc(brand.name)} • Custom printed canopy tents • ${esc(brand.shippingBlurb)}</div></footer>`;
 }
 
-function heroSection({ eyebrow, h1, leadHtml, actionsHtml }) {
-  return `<section class="loc-hero">${eyebrow ? `<span class="eyebrow">${eyebrow}</span>` : ''}<h1>${h1}</h1>${leadHtml ? `<p class="lead">${leadHtml}</p>` : ''}${actionsHtml || ''}</section>`;
+function heroSection({ eyebrow, h1, leadHtml, extraHtml, actionsHtml }) {
+  return `<section class="loc-hero">${eyebrow ? `<span class="eyebrow">${eyebrow}</span>` : ''}<h1>${h1}</h1>${leadHtml ? `<p class="lead">${leadHtml}</p>` : ''}${extraHtml || ''}${actionsHtml || ''}</section>`;
+}
+
+function takeLeadingParagraphs(html, count) {
+  let rest = html;
+  const paras = [];
+  for (let i = 0; i < count; i++) {
+    const m = rest.match(/^\s*<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/);
+    if (!m) break;
+    paras.push(m[1]);
+    rest = rest.slice(m[0].length);
+  }
+  return { paras, rest };
 }
 
 function actions(primaryHref, primaryLabel, secondaryHref, secondaryLabel, wrap = false) {
@@ -69,24 +82,27 @@ function contactBody() {
 function cityCategoryHero(path, body) {
   const m = path.match(/^\/([^/]+)\/([^/]+)$/);
   if (!m || !CITY_CAT_SLUGS.has(m[1])) return null;
-  const city = SEO_CITIES.find((c) => c.slug === m[2]) || BANNER_CITIES.find((c) => c.slug === m[2]);
+  const city = SEO_CITIES.find((c) => c.slug === m[2]) || BANNER_PAGE_CITIES.find((c) => c.slug === m[2]);
   if (!city) return null;
   const cat = LOCAL_CATEGORIES.find((c) => c.slug === m[1]);
   const h1 = firstH1(body);
   if (!h1) return null;
+  const batch = batch3PageFor(m[1], m[2]) || batch2PageFor(m[1], m[2]);
   let rest = body.slice(body.indexOf('</h1>') + 5);
   const ships = rest.match(/^\s*<p>Ships to[\s\S]*?<\/p>/);
   if (ships) rest = rest.slice(ships[0].length);
-  const lead = rest.match(/^\s*<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/);
-  const leadHtml = lead ? lead[1] : '';
+  const introCount = batch?.intro?.length || 1;
+  const taken = takeLeadingParagraphs(rest, introCount);
+  const leadHtml = taken.paras[0] || '';
+  const extraHtml = taken.paras.slice(1).map((p) => `<p>${p}</p>`).join('');
   const before = body.slice(0, body.search(/<h1[\s>]/));
-  const after = lead ? rest.slice(lead[0].length) : rest;
   return `${before}${heroSection({
     eyebrow: `Ships to ${esc(cityWithAbbr(city))}`,
     h1,
     leadHtml,
+    extraHtml,
     actionsHtml: actions(cat ? cat.hub : '/products', cat ? `Shop ${esc(cat.label.toLowerCase())}` : 'Shop all products', '/quote', 'Request a quote', true)
-  })}${after}`;
+  })}${taken.rest}`;
 }
 
 export function paintInnerBody(path, body) {
@@ -115,12 +131,25 @@ export function paintInnerBody(path, body) {
   } else if (CITY_PRODUCT_BY_PATH.has(path)) {
     const page = CITY_PRODUCT_BY_PATH.get(path);
     const city = SEO_CITIES.find((c) => c.slug === page.citySlug);
-    html = replaceH1AndLead(html, heroSection({
+    const batch3 = batch3CityProductPage(page.slug);
+    const intros = batch3?.intro?.length ? batch3.intro : [page.intro];
+    const leadHtml = batch3 ? batchRichHtml(intros[0], esc) : esc(page.intro);
+    const extraHtml = batch3 ? intros.slice(1).map((t) => `<p>${batchRichHtml(t, esc)}</p>`).join('') : '';
+    const hero = heroSection({
       eyebrow: esc(city ? `${city.city}, ${city.abbr}` : 'Trade show displays'),
-      h1: h1 || esc(page.h1),
-      leadHtml: esc(page.intro),
+      h1: h1 || esc(batch3 ? batch3.h1 : page.h1),
+      leadHtml,
+      extraHtml,
       actionsHtml: `<div class="hero-actions" style="display:flex;gap:0.6rem;flex-wrap:wrap"><a class="btn btn-red" href="#configure">Configure &amp; buy</a><a class="btn btn-outline" href="/quote">Request a quote</a></div>`
-    }));
+    });
+    if (batch3) {
+      const before = html.slice(0, html.search(/<h1[\s>]/));
+      let rest = html.slice(html.indexOf('</h1>') + 5);
+      rest = takeLeadingParagraphs(rest, intros.length).rest;
+      html = `${before}${hero}${rest}`;
+    } else {
+      html = replaceH1AndLead(html, hero);
+    }
   } else if (STATE_BY_PATH.has(path)) {
     const state = STATE_BY_PATH.get(path);
     const cityList = state.cities.join(', ');
