@@ -127,46 +127,46 @@ export const CITY_PRODUCT_PAGES = [
     citySlug: 'los-angeles',
     group: 'banner-stands',
     products: ['standard-retractable-banner', 'deluxe-retractable-banner', 'x-stand-banner'],
-    h1: 'Retractable Banner Stands in Los Angeles',
-    title: 'Retractable Banner Stands in Los Angeles',
+    h1: "Banner Stands for Los Angeles Expos, Showrooms and Pop-Ups",
+    title: "Banner Stands Los Angeles | Retractable & X-Stand Signs",
     description:
-      "Custom retractable banner stands printed for Los Angeles trade shows. Standard, deluxe or X-stand, artwork edge to edge, priced instantly with a free proof.",
-    primary: 'retractable banner stands Los Angeles',
+      "Retractable, deluxe, X-stand and tabletop banner stands shipped to Los Angeles for expos, auditions, showrooms and pop-ups. Free artwork proof on every order.",
+    primary: "retractable banner stands los angeles",
     secondary: [
-      'roll up banner Los Angeles', 'roll up banner stands Los Angeles',
-      'retractable banners Los Angeles', 'pull up banner Los Angeles',
-      'custom retractable banner Los Angeles', 'retractable banner printing Los Angeles',
-      'roll up banner printing Los Angeles'
+      "retractable banner stands los angeles", "banner stands los angeles", "roll up banner stands los angeles"
     ],
     productIntro:
-      "A retractable banner stand is the smallest thing that still reads as a professional exhibit. The graphic winds into its own weighted base, so there is nothing to assemble, nothing to rig and nothing to ship as freight — one case, one hand, up in under a minute. That is why it is the display teams buy first and use most: aisle presence at a trade show, a branded backdrop at a conference session, a lobby sign at a client office, a registration marker at an activation. For a market as spread out as greater Los Angeles, from the Convention Center downtown to events at the Anaheim Convention Center, it is the display that actually travels between all of them.",
+      "Apex Trade Show ships printed banner stands to Los Angeles businesses, studios, hotels and venues. Every order includes a free artwork proof, and printing begins after you approve it in writing.",
     intro:
-      'A retractable banner is the cheapest thing that still stops someone walking past, which is why it is usually the first display a team buys and the one that travels most. For Los Angeles events it has a second advantage: it collapses into a case that fits a car boot or checks as luggage, so the same stand covers a downtown convention, a client office in Century City and an activation in Santa Monica. Configure and price yours below.',
+      "Los Angeles events are spread across a wide area, and many teams carry their own signage from one appointment to the next by car. A morning casting call in Burbank, an afternoon showroom visit in the Fashion District and an evening launch in Santa Monica leave little time for complicated setup. Banner stands suit that rhythm: one person can carry several, and each one stands on its own without a wall or hanging point.",
     local: [
       {
-        h2: 'Built for a city that drives to its events',
-        p: 'Los Angeles exhibitors move between venues far more than they set up once and stay. A retractable stand suits that: the graphic rolls into its own base, the base carries in one hand, and nothing needs assembly at the other end. If your week is a convention on Monday and a partner event on Thursday, this is the display that makes both without a crate or a drayage charge.'
+        h2: "Where Banner Stands Work in Los Angeles",
+        p: "Los Angeles Convention Center At the Los Angeles Convention Center in South Park, banner stands often supplement a larger booth. Place them at the front corners of an inline space to mark its boundaries, or beside a demonstration area to explain a single product. Check the exhibitor manual for height limits and for rules about placing anything in the aisle. Anaheim Convention Center and Orange County Events Many Southern California exhibitors also attend shows in Anaheim, Long Beach and Pasadena. If the same stands travel to several venues, keep the main graphic evergreen and use a second stand for show-specific promotions. Numbering the carry bags helps a team track which stand belongs to which campaign. Studios, Showrooms and Pop-Up Spaces Casting offices, production spaces, wholesale showrooms and temporary retail pop-ups rarely have permanent signage. A banner stand can direct visitors to check-in, display a menu or price list, or brand a background for photos. In narrow storefronts, measure the floor area first so the base does not block the doorway."
       },
       {
-        h2: 'Design for the aisle, not the desk',
-        p: 'The mistake is designing a roll-up like a poster. The top third is what a person sees over a crowd at ten feet; the bottom third is often hidden behind a table or a queue. Put the offer and the brand in the top half, keep body copy to something readable at arm\'s length, and leave the lower quarter deliberately quiet.'
+        h2: "Choosing Between Retractable, Deluxe, X-Stand and Tabletop",
+        p: "For a closer comparison, read X-Stand vs Retractable Banner, Standard vs Deluxe Retractable Banner and What Size Retractable Banner. Standard Retractable Banner: an all-purpose floor stand with a graphic that retracts into the base. A good default for booths, lobbies and registration. Deluxe Retractable Banner: heavier aluminum hardware, chrome-style end caps and an adjustable support pole. The graphic is replaceable, and the stand packs into a padded bag. X-Stand Banner: a lightweight collapsible X-shaped frame with the banner attached at the corners. It folds flat and suits situations where you need several signs at once. Table Top Banner Stand: a compact retractable banner for counters, registration desks and tabletop exhibits."
       },
       {
-        h2: 'Which stand for which job',
-        p: 'The standard retractable is the everyday aisle display and the one to buy if you are buying one. The deluxe adds a heavier base and chrome end caps, which reads as more considered in a lobby or a press setting — a real distinction at LA media events. The X-stand is the lightest and cheapest, and it is the right answer when you need six of something for a conference corridor rather than one of something for a booth.'
+        h2: "Designing for Bright Rooms and Outdoor Walkways",
+        p: "Southern California venues often have strong daylight, and some events extend onto patios or sidewalks. Use high-contrast colors and large type so the message reads from a distance. Put the headline in the upper portion of the stand, because tables and people can hide the lower part. If you include a QR code, test it from a printed proof or a phone screen at the size it will appear. Banner stands are mainly intended for indoor use or sheltered areas. If you plan to use one outdoors, keep it out of direct wind, never leave it unattended, and bring it inside when the event ends. Store stands out of a hot parked car when possible, since prolonged heat is hard on printed materials."
       },
       {
-        h2: "Shipping to Los Angeles, and the trip from the car",
-        p: "A banner stand ships as a parcel rather than freight, so it can go to an office, a hotel or the venue address without a freight booking. In Los Angeles that is worth more than it sounds, because you are driving to the venue and the last hundred yards are the awkward part: one person can carry three stands from a parked car to the booth in a single trip. Production runs to the schedule on the product page, with transit added on top."
+        h2: "Caring for Stands Between Events",
+        p: "Retract the graphic slowly and guide it straight back into the base so it does not roll unevenly. Wipe off dust before packing, and keep the carry bag with the stand. If you use the same stands for a series of Southern California events, inspect the pole and base before each one."
+      },
+      {
+        h2: "Production Timing for Los Angeles Banner Stands",
+        p: "Standard retractable, deluxe retractable and X-stand banners list 6–8 business days of production, or 2–3 days with rush. The table top banner stand page lists \"Ships in 2–4 business days.\" Production for printed stands starts after written approval of your free artwork proof. Courier transit to California is added after production, and rush does not shorten transit. Apex is online-only and has no storefront in Los Angeles. We ship to the address entered at checkout. If you are ordering several different stands for one event, plan around the item with the longest production time. See Shipping & Delivery Times to request an estimate for a specific address."
       }
     ],
     faqs: [
-      { q: 'What size retractable banner suits a Los Angeles trade show booth?', a: 'The standard sizes are 33 inches and 47 inches wide at about 81 inches tall. A 33 inch stand sits neatly beside a table without crowding the aisle; a 47 inch reads from further down the hall and suits a wider booth frontage.' },
-      { q: 'Can I replace the printed graphic later?', a: 'Yes. The graphic and the hardware are separate, so a new campaign is a reprint into the same base rather than a new stand. That is what makes a retractable cheaper over time than its first invoice suggests.' },
-      { q: 'Is a roll-up banner the same thing as a retractable banner?', a: 'Yes — roll-up, pull-up and retractable all describe the same display: a printed graphic that winds into a weighted base and pulls up onto a pole. The names are regional rather than technical.' },
-      { q: "What is included in retractable banner printing?", a: "The printed graphic, the weighted base it retracts into, the support pole and a carry bag. Roll up banner printing here is full colour on a blockout material, so the stand behind it does not ghost through the front. Retractable banners are replaceable in the base, so reprinting a campaign costs the graphic rather than the hardware." },
-      { q: "Can you ship banner stands to Los Angeles?", a: "Yes. A stand travels as a parcel rather than as freight, so it can be delivered to an office, a hotel or a venue address anywhere in Los Angeles. Production time is listed on the product page and transit is added on top of it." },
-      { q: "Can I supply my own graphic file?", a: "Yes. Upload a PDF or JPEG at the ordered size when you place the order - CMYK, 150dpi, fonts outlined, no bleed. A free proof is sent for approval before the graphic is printed." }
+      { q: "How many banner stands do I need for a 10×10 booth in Los Angeles?", a: "Two stands, one at each front corner, are a common arrangement. A single stand behind or beside a table can be enough for a smaller space. Follow the show's rules on booth boundaries." },
+      { q: "Can I change the graphic on a deluxe retractable banner later?", a: "Yes. The deluxe retractable banner has a replaceable printed graphic, so you can update the message while keeping the hardware." },
+      { q: "Which stand is easiest to carry to several LA appointments in one day?", a: "An X-stand folds flat and is lightweight, while a retractable stand keeps the graphic inside its base. Choose based on how often you will set up and pack down, and how much space you have in the vehicle." },
+      { q: "Is a tabletop banner stand enough for a trade show table?", a: "It works well for a tabletop exhibit or a registration desk where floor space is limited. For visibility across a large hall, pair it with a full-height stand." },
+      { q: "Can I order banner stands for an event in Anaheim or Long Beach?", a: "Yes. We ship throughout Southern California and the rest of the United States to businesses, hotels and venues." }
     ]
   },
   {
@@ -317,58 +317,48 @@ export const CITY_PRODUCT_PAGES = [
     citySlug: 'chicago',
     group: 'step-and-repeat',
     products: ['step-and-repeat-backdrop'],
-    h1: 'Step & Repeat Backdrops in Chicago',
-    title: 'Step & Repeat Backdrops in Chicago',
+    h1: "Step and Repeat Backdrops for Chicago Galas, Press and Events",
+    title: "Step and Repeat Backdrops Chicago | Custom Photo Walls",
     description:
-      "Custom media walls for Chicago galas, receptions and press calls. Repeating logo artwork on an adjustable frame that packs down. Instant pricing, free proof.",
-    primary: 'step and repeat backdrop Chicago',
+      "Custom step and repeat backdrops shipped to Chicago for galas, award nights, press events and conferences. Plan logo layouts and get a free artwork proof.",
+    primary: "step and repeat backdrop chicago",
     secondary: [
-      'step and repeat banner Chicago', 'step and repeat printing Chicago',
-      'custom step and repeat Chicago', 'step and repeat backdrop printing Chicago',
-      'logo backdrop Chicago', 'event backdrop Chicago'
+      "step and repeat backdrop chicago", "media wall chicago", "custom event backdrop chicago", "step and repeat chicago"
     ],
     productIntro:
-      "A step and repeat backdrop turns every photograph taken in front of it into brand coverage. The repeating grid means no crop can remove the logo, which is precisely what a single centred mark cannot promise once a person is standing there. For corporate events, association galas, sponsor receptions and awards nights it is the piece that makes a room's photography work for the people who funded it — and the reason sponsorship packages so often specify one. It goes up on an adjustable, tool-free frame, so a venue with no rigging and no crew is not an obstacle.",
+      "Apex Trade Show ships custom step and repeat backdrops to Chicago businesses, hotels and event venues. You receive a free artwork proof, and printing starts after your written approval.",
     intro:
-      'Chicago\'s photographed events lean corporate: association galas, awards nights, sponsor receptions and the hospitality suites attached to the big McCormick Place shows. In all of them the step and repeat is what puts the sponsor set into every photograph that leaves the room. Configure your size and kit below and price it as you build.',
+      "Chicago's event calendar is full of evenings where photographs are part of the program: charity galas in museum halls, award dinners along Michigan Avenue, corporate receptions in the West Loop, and press days at McCormick Place. A step and repeat backdrop puts the host and sponsor logos into those photographs. Getting it right depends less on the size of the wall than on how the logos are arranged and where the camera will stand.",
     local: [
       {
-        h2: 'Sponsor hierarchy is the hard part',
-        p: 'A Chicago association event usually has a tiered sponsor list rather than a single brand, and that is a design problem before it is a print problem. Decide the hierarchy before you lay out the grid: a title sponsor repeated at full size with supporting marks at half is readable, while eight logos at equal weight tiled across a wall reads as none of them.'
+        h2: "Planning Photo Walls for Chicago Venues",
+        p: "McCormick Place At McCormick Place, step and repeat walls are used for press conferences, exhibitor photo areas and evening receptions attached to large conventions. Convention halls are bright and busy, so position the wall away from main aisles if you want a controlled background. Leave enough space in front of it for the photographer to step back and capture groups. Navy Pier Navy Pier's ballrooms and event spaces host fundraisers, corporate parties and celebrations on the lakefront. Some rooms have windows or distinctive architecture that organizers want to keep visible. A freestanding backdrop lets you create a branded photo area without covering the room itself. Confirm load-in times and elevator access with the venue coordinator. Hotel Ballrooms and River North Event Spaces Downtown hotels and River North venues hold many smaller receptions and product launches. In these rooms, ceiling height, chandeliers and decorative columns can limit where a backdrop fits. Measure the intended spot, including the width available for the frame's feet, before ordering."
       },
       {
-        h2: 'Hotel ballrooms set your height',
-        p: 'Much of the Chicago event calendar happens in hotel ballrooms and function rooms along and around Michigan Avenue rather than in purpose-built halls. At roughly 8 ft tall the frame clears most ballrooms comfortably, but low-ceilinged pre-function spaces and private dining rooms are worth measuring before you order rather than on the night.'
+        h2: "Designing a Repeating Logo Pattern",
+        p: "Start with vector logo files from every sponsor, and ask for versions that work on your chosen background color. A dark background with light logos is common for evening events because it reduces glare and separates people from the backdrop. If some logos only come in dark colors, place them on a consistent light panel or request alternate files. Arrange logos in a staggered pattern so that a photo cropped to one person still shows several marks. Avoid making logos so large that only one or two appear behind a speaker, or so small that they become unreadable. Our guide How to Design a Step and Repeat Backdrop walks through layout in more detail."
       },
       {
-        h2: 'It travels as a case, not as freight',
-        p: 'The frame is adjustable and tool free, and the whole wall packs into a case that goes in a car. For an event team running receptions in several venues across a week, that matters more than it sounds: nothing needs a dock, a crew or a handling charge to get into the room.'
+        h2: "Lighting and Setup on the Night",
+        p: "Set the backdrop up before guests arrive and take a few test photos with the same lighting the photographer will use. Move the wall slightly forward from the room's wall if the frame needs space behind it, and keep cables from lights or cameras taped down. In winter, give the team time to bring cases in from the cold and unpack them indoors. If the same organization holds several events a year, consider a backdrop with the host's branding only, and add event-specific sponsor signage nearby. Alternatively, order a new graphic for each major event while keeping the frame."
       },
       {
-        h2: "Shipping to Chicago, and who signs for it",
-        p: "A media wall for a Chicago gala or reception usually goes to a hotel or an event space rather than a convention centre, which means the delivery address is a front desk. Name the person receiving it. A case that arrives the day before an evening event and sits unclaimed behind a desk is the most common way one of these goes missing, and it is a scheduling problem rather than a shipping one. Production time is on the product page."
+        h2: "Chicago Backdrop Products",
+        p: "Step and Repeat Backdrop: a large-format fabric backdrop on an adjustable frame. The graphic is replaceable, and the frame packs down for transport. Straight Tension Fabric Display: an alternative when you want a single large image rather than a repeating pattern. 9oz Wrinkle-Free Fabric Banner: a hanging fabric option where the venue allows banners on walls. Custom Table Runner and Stretch Table Covers: for the check-in or silent auction table beside the photo area. Compare options in Step and Repeat vs Tension Fabric Backdrop and Trade Show Backdrop Size Guide, or browse Backdrops."
       },
       {
-        h2: 'Press calls next to the big halls',
-        p: 'McCormick Place hospitality suites and the hotel ballrooms that host the week’s receptions are the usual rooms for a repeating-logo wall in this city. The frame is adjustable and tool-free and the graphic travels in a case, so it can go to a hotel front desk or a business address rather than through show freight. Nothing is printed until the proof is approved in writing. Standard production on this backdrop is 6–8 business days and rush is 2–3; the rush does not shorten courier transit, and the shipping charge depends on destination, size and weight. There is no pickup desk in Chicago. If the case is damaged on arrival, the returns page asks for photos within three days.'
+        h2: "Ordering a Step and Repeat for a Chicago Event",
+        p: "The step and repeat backdrop lists 6–8 business days of production, or 2–3 days with rush. Production begins once you approve the free artwork proof in writing. Collecting sponsor logos often takes longer than expected, so set an internal deadline for receiving files well before the event. Courier transit to Illinois is separate, and rush production does not shorten it. Apex is online-only and ships to the address entered at checkout. For galas, sending the backdrop to your office first lets you check it and do a test setup. See Shipping & Delivery Times for a delivery estimate."
       }
     ],
     faqs: [
-      { q: 'What size step and repeat suits a Chicago ballroom event?', a: 'A 10 ft x 8 ft wall handles groups and gives photographers room to work; an 8 ft x 8 ft suits a tighter pre-function space. Both are within the 120 by 96 inch maximum.' },
-      { q: 'How many sponsor logos can go on one backdrop?', a: 'Fewer than most events want. A tiered layout — one title mark repeated large, supporting marks smaller — stays readable in a cropped photograph, where an equal-weight grid of many logos does not.' },
-      { q: 'Is the frame easy to set up without a crew?', a: 'Yes. It is adjustable and assembles without tools, and it packs into a case one or two people can carry into a venue.' },
-      { q: "What does step and repeat printing actually involve?", a: "Laying the logo grid out so it survives a crop, then printing it on a matte fabric that will not flare under a photographer's flash. A step and repeat banner and a step and repeat backdrop are the same item described two ways — the banner is the graphic, the backdrop is the graphic on its frame. Step and repeat backdrop printing includes both, plus the case they travel in." },
-      { q: "Can a backdrop be shipped to a Chicago hotel for an event?", a: "Yes, and for these it is the usual destination. Send it to the hotel or event space and name the person receiving it - a case waiting unclaimed behind a front desk the night before an event is the common failure, and it is a scheduling problem rather than a shipping one." },
-      { q: "How do I get my artwork to you?", a: "Upload it when you order: PDF or JPEG at the ordered size, CMYK at 150dpi, fonts outlined and no crop marks. A free proof comes back before printing, which is where to check that no logo falls at the edge of the crop." },
-      { q: 'Can a Chicago press wall be sent to a hotel instead of McCormick Place?', a: 'Yes. A hotel or event-space address is a normal destination, and there is no storefront pickup. Approve the proof in writing first: standard production is 6–8 business days and rush is 2–3, then the courier’s transit is added. The shipping charge depends on destination, size and weight. Name the person who will sign for the case.' }
+      { q: "What size step and repeat do I need for a Chicago gala?", a: "Choose based on how many people will pose at once and the space available in the room. A wider backdrop suits group photos, while a narrower one can work for individual portraits. Check the available sizes on the product page." },
+      { q: "Can I include several sponsor logos on one backdrop?", a: "Yes. Send the logo files for each sponsor and indicate any priority order. We will show the arrangement on your proof before printing." },
+      { q: "Can the graphic be replaced for next year's event?", a: "Yes. The step and repeat backdrop has a replaceable graphic, so you can keep the frame and update the print." },
+      { q: "Should I ship the backdrop to the venue or to my office?", a: "Shipping to your office gives you time to inspect it and practice setup. If you ship to a hotel or venue, confirm in advance that it accepts deliveries for your event." },
+      { q: "What is the difference between a step and repeat and a tension fabric display?", a: "A step and repeat usually carries a repeating pattern of logos for photography. A tension fabric display more often shows a single design, such as a large image or a booth message." }
     ]
   },
-
-  // ------------------------------------------------------- TENSION FABRIC
-  // Retargeted from the originally specified /trade-show-backdrops-{city},
-  // which sat one character from the existing /trade-show-backdrops/{city} and
-  // duplicated the step & repeat page above. The backdrops category holds
-  // exactly two SKUs, so these two pages now map one product each.
   {
     slug: 'tension-fabric-display-los-angeles',
     citySlug: 'los-angeles',

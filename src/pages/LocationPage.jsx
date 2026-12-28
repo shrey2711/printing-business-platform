@@ -4,7 +4,7 @@ import { isCategoryCityLive } from '../data/removedLocations';
 import { list as getProducts } from '../services/cms/productService';
 import { getState, slugify } from '../data/states';
 import { SEO_CITIES } from '../data/citySeo';
-import { BANNER_CITIES } from '../data/batch2LocationPages';
+import { BANNER_PAGE_CITIES } from '../data/batch3LocationPages';
 import {
   PRIORITY_STATES, INDEXED_STATES, stateContent, ORDERING_STEPS, LOCAL_FACTS, BUYING_GUIDE_NOTE, STATE_OUTDOOR, STATE_LOCAL_BUYING, distinctIntro,
   SIZE_COMPARISON, OUTDOOR_CONSIDERATIONS, ARTWORK_NOTES, STATE_FAQS
@@ -200,15 +200,26 @@ export default function LocationPage() {
         </section>
       )}
 
-      {BANNER_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('banners', c.slug)).length > 0 && (
+      {BANNER_PAGE_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('banners', c.slug)).length > 0 && (
         <section className="section-block-bare">
           <h2 className="section-title">Banner cities in {state.name}</h2>
           <div className="loc-grid">
-            {BANNER_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('banners', c.slug)).map((c) => (
+            {BANNER_PAGE_CITIES.filter((c) => c.stateSlug === state.slug && isCategoryCityLive('banners', c.slug)).map((c) => (
               <Link className="loc-chip" to={`/banners/${c.slug}`} key={`banner-${c.slug}`}>
                 <span className="loc-abbr">{c.abbr}</span><span>{c.city} banners</span>
               </Link>
             ))}
+          </div>
+        </section>
+      )}
+
+      {state.slug === 'california' && (
+        <section className="section-block-bare">
+          <h2 className="section-title">Los Angeles banner stands</h2>
+          <div className="loc-grid">
+            <Link className="loc-chip" to="/retractable-banner-stands-los-angeles">
+              <span className="loc-abbr">CA</span><span>Banner stands in Los Angeles</span>
+            </Link>
           </div>
         </section>
       )}

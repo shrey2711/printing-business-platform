@@ -181,7 +181,7 @@ for (const city of rolled) {
   if (!C.boothPackages) F('no booth-packages link');
   if (C.learningCenter.length !== MC.learningCenter.length) F(`${C.learningCenter.length} Learning Center links != master ${MC.learningCenter.length}`);
   // Sibling category pages that were removed (not unique enough) are not linked.
-  const liveSibs = ['trade-show-canopies', 'banner-stands', 'trade-show-backdrops', 'table-covers'].filter((c) => catLive(c, city.slug)).length;
+  const liveSibs = ['trade-show-canopies', 'banner-stands', 'trade-show-backdrops', 'table-covers', 'banners'].filter((c) => catLive(c, city.slug)).length;
   if (C.siblingCats.length !== liveSibs) F(`${C.siblingCats.length} sibling category-city links != ${liveSibs} live sibling pages`);
   if (C.otherCities.length !== MC.otherCities.length) F(`${C.otherCities.length} city-to-city links != master ${MC.otherCities.length}`);
 

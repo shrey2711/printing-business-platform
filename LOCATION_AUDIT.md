@@ -7,9 +7,9 @@ FLAGGED for owner review._
 
 ## Summary
 
-- Location pages total: **28**
-- Indexable: **28**  ·  noindex (already gated): **0**
-- In a sitemap: **28**
+- Location pages total: **32**
+- Indexable: **32**  ·  noindex (already gated): **0**
+- In a sitemap: **32**
 - Flagged for review (indexed + highly templated): **0**
 - Duplication% = share of 6-word shingles that also appear on another location page.
 
@@ -31,22 +31,24 @@ invented) or downgrade them to noindex.
 
 | Path | Words | Dup% | Unique H | Index | Sitemap | Links | Flag |
 |---|---|---|---|---|---|---|---|
-| /trade-show-displays/toronto | 1603 | 32% | 13 | index | yes | 71 | Keep/index (distinct content) |
-| /trade-show-displays/vancouver | 1627 | 32% | 13 | index | yes | 72 | Keep/index (distinct content) |
-| /trade-show-displays/chicago | 1595 | 31% | 14 | index | yes | 76 | Keep/index (distinct content) |
-| /trade-show-displays/los-angeles | 1541 | 31% | 13 | index | yes | 78 | Keep/index (distinct content) |
-| /trade-show-displays/orlando | 1587 | 30% | 15 | index | yes | 90 | Keep/index (distinct content) |
-| /trade-show-canopies/edmonton | 1248 | 29% | 12 | index | yes | 64 | Keep/index (distinct content) |
-| /trade-show-displays/las-vegas | 1625 | 29% | 13 | index | yes | 72 | Keep/index (distinct content) |
-| /banners/calgary | 1485 | 28% | 14 | index | yes | 71 | Keep/index (distinct content) |
+| /trade-show-displays/toronto | 1608 | 33% | 13 | index | yes | 73 | Keep/index (distinct content) |
+| /trade-show-displays/vancouver | 1632 | 33% | 13 | index | yes | 74 | Keep/index (distinct content) |
+| /trade-show-displays/chicago | 1601 | 31% | 14 | index | yes | 77 | Keep/index (distinct content) |
+| /trade-show-displays/los-angeles | 1546 | 31% | 13 | index | yes | 79 | Keep/index (distinct content) |
+| /trade-show-displays/orlando | 1588 | 30% | 15 | index | yes | 91 | Keep/index (distinct content) |
+| /banners/calgary | 1487 | 29% | 14 | index | yes | 73 | Keep/index (distinct content) |
+| /trade-show-canopies/edmonton | 1249 | 29% | 12 | index | yes | 65 | Keep/index (distinct content) |
+| /trade-show-displays/las-vegas | 1626 | 29% | 13 | index | yes | 73 | Keep/index (distinct content) |
+| /banners/toronto | 1566 | 28% | 15 | index | yes | 75 | Keep/index (distinct content) |
+| /banners/vancouver | 1598 | 27% | 16 | index | yes | 76 | Keep/index (distinct content) |
 | /locations/massachusetts | 267 | 27% | 3 | index | yes | 42 | Keep/index (distinct content) |
 | /locations/tennessee | 260 | 27% | 3 | index | yes | 42 | Keep/index (distinct content) |
-| /trade-show-canopies/seattle | 1488 | 27% | 14 | index | yes | 76 | Keep/index (distinct content) |
-| /banners/winnipeg | 1563 | 26% | 16 | index | yes | 70 | Keep/index (distinct content) |
-| /locations/british-columbia | 264 | 26% | 4 | index | yes | 44 | Keep/index (distinct content) |
+| /trade-show-canopies/seattle | 1489 | 27% | 14 | index | yes | 77 | Keep/index (distinct content) |
+| /banners/winnipeg | 1565 | 26% | 16 | index | yes | 72 | Keep/index (distinct content) |
 | /locations/georgia | 232 | 26% | 3 | index | yes | 42 | Keep/index (distinct content) |
-| /trade-show-displays/new-york | 1546 | 26% | 14 | index | yes | 89 | Keep/index (distinct content) |
-| /trade-show-canopies/miami | 1615 | 25% | 14 | index | yes | 76 | Keep/index (distinct content) |
+| /trade-show-displays/new-york | 1547 | 26% | 14 | index | yes | 90 | Keep/index (distinct content) |
+| /locations/british-columbia | 274 | 25% | 5 | index | yes | 45 | Keep/index (distinct content) |
+| /trade-show-canopies/miami | 1616 | 25% | 14 | index | yes | 77 | Keep/index (distinct content) |
 | /locations/indiana | 268 | 24% | 3 | index | yes | 42 | Keep/index (distinct content) |
 | /locations/louisiana | 258 | 24% | 3 | index | yes | 42 | Keep/index (distinct content) |
 | /locations/washington | 286 | 24% | 4 | index | yes | 44 | Keep/index (distinct content) |
@@ -55,7 +57,9 @@ invented) or downgrade them to noindex.
 | /locations/nevada | 294 | 23% | 4 | index | yes | 44 | Keep/index (distinct content) |
 | /locations/new-york | 311 | 23% | 4 | index | yes | 43 | Keep/index (distinct content) |
 | /locations/quebec | 287 | 22% | 3 | index | yes | 42 | Keep/index (distinct content) |
-| /locations/texas | 288 | 21% | 3 | index | yes | 41 | Keep/index (distinct content) |
+| /trade-show-displays/dallas | 1619 | 22% | 14 | index | yes | 89 | Keep/index (distinct content) |
+| /locations/texas | 318 | 21% | 5 | index | yes | 45 | Keep/index (distinct content) |
 | /locations/alberta | 343 | 20% | 6 | index | yes | 46 | Keep/index (distinct content) |
-| /locations/illinois | 381 | 16% | 5 | index | yes | 45 | Keep/index (distinct content) |
-| /locations/california | 469 | 14% | 5 | index | yes | 45 | Keep/index (distinct content) |
+| /trade-show-canopies/houston | 1543 | 20% | 15 | index | yes | 79 | Keep/index (distinct content) |
+| /locations/illinois | 381 | 17% | 5 | index | yes | 45 | Keep/index (distinct content) |
+| /locations/california | 483 | 14% | 6 | index | yes | 47 | Keep/index (distinct content) |

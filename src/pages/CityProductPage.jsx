@@ -6,6 +6,13 @@ import useDocumentMeta from '../hooks/useDocumentMeta';
 import { brand } from '../config/brand';
 import { CITY_PRODUCT_PAGES, getCityProductPage, nationalCategoryFor, productPageFor } from '../data/cityProductPages';
 import { SEO_CITIES, LOCAL_CATEGORIES, cityBreadcrumb } from '../data/citySeo';
+import { batch3CityProductPage } from '../data/batch3LocationPages';
+import ShowDateDeadlineCalculator from '../components/location/ShowDateDeadlineCalculator';
+import BoothKitRecommender from '../components/location/BoothKitRecommender';
+import LocalVenueExplorer from '../components/location/LocalVenueExplorer';
+import LocalFaqAccordion from '../components/location/LocalFaqAccordion';
+import ContextualProofBar from '../components/location/ContextualProofBar';
+import RichCopy from '../components/location/RichCopy';
 
 // Transactional product + city page.
 //
@@ -16,6 +23,8 @@ import { SEO_CITIES, LOCAL_CATEGORIES, cityBreadcrumb } from '../data/citySeo';
 // and it links across to the generic page rather than competing with it.
 export default function CityProductPage({ slug }) {
   const page = getCityProductPage(slug);
+  const batch3 = page ? batch3CityProductPage(page.slug) : null;
+  const view = batch3 ? { ...page, title: batch3.title, description: batch3.description, h1: batch3.h1, faqs: batch3.faqs } : page;
   const city = page ? SEO_CITIES.find((c) => c.slug === page.citySlug) : null;
   const [products, setProducts] = useState([]);
   const [loaded, setLoaded] = useState(false);
@@ -39,8 +48,8 @@ export default function CityProductPage({ slug }) {
   // beneath its city hub, so the trail states the same hierarchy as the links.
   const crumbs = page
     ? (city
-        ? [...cityBreadcrumb('Trade Show Displays', 'trade-show-displays', city), { name: page.h1, url: `/${page.slug}` }]
-        : [{ name: 'Home', url: '/' }, { name: page.h1, url: `/${page.slug}` }])
+        ? [...cityBreadcrumb('Trade Show Displays', 'trade-show-displays', city), { name: view.h1, url: `/${page.slug}` }]
+        : [{ name: 'Home', url: '/' }, { name: view.h1, url: `/${page.slug}` }])
     : [];
   const origin = typeof window !== 'undefined' ? window.location.origin : brand.origin;
   const items = page ? page.products.map((s) => products.find((p) => p.slug === s)).filter(Boolean) : [];
@@ -66,7 +75,7 @@ export default function CityProductPage({ slug }) {
         {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
-          mainEntity: page.faqs.map((f) => ({
+          mainEntity: view.faqs.map((f) => ({
             '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a }
           }))
         }
@@ -80,8 +89,8 @@ export default function CityProductPage({ slug }) {
   // disagrees with the sitemap. The prerendered HTML says the same thing, so
   // hydration does not change the answer a crawler gets.
   useDocumentMeta(
-    page ? page.title : 'Not found',
-    page ? page.description : undefined,
+    view ? view.title : 'Not found',
+    view ? view.description : undefined,
     jsonLd,
     undefined,
     page ? `/${page.slug}` : undefined
@@ -114,8 +123,10 @@ export default function CityProductPage({ slug }) {
 
       <section className="loc-hero">
         <span className="eyebrow">{city ? `${city.city}, ${city.abbr}` : 'Trade show displays'}</span>
-        <h1>{page.h1}</h1>
-        <p className="lead">{page.intro}</p>
+        <h1>{view.h1}</h1>
+        {batch3
+          ? batch3.intro.map((t, i) => <p className={i === 0 ? 'lead' : undefined} key={i}><RichCopy text={t} /></p>)
+          : <p className="lead">{page.intro}</p>}
         <div className="hero-actions" style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
           <a className="btn btn-red" href="#configure">Configure &amp; buy</a>
           <Link className="btn btn-outline" to="/quote">Request a quote</Link>
@@ -127,7 +138,7 @@ export default function CityProductPage({ slug }) {
           quantity, artwork routing and checkout are the production ones rather
           than a second implementation that could drift from them. */}
       <section className="size-section" id="configure">
-        <div className="section-head"><h2>{page.h1} — configure and buy</h2></div>
+        <div className="section-head"><h2>{view.h1} — configure and buy</h2></div>
 
         {items.length > 1 && (
           <div className="city-product-picker" role="tablist" aria-label="Choose a product to configure">
@@ -158,6 +169,52 @@ export default function CityProductPage({ slug }) {
         )}
       </section>
 
+      {batch3 ? (
+        <>
+          <ContextualProofBar
+            citySlug={batch3.citySlug}
+            categorySlug={batch3.proof.categorySlug}
+            city={batch3.proof.citySlug === 'los-angeles' ? 'Los Angeles' : 'Chicago'}
+            categoryLabel={batch3.proof.categoryLabel}
+            points={batch3.proof.points}
+          />
+          {batch3.sections.map((sec) => (
+            <section className="section-block" key={sec.h2}>
+              <h2>{sec.h2}</h2>
+              {(sec.paras || []).map((t, i) => (<p key={i}><RichCopy text={t} /></p>))}
+              {(sec.blocks || []).map((b) => (
+                <div key={b.h3}>
+                  <h3>{b.h3}</h3>
+                  {(b.paras || []).map((t, i) => (<p key={i}><RichCopy text={t} /></p>))}
+                </div>
+              ))}
+              {sec.bullets && <ul>{sec.bullets.map((b) => (<li key={b}><RichCopy text={b} /></li>))}</ul>}
+            </section>
+          ))}
+          <ShowDateDeadlineCalculator
+            city={city?.city}
+            kind={batch3.kind}
+            products={batch3.calculator.products}
+            disclaimer={batch3.calculator.disclaimer}
+            timeZoneNote={batch3.calculator.timeZoneNote}
+            bulkOption={batch3.calculator.bulkOption}
+          />
+          <BoothKitRecommender kind={batch3.kind} citySlug={batch3.citySlug} page={batch3} />
+          <LocalVenueExplorer citySlug={batch3.citySlug} pagePath={`/${page.slug}`} />
+          <LocalFaqAccordion city={city?.city} categoryLabel={batch3.proof.categoryLabel} faqs={batch3.faqs} />
+          {batch3.related?.length > 0 && (
+            <section className="section-block">
+              <h2>Related Pages</h2>
+              <p className="info-links">
+                {batch3.related.map((l, i) => (
+                  <span key={l.to}>{i > 0 ? ' · ' : ''}<Link to={l.to}>{l.label}</Link></span>
+                ))}
+              </p>
+            </section>
+          )}
+        </>
+      ) : (
+        <>
       {/* Product description: what this product is for, before the city
           content explains what the city does to it. */}
       <section className="section-block">
@@ -193,6 +250,8 @@ export default function CityProductPage({ slug }) {
           ))}
         </div>
       </section>
+        </>
+      )}
 
       {/* Sends the local-research visitor to the page written for them, and
           keeps the two layers pointing at each other rather than apart. */}

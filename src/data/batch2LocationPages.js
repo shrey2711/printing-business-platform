@@ -481,6 +481,18 @@ export const BANNER_USE_CASES = {
     ['outdoor-general', 'Outdoor festival'],
     ['fence-wind', 'Fence / windy site'],
     ['booth-backdrop', 'Sponsor wall / booth backdrop']
+  ],
+  toronto: [
+    ['indoor-event', 'Conference / indoor event'],
+    ['outdoor-general', 'Storefront / community event'],
+    ['fence-wind', 'Lakefront fence / windy site'],
+    ['booth-backdrop', 'Trade show booth backdrop']
+  ],
+  vancouver: [
+    ['indoor-event', 'Conference / campus interior'],
+    ['outdoor-general', 'Market stall / outdoor event'],
+    ['fence-wind', 'Fence / exposed site'],
+    ['booth-backdrop', 'Booth backdrop']
   ]
 };
 

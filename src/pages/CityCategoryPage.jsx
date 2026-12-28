@@ -12,7 +12,8 @@ import { cityPagePlan } from '../data/cityPagePlan';
 import { isCategoryCityLive } from '../data/removedLocations';
 import { isCityCategoryIndexable, NOINDEX_FOLLOW } from '../data/indexability';
 import { isBatch1Page } from '../data/batch1LocationPages';
-import { isBatch2Page, batch2PageFor, BANNER_CITIES } from '../data/batch2LocationPages';
+import { isBatch2Page, batch2PageFor } from '../data/batch2LocationPages';
+import { isBatch3Page, batch3PageFor, BANNER_PAGE_CITIES } from '../data/batch3LocationPages';
 import ShowDateDeadlineCalculator from '../components/location/ShowDateDeadlineCalculator';
 import BoothKitRecommender from '../components/location/BoothKitRecommender';
 import LocalVenueExplorer from '../components/location/LocalVenueExplorer';
@@ -69,7 +70,8 @@ export default function CityCategoryPage({ categoryKey }) {
   // noindex until it earns depth.
   // Rule lives in src/data/indexability.js (shared with the sitemap).
   const indexed = isCityCategoryIndexable(city, cat, plan);
-  const batch2 = cat && city ? batch2PageFor(cat.slug, city.slug) : null;
+  const batch3 = cat && city ? batch3PageFor(cat.slug, city.slug) : null;
+  const batch2 = cat && city ? (batch3 || batch2PageFor(cat.slug, city.slug)) : null;
   const metaDesc = batch2
     ? batch2.description
     : ((cat.slug === 'trade-show-displays' && detail?.metaDescription)
@@ -148,12 +150,13 @@ export default function CityCategoryPage({ categoryKey }) {
 
   const items = products.filter((p) => cat.productCats.includes(p.category));
   const batch1 = isBatch1Page(cat.slug, city.slug);
-  const interactive = batch1 || isBatch2Page(cat.slug, city.slug);
-  const batchKind = kindFor(cat.slug);
+  const interactive = batch1 || isBatch2Page(cat.slug, city.slug) || isBatch3Page(cat.slug, city.slug);
+  const batchKind = batch3?.kind || kindFor(cat.slug);
+  const pagePath = `/${cat.slug}/${city.slug}`;
   // Sibling category pages for the SAME city (cross-link the local cluster).
   const siblings = LOCAL_CATEGORIES.filter((l) => l.key !== cat.key && isCategoryCityLive(l.slug, city.slug));
   // A few other cities in the same category (nearby discovery).
-  const otherCities = [...SEO_CITIES, ...BANNER_CITIES].filter((c) => c.slug !== city.slug && isCategoryCityLive(cat.slug, c.slug)).slice(0, 8);
+  const otherCities = [...SEO_CITIES, ...BANNER_PAGE_CITIES].filter((c, i, arr) => c.slug !== city.slug && isCategoryCityLive(cat.slug, c.slug) && arr.findIndex((x) => x.slug === c.slug) === i).slice(0, 8);
 
   return (
     <main className="page">
@@ -185,7 +188,7 @@ export default function CityCategoryPage({ categoryKey }) {
       </section>
 
       {plan.answer && <p className="answer-block">{plan.answer}</p>}
-      {interactive && <ContextualProofBar citySlug={city.slug} categorySlug={cat.slug} city={city.city} categoryLabel={cat.label} />}
+      {interactive && <ContextualProofBar citySlug={city.slug} categorySlug={cat.slug} city={city.city} categoryLabel={batch3?.proof?.categoryLabel || cat.label} points={batch3?.proof?.points} />}
       {batch2 ? <Batch2Sections sections={batch2.sections} /> : plan.sections.map((sec) => (
         <section className="section-block" key={sec.id}>
           <h2>{sec.h2}</h2>
@@ -216,9 +219,16 @@ export default function CityCategoryPage({ categoryKey }) {
 
       {interactive && (
         <>
-          <ShowDateDeadlineCalculator city={city.city} kind={batchKind} />
-          <BoothKitRecommender kind={batchKind} citySlug={city.slug} />
-          <LocalVenueExplorer citySlug={city.slug} />
+          <ShowDateDeadlineCalculator
+            city={city.city}
+            kind={batchKind}
+            products={batch3?.calculator?.products}
+            disclaimer={batch3?.calculator?.disclaimer}
+            timeZoneNote={batch3?.calculator?.timeZoneNote}
+            bulkOption={batch3?.calculator?.bulkOption}
+          />
+          <BoothKitRecommender kind={batchKind} citySlug={city.slug} page={batch3} />
+          <LocalVenueExplorer citySlug={city.slug} pagePath={pagePath} />
         </>
       )}
 

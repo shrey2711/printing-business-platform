@@ -27,6 +27,7 @@ import { CITY_DETAIL } from './cityDetail.js';
 import { states, provinces, territories } from './states.js';
 import { BATCH1_EXTRA, BATCH1_FAQS, isBatch1Page } from './batch1LocationPages.js';
 import { batch2PageFor } from './batch2LocationPages.js';
+import { batch3PageFor } from './batch3LocationPages.js';
 
 const HUB = 'trade-show-displays';
 
@@ -222,6 +223,8 @@ function shingles6(t) {
 }
 
 export function cityPagePlan(city, cat, detail) {
+  const batch3 = batch3PageFor(cat.slug, city.slug);
+  if (batch3) return { ...batch2Plan(batch3), unique: 1, indexable: true };
   const batch2 = batch2PageFor(cat.slug, city.slug);
   if (batch2) return { ...batch2Plan(batch2), unique: 1, indexable: true };
   const plan = buildPlan(city, cat, detail);

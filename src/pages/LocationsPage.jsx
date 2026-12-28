@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { territories, regions } from '../data/states';
 import { SEO_CITIES } from '../data/citySeo';
-import { BANNER_CITIES } from '../data/batch2LocationPages';
+import { BANNER_PAGE_CITIES } from '../data/batch3LocationPages';
 import { isCategoryCityLive } from '../data/removedLocations';
 import { INDEXED_STATES } from '../data/stateContent';
 import useDocumentMeta from '../hooks/useDocumentMeta';
@@ -59,12 +59,29 @@ export default function LocationsPage() {
           Custom banners printed and shipped to cities with a live banner page.
         </p>
         <div className="loc-grid">
-          {BANNER_CITIES.filter((c) => isCategoryCityLive('banners', c.slug)).map((c) => (
+          {BANNER_PAGE_CITIES.filter((c) => isCategoryCityLive('banners', c.slug)).map((c) => (
             <Link className="loc-chip" to={`/banners/${c.slug}`} key={`banner-${c.slug}`}>
               <span className="loc-abbr">{c.abbr}</span>
               <span>{c.city} banners</span>
             </Link>
           ))}
+        </div>
+      </section>
+
+      <section className="section-block-bare">
+        <h2 className="section-title">City buying pages</h2>
+        <p className="muted" style={{ marginTop: '-0.4rem', marginBottom: '0.9rem' }}>
+          Product pages for banner stands in Los Angeles and step and repeat backdrops in Chicago.
+        </p>
+        <div className="loc-grid">
+          <Link className="loc-chip" to="/retractable-banner-stands-los-angeles">
+            <span className="loc-abbr">CA</span>
+            <span>Los Angeles banner stands</span>
+          </Link>
+          <Link className="loc-chip" to="/step-and-repeat-backdrop-chicago">
+            <span className="loc-abbr">IL</span>
+            <span>Chicago step and repeat</span>
+          </Link>
         </div>
       </section>
 
