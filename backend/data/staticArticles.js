@@ -3024,6 +3024,303 @@ export const STATIC_ARTICLES = [
 <p><strong>What is the minimum order for custom lanyards?</strong> 100 lanyards, and we print up to 10,000 in a single run.</p>
 <p><strong>Do you ship custom lanyards to the United States and Canada?</strong> Yes. Pricing is by quote, and production and delivery timing are confirmed with the quote.</p>
 `
+  },
+  {
+    slug: 'how-to-design-a-tension-fabric-display',
+    faqs: [
+      { q: 'How close to the edge can logos go on a tension fabric display?', a: 'Keep logos and headlines away from the outer few inches, where the fabric wraps around the frame. We do not publish an exact margin for this product. Use the design template where one exists and check the placement on your proof.' },
+      { q: 'Does tension fabric artwork need bleed or crop marks?', a: 'No. Build the artwork to the ordered size and do not include bleed or crop marks.' },
+      { q: 'Can each side of a double-sided tension fabric display be different?', a: 'Double-sided printing prints two separate faces. Prepare and review the artwork for each face, and confirm both on the proof.' },
+      { q: 'Can I change the design without buying a new frame?', a: 'Yes. Order a graphic only as a replacement fabric graphic for a frame you already own.' }
+    ],
+    title: 'How to Design a Tension Fabric Display: Layout and Artwork',
+    excerpt:
+      'Plan a single continuous fabric wall: decide the message, place logos and headlines, account for what stands in front, and prepare the print file.',
+    tags: ['Buying Guide', 'Backdrops'],
+    seo: {
+      title: 'How to Design a Tension Fabric Display',
+      description:
+        'Plan tension fabric display artwork: choose one message, place logos away from the edges, allow for tables and staff, and check the free proof.'
+    },
+    coverUrl: '/images/og/displays__straight-tension-fabric-display-main.jpg',
+    publishedAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+    html: `
+<p><strong>To design a tension fabric display, build one continuous graphic for the width you are ordering, put your name and main message where people can see them above tables and staff, and keep logos and headlines away from the outer edges.</strong> Our <a href="/tension-fabric-displays">tension fabric displays</a> use a dye-sublimated fabric graphic stretched over a lightweight aluminum tube frame, so the whole wall reads as a single seamless surface.</p>
+<p>This guide starts after you have decided on a fabric backwall. If you are still choosing between a seamless wall and a repeating logo wall for photos, read <a href="/blog/step-and-repeat-vs-tension-fabric-backdrop">step and repeat vs tension fabric display</a>.</p>
+<h2>Start With One Message for the Whole Wall</h2>
+<p>A tension fabric graphic is one continuous image rather than a repeated pattern. Decide what a visitor walking past should learn from it before you open your design file. For most booths, that is the company name or logo plus a short line saying what the company does.</p>
+<p>Write that message down first. Then decide whether anything else needs to be on the wall: a product photo, a website address, or a short list of services. If a detail is something your team explains in conversation, leave it for a brochure or a conversation at the table. A wall with fewer elements is easier to read from the aisle.</p>
+<p>Use the same logo file and brand colors as the rest of your booth. For the wider layout of the booth, including where the back wall sits in relation to the aisle, see our <a href="/blog/trade-show-booth-design-guide">trade show booth design guide</a>.</p>
+<h2>Set Up the Artwork for the Width You Ordered</h2>
+<p>The <a href="/products/straight-tension-fabric-display">straight tension fabric display</a> comes in three widths, all roughly 8 ft (2.44 m) tall.</p>
+<table>
+<thead>
+<tr>
+<th>Width</th>
+<th>Approximate metric width</th>
+<th>How it sits in a booth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 ft</td>
+<td>2.44 m</td>
+<td>Fits inside a 10x10 booth with room for a table beside it</td>
+</tr>
+<tr>
+<td>10 ft</td>
+<td>3.05 m</td>
+<td>Fills the back wall of a 10x10 booth</td>
+</tr>
+<tr>
+<td>20 ft</td>
+<td>6.10 m</td>
+<td>Spans a 10x20 booth as one continuous graphic</td>
+</tr>
+</tbody>
+</table>
+<p>Build the file to the size you ordered. Scaled artwork is detected and fitted, but building to size gives the most predictable result. If you later change from one width to another, rearrange the layout rather than stretching the image, because the proportions change.</p>
+<p>On a 20 ft (6.10 m) wall, consider how the design reads from either end. You can keep one large central message, or repeat the company name toward both sides so visitors approaching from different directions still see it. That is a layout choice, not a requirement.</p>
+<h2>Place Logos and Headlines Where They Stay Visible</h2>
+<ul>
+<li><strong>Keep important elements away from the outer edges.</strong> The fabric wraps around the frame there. Move logos, headlines and contact details inward from the outer few inches, and let background colors or photos carry on to the edge.</li>
+<li><strong>Put the main message in the upper part of the wall.</strong> Our <a href="/backdrops">backdrops</a> page recommends putting your name and one line about what you do in the top third, where it clears the heads of people standing in the booth.</li>
+<li><strong>Keep the lower part quiet.</strong> A table and your staff will cover part of the bottom of the wall. Use that area for background color or imagery that can be partly hidden without losing meaning.</li>
+<li><strong>Mark your furniture on a sketch.</strong> Before finalizing, note where the table, counter and any screens will stand, and check which parts of the graphic they will cover.</li>
+</ul>
+<p>If your design is a grid of repeating sponsor logos for a photo wall, that is a different layout. Follow <a href="/blog/how-to-design-a-step-and-repeat-backdrop">how to design a step and repeat backdrop</a> instead.</p>
+<h2>Plan Single-Sided and Double-Sided Graphics</h2>
+<p>The straight tension fabric display is available with single-sided or double-sided graphics. Single-sided prints one face, which suits a display placed against the back of a booth. Double-sided prints two separate faces, so the display can be seen from both directions in an open floor layout.</p>
+<p>For a double-sided display, decide whether both faces carry the same message. Two identical faces keep the branding consistent; two different faces let each side address the people approaching it. In either case, review each face on its own. Some rush double-sided sizes are quoted per order, and the configurator will tell you if yours is one of them.</p>
+<h2>Prepare the File and Check the Proof</h2>
+<p>Follow our <a href="/artwork-guidelines">artwork guidelines</a> and the product page requirements:</p>
+<ul>
+<li>Send a JPEG or a single-page PDF, up to 300MB. Export working files such as AI, EPS, PSD or INDD to PDF first.</li>
+<li>Use CMYK, and convert Pantone and other spot colors to CMYK before sending.</li>
+<li>Use 150dpi for raster images at the finished size.</li>
+<li>Build the artwork to the ordered size. Do not add bleed or crop marks.</li>
+<li>Convert live fonts to outlines.</li>
+<li>Use the design template for the product where one exists.</li>
+</ul>
+<p>We check every file at no charge and send a free proof before printing. On the proof, check the spelling of names and web addresses, confirm that the width matches your order, and look again at anything close to an edge. If exact brand-color matching matters, say so in your order notes and we will confirm on the proof.</p>
+<h2>Design With the Next Show in Mind</h2>
+<p>The fabric graphic is replaceable. "Graphic + frame" includes the aluminum frame and the printed fabric; "graphic only" is a replacement fabric graphic for a frame you already own.</p>
+<p>If you expect to use the same wall at several shows, keep event-specific details, such as a date or a booth number, off the main graphic and put them on a smaller sign instead. Keep your editable design file so the next version starts from the same layout.</p>
+<h2>Tension Fabric Design Checklist</h2>
+<ol>
+<li>One clear message: who you are and what you do.</li>
+<li>Artwork built for the ordered width.</li>
+<li>Logos and headlines away from the outer edges.</li>
+<li>Main message above the areas covered by tables and staff.</li>
+<li>Single-sided or double-sided decided, and each face reviewed.</li>
+<li>File exported as a single-page PDF or JPEG in CMYK, fonts outlined, no bleed or crop marks.</li>
+<li>Proof checked before approval.</li>
+</ol>
+<p>We ship across the United States and Canada. When your layout is ready, see the options on our <a href="/products/straight-tension-fabric-display">straight tension fabric display</a> page.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>How close to the edge can logos go on a tension fabric display?</strong> Keep logos and headlines away from the outer few inches, where the fabric wraps around the frame. We do not publish an exact margin for this product. Use the design template where one exists and check the placement on your proof.</p>
+<p><strong>Does tension fabric artwork need bleed or crop marks?</strong> No. Build the artwork to the ordered size and do not include bleed or crop marks.</p>
+<p><strong>Can each side of a double-sided tension fabric display be different?</strong> Double-sided printing prints two separate faces. Prepare and review the artwork for each face, and confirm both on the proof.</p>
+<p><strong>Can I change the design without buying a new frame?</strong> Yes. Order a graphic only as a replacement fabric graphic for a frame you already own.</p>
+`
+  },
+  {
+    slug: 'how-to-use-a-tabletop-retractable-banner',
+    faqs: [
+      { q: 'What should I put on a tabletop retractable banner?', a: 'Put one short message on it, such as a welcome or registration sign, your company name, or the product you are demonstrating. The banner is read up close, so a headline and a line or two of supporting text are usually enough.' },
+      { q: 'Does a tabletop retractable banner need tools to set up?', a: 'No. Setup is tool-free.' },
+      { q: 'Can I use the same tabletop stand for different events?', a: 'Yes. The printed graphic is replaceable, so you can change the message and keep the base. A general message can also be reused across several events.' },
+      { q: 'Can I use a tabletop banner together with a floor banner?', a: 'Yes. Use the floor banner for the message people read from the aisle, and use the tabletop banner for a more specific message at the table or counter.' }
+    ],
+    title: 'How to Use a Tabletop Retractable Banner at Events',
+    excerpt:
+      'Where to place a tabletop retractable banner, what to print for close-range reading, and how to pair it with the rest of your table.',
+    tags: ['Buying Guide', 'Banner Stands'],
+    seo: {
+      title: 'How to Use a Tabletop Retractable Banner',
+      description:
+        'Plan where to put a tabletop retractable banner and what to print on it for registration desks, counters and trade show tables. Ships across US & Canada.'
+    },
+    coverUrl: '/images/og/displays__table-top-example.jpg',
+    publishedAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+    html: `
+<p><strong>Use a tabletop retractable banner for a short message that people read up close: a welcome sign at registration, a product name on a demo table, or your logo on a counter.</strong> Our <a href="/products/table-top-banner-stand">table top banner stand</a> is a compact retractable banner with an 11.5 × 17.5 inch (29.2 × 44.5 cm) replaceable graphic on a small aluminum base. It sits on a table or counter and takes no floor space.</p>
+<p>This guide is about using and designing that banner. If you are deciding between a tabletop banner and a full-height floor stand, see <a href="/blog/what-size-retractable-banner">what size retractable banner should I buy</a>.</p>
+<h2>Give the Banner One Job</h2>
+<p>A tabletop banner is read by people who are already standing or sitting near the table. That makes it different from a floor stand, which is meant to be read from an aisle. Before designing, decide which one job the banner has:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Example message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registration or welcome desk</td>
+<td>"Registration" or "Welcome", with your logo</td>
+</tr>
+<tr>
+<td>Trade show or exhibition table</td>
+<td>Your company name and one line about what you do</td>
+</tr>
+<tr>
+<td>Demo table</td>
+<td>The name of the product being demonstrated</td>
+</tr>
+<tr>
+<td>Retail or restaurant counter</td>
+<td>A featured item or an offer</td>
+</tr>
+<tr>
+<td>Point of sale</td>
+<td>A short instruction, such as where to pay or collect an order</td>
+</tr>
+</tbody>
+</table>
+<p>These are examples to adapt. Pick one and leave out details that belong on a brochure or in a conversation.</p>
+<h2>Design for Close-Range Reading</h2>
+<p>The graphic is portrait: 11.5 inches (29.2 cm) wide and 17.5 inches (44.5 cm) tall. Design in that orientation rather than cropping a horizontal design to fit.</p>
+<ul>
+<li>Put the most important words near the top, where brochures, samples and laptops on the table are less likely to cover them.</li>
+<li>Use a short headline and keep any supporting text to a line or two.</li>
+<li>Use strong contrast between the text and the background.</li>
+<li>If you add a QR code, scan it from a test print before approving the final file, and check that it opens the right page.</li>
+<li>Use the same logo and brand colors as your other displays.</li>
+</ul>
+<p>Print a copy on ordinary paper and stand it on a table to see whether the message is clear from where a visitor will stand. A paper test is only a layout check; the printed colors are confirmed on the proof.</p>
+<h2>Where to Place a Tabletop Banner</h2>
+<p>Set the banner toward the back of the table or counter, facing the direction visitors come from. Leave the front of the surface free for sign-in sheets, brochures or product samples.</p>
+<p>If the table is your whole booth, the banner can serve as the main branding on that surface. If you also have a full-height stand at the aisle, give the two banners different jobs: the floor stand identifies the booth from a distance, and the tabletop banner tells visitors at the table what to do next. You can compare the formats on our <a href="/banner-stands">banner stands</a> page.</p>
+<p>Coordinate the banner with what covers the table. A logo on the front of one of our <a href="/table-covers">table covers</a> is visible to people approaching, while the tabletop banner carries the more specific message above the surface. If you use a runner as well, see <a href="/blog/how-to-design-a-custom-table-runner">how to design a custom table runner</a>.</p>
+<h2>Prepare the Artwork File</h2>
+<ul>
+<li>Send a JPEG or a single-page PDF, up to 300MB.</li>
+<li>Build the file to 11.5 × 17.5 inches (29.2 × 44.5 cm).</li>
+<li>Use CMYK and convert Pantone and spot colors before sending.</li>
+<li>Use 150dpi for raster images.</li>
+<li>Convert live fonts to outlines, and do not include bleed or crop marks.</li>
+</ul>
+<p>Our <a href="/artwork-guidelines">artwork guidelines</a> explain each of these points. We check every file at no charge and send a free proof before printing.</p>
+<h2>Set Up, Pack Down and Reuse the Stand</h2>
+<p>Setup is tool-free. At the end of the event, retract the graphic slowly and under control rather than letting it snap back. Our <a href="/blog/trade-show-display-setup-and-care-guide">trade show display setup and care guide</a> covers packing and storing banner stands between shows.</p>
+<p>The printed graphic is replaceable. If your message changes from one event to the next, you can replace the graphic and keep the base. Another approach is to print a general message, such as your company name or "Welcome", that works at every event, and keep show-specific details off the banner.</p>
+<h2>Before the Event: A Short Checklist</h2>
+<ol>
+<li>Decide the one message the banner needs to carry.</li>
+<li>Check that the artwork is portrait and built to the banner's size.</li>
+<li>Approve the proof.</li>
+<li>Pack the stand with the rest of your table materials.</li>
+<li>At the venue, place it at the back of the table and check it from the visitor's side.</li>
+</ol>
+<p>We ship across the United States and Canada. To order, request a quote for the <a href="/products/table-top-banner-stand">table top banner stand</a> with your artwork and quantity.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>What should I put on a tabletop retractable banner?</strong> Put one short message on it, such as a welcome or registration sign, your company name, or the product you are demonstrating. The banner is read up close, so a headline and a line or two of supporting text are usually enough.</p>
+<p><strong>Does a tabletop retractable banner need tools to set up?</strong> No. Setup is tool-free.</p>
+<p><strong>Can I use the same tabletop stand for different events?</strong> Yes. The printed graphic is replaceable, so you can change the message and keep the base. A general message can also be reused across several events.</p>
+<p><strong>Can I use a tabletop banner together with a floor banner?</strong> Yes. Use the floor banner for the message people read from the aisle, and use the tabletop banner for a more specific message at the table or counter.</p>
+`
+  },
+  {
+    slug: 'how-to-design-a-sandwich-board-sign',
+    faqs: [
+      { q: 'What should I write on a sandwich board sign?', a: 'Write one main message, such as your business name, a standing offer or a direction, and add only the detail the reader needs. Keep wording short and use strong contrast.' },
+      { q: 'Can a sandwich board have different messages on each side?', a: 'Yes. Both faces are printed, and you can use the same artwork on both or a different message on each side.' },
+      { q: 'Can I change the message on a sandwich board later?', a: 'The artwork is printed directly onto the boards, so changing the message means ordering replacement boards, which are quoted separately. If you need to change messages often, consider an A-frame sign with replaceable printed panels.' },
+      { q: 'Can sandwich board signs be used outdoors?', a: 'Yes. They are made for indoor and outdoor use. Bring the sign in during strong wind, and mention on your quote request if it will be left out overnight.' }
+    ],
+    title: 'How to Design a Sandwich Board Sign: What to Put on It',
+    excerpt:
+      'Choose a message that will last, decide whether both faces should match, and check the proof before the artwork is printed directly onto the boards.',
+    tags: ['Buying Guide', 'Rigid Signs'],
+    seo: {
+      title: 'How to Design a Sandwich Board Sign',
+      description:
+        'Decide what to put on a sandwich board sign, whether both faces should match, and how to prepare artwork for a message printed directly on the boards.'
+    },
+    coverUrl: '/images/signs/sandwich-board-sign-pavement.webp',
+    publishedAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+    html: `
+<p><strong>A good sandwich board sign carries one short message that people can read as they walk past, and on our boards that message should be one you expect to keep.</strong> Our <a href="/products/sandwich-board-sign">sandwich board sign</a> has the artwork printed directly onto two boards hinged at the top. Both faces are printed, with either the same artwork or a different message on each side.</p>
+<p>This guide covers what to put on the sign and how to plan the two faces. For sign dimensions, see the <a href="/blog/a-frame-sign-size-guide">A-frame sign size guide</a>.</p>
+<h2>Choose a Message That Will Stay the Same</h2>
+<p>Because the artwork is printed directly onto the boards, the message is fixed. If you want to change it later, replacement boards are quoted separately. Start by asking how long the wording will remain accurate.</p>
+<ul>
+<li><strong>Works well as a fixed message:</strong> your business name and logo, opening hours that do not change, a standing offer, or a direction such as "Registration" with an arrow.</li>
+<li><strong>Think twice before printing:</strong> a dated promotion, a price that changes often, or a menu item you only serve occasionally.</li>
+</ul>
+<p>If your message changes every week, a frame with replaceable panels may suit you better. Our <a href="/products/a-frame-sign">A-frame sign</a> is a frame with replaceable printed panels. For a wider comparison with other sign types, read <a href="/blog/yard-signs-vs-banners-vs-a-frame-signs">yard signs vs banners vs A-frame signs</a>.</p>
+<h2>What to Put on a Sandwich Board Sign</h2>
+<p>Anything that prints can go on the board: a logo, an offer, opening hours, a menu, a directional arrow or an event name. Whatever you choose, arrange it so the reader sees the main point first.</p>
+<table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Main line</th>
+<th>Supporting detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Restaurant or shop entrance</td>
+<td>Business name</td>
+<td>A short line about what you serve or sell</td>
+</tr>
+<tr>
+<td>Event entrance</td>
+<td>Event name</td>
+<td>"Entrance" or "Registration" and an arrow</td>
+</tr>
+<tr>
+<td>Hotel or exhibition hall wayfinding</td>
+<td>Destination</td>
+<td>An arrow pointing the way</td>
+</tr>
+<tr>
+<td>Clinic or office</td>
+<td>Business name</td>
+<td>Opening hours</td>
+</tr>
+</tbody>
+</table>
+<p>Keep the number of elements small. Use strong contrast between text and background, and make the main line noticeably larger than everything else. If you include an arrow, make sure it points in the direction the reader needs to go from the spot where the sign will stand.</p>
+<h2>Same Artwork or Different Artwork on Each Face</h2>
+<p><strong>Use the same artwork on both faces</strong> when people approach from two directions and need the same information. A shop sign on a sidewalk is a typical example: pedestrians coming from either way read the same message.</p>
+<p><strong>Use different artwork on each face</strong> when the two directions need different instructions. For example, a wayfinding sign in a lobby could point one group of visitors toward registration and another toward an exit, depending on which way they are walking. Another option is to put your business name on one face and your opening hours on the other, if you know which face people will see when they stop.</p>
+<p>Before you decide, sketch the location and mark where people come from. Label your two designs clearly as face one and face two so they are not mixed up when you send the files.</p>
+<h2>Match the Amount of Content to the Sign Size</h2>
+<p>Our sandwich boards come in small, medium, large or custom sizes, confirmed on the proof. We do not publish inch measurements for those size names. Smaller boards suit a counter, a doorway or an event table, and larger ones suit a sidewalk where people read from a few steps away.</p>
+<p>Choose the size by where the sign stands and how far away the reader is. If you have a lot to say, cut the wording before adding more lines. The quote comes back with a proof drawn to scale, which is the point to check whether the text is comfortable to read.</p>
+<h2>Prepare the Artwork and Check the Proof</h2>
+<ul>
+<li>Send a single-page PDF or JPEG, up to 300MB.</li>
+<li>Build the file to the finished board size at 150dpi in CMYK.</li>
+<li>Convert fonts to outlines. Do not include crop marks.</li>
+<li>Check every detail that is hard to change later: opening hours, phone numbers, web addresses and arrow directions.</li>
+</ul>
+<p>See our <a href="/artwork-guidelines">artwork guidelines</a> for more on file preparation. We check every file at no charge and send a free proof before anything is printed.</p>
+<h2>Place the Sign and Bring It In</h2>
+<p>Sandwich boards can be used indoors or outdoors. Set the sign where it will not be knocked into foot traffic, and bring it in during strong wind. The board folds flat for storage. If the sign will be left out overnight, say so on the quote request so the right board material can be recommended.</p>
+<p>No weights, anchors or lock are included; tell us if you need them and we will quote them. If a freestanding board is not the right format for the location, compare the other options on our <a href="/rigid-signs">rigid signs</a> page.</p>
+<h2>Sandwich Board Design Checklist</h2>
+<ol>
+<li>The message will still be accurate after the sign has been in use for a while.</li>
+<li>One main line, readable at a glance.</li>
+<li>Same or different artwork chosen for the two faces.</li>
+<li>Arrows checked against the planned location.</li>
+<li>Size chosen for the location and reading distance.</li>
+<li>Both faces checked on the scaled proof.</li>
+</ol>
+<p>We ship across the United States and Canada. When your design is ready, request a quote for a <a href="/products/sandwich-board-sign">sandwich board sign</a>.</p>
+<h3>Frequently asked questions</h3>
+<p><strong>What should I write on a sandwich board sign?</strong> Write one main message, such as your business name, a standing offer or a direction, and add only the detail the reader needs. Keep wording short and use strong contrast.</p>
+<p><strong>Can a sandwich board have different messages on each side?</strong> Yes. Both faces are printed, and you can use the same artwork on both or a different message on each side.</p>
+<p><strong>Can I change the message on a sandwich board later?</strong> The artwork is printed directly onto the boards, so changing the message means ordering replacement boards, which are quoted separately. If you need to change messages often, consider an A-frame sign with replaceable printed panels.</p>
+<p><strong>Can sandwich board signs be used outdoors?</strong> Yes. They are made for indoor and outdoor use. Bring the sign in during strong wind, and mention on your quote request if it will be left out overnight.</p>
+`
   }
 ];
 

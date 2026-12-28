@@ -56,7 +56,10 @@ export const GUIDE_PRODUCTS = {
   'yard-signs-vs-banners-vs-a-frame-signs': ['coroplast-signs', 'a-frame-sign', '13oz-vinyl-banner', 'sandwich-board-sign'],
   'how-to-design-a-step-and-repeat-backdrop': ['step-and-repeat-backdrop', 'straight-tension-fabric-display', 'standard-retractable-banner', 'pleated-table-covers'],
   'single-sided-vs-double-sided-feather-flags': ['feather-angled-flag', 'feather-convex-flag', 'teardrop-flag', 'canopy-tent-10x10'],
-  'custom-lanyard-attachments-guide': ['custom-lanyards', 'business-cards-16pt-matte', 'silicone-wristbands', 'brochures-80lb-uncoated']
+  'custom-lanyard-attachments-guide': ['custom-lanyards', 'business-cards-16pt-matte', 'silicone-wristbands', 'brochures-80lb-uncoated'],
+  'how-to-design-a-tension-fabric-display': ['straight-tension-fabric-display', 'step-and-repeat-backdrop', 'standard-retractable-banner', 'pleated-table-covers'],
+  'how-to-use-a-tabletop-retractable-banner': ['table-top-banner-stand', 'standard-retractable-banner', 'pleated-table-covers', 'custom-table-runner'],
+  'how-to-design-a-sandwich-board-sign': ['sandwich-board-sign', 'a-frame-sign', 'coroplast-signs', 'feather-angled-flag']
 };
 export const DEFAULT_PRODUCTS = ['canopy-tent-10x10', 'standard-retractable-banner', 'pleated-table-covers', 'step-and-repeat-backdrop'];
 
@@ -97,7 +100,10 @@ export const GUIDE_TITLES = {
   'yard-signs-vs-banners-vs-a-frame-signs': 'Yard Signs vs Banners vs A-Frame Signs: Which One Do You Need?',
   'how-to-design-a-step-and-repeat-backdrop': 'How to Design a Step and Repeat Backdrop: Sponsor Logos, Layout and Artwork',
   'single-sided-vs-double-sided-feather-flags': 'Single-Sided vs Double-Sided Feather Flags: Which Print Option Do You Need?',
-  'custom-lanyard-attachments-guide': 'Custom Lanyard Attachments Guide: Swivel Hook, Bulldog Clip, Split Ring or Cell Phone Loop'
+  'custom-lanyard-attachments-guide': 'Custom Lanyard Attachments Guide: Swivel Hook, Bulldog Clip, Split Ring or Cell Phone Loop',
+  'how-to-design-a-tension-fabric-display': 'How to Design a Tension Fabric Display: Layout and Artwork',
+  'how-to-use-a-tabletop-retractable-banner': 'How to Use a Tabletop Retractable Banner at Events',
+  'how-to-design-a-sandwich-board-sign': 'How to Design a Sandwich Board Sign: What to Put on It'
 };
 
 export const guidesForCategory = (cat) => (CATEGORY_GUIDES[cat] || DEFAULT_GUIDES).slice(0, 5);
