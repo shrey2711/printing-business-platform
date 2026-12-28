@@ -8,7 +8,7 @@ import { SEO_CITIES } from '../src/data/citySeo.js';
 const DIST = 'dist';
 const one = (h, re) => (h.match(re) || [])[1] || '';
 const words = (h) => {
-  const m = h.match(/id="seo-prerender">([\s\S]*?)<nav aria-label="Primary"/);
+  const m = h.match(/id="seo-prerender">([\s\S]*?)<nav aria-label="Primary">\s*<a href="\/">Home<\/a>/);
   return ((m ? m[1] : '').replace(/<[^>]+>/g, ' ').match(/[A-Za-z0-9']+/g) || []).length;
 };
 

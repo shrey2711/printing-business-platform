@@ -12,6 +12,7 @@
 import { readFileSync, existsSync, writeFileSync, readdirSync, statSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { extractPrerender } from './lib/prerender-html.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
@@ -44,8 +45,8 @@ for (const sm of ['pages', 'categories', 'products', 'blog', 'locations']) {
 }
 
 const bodyText = (html) => {
-  const b = (html.match(/<div id="seo-prerender">([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || '';
-  return b.replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
+  const b = extractPrerender(html);
+  return b.replace(/<footer[\s\S]*?<\/footer>/g, ' ').replace(/<header[\s\S]*?<\/header>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
 };
 const words = (t) => t.toLowerCase().match(/[a-z0-9]+/g) || [];
 const shingles = (ws, n = 6) => {

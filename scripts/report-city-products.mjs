@@ -17,7 +17,10 @@ const decode = (s) => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&
 
 const body = (html) => {
   const i = html.indexOf('<div id="seo-prerender">');
-  return html.slice(i === -1 ? 0 : i).split('<nav aria-label="Primary">')[0];
+  return html.slice(i === -1 ? 0 : i)
+    .split('<nav aria-label="Primary">')[0]
+    .replace(/<footer[\s\S]*?<\/footer>/g, ' ')
+    .replace(/<header[\s\S]*?<\/header>/g, ' ');
 };
 
 const report = CITY_PRODUCT_PAGES.map((p) => {

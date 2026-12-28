@@ -11,6 +11,7 @@ import { states, provinces, territories } from '../src/data/states.js';
 import { SEO_CITIES } from '../src/data/citySeo.js';
 import { BANNER_PAGE_CITIES } from '../src/data/batch3LocationPages.js';
 import { blogListingDistPath } from '../src/lib/blogPagination.js';
+import { extractPrerender } from './lib/prerender-html.mjs';
 
 const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const MIN = Number((process.argv.find((a) => a.startsWith('--min=')) || '=50').split('=')[1]);
@@ -27,8 +28,8 @@ for (const u of urls) {
   const file = distPath === '/' ? join(DIST, 'index.html') : join(DIST, distPath, 'index.html');
   if (!existsSync(file)) continue;
   const html = readFileSync(file, 'utf8');
-  const body = (html.match(/<div id="seo-prerender">([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || '';
-  const text = body.replace(/<nav[\s\S]*?<\/nav>/g, ' ').replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&\w+;/g, ' ').replace(placeRe, ' place ').toLowerCase();
+  const body = extractPrerender(html);
+  const text = body.replace(/<footer[\s\S]*?<\/footer>/g, ' ').replace(/<header[\s\S]*?<\/header>/g, ' ').replace(/<div class="announce">[\s\S]*?<\/div>/g, ' ').replace(/<nav[\s\S]*?<\/nav>/g, ' ').replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&\w+;/g, ' ').replace(placeRe, ' place ').toLowerCase();
   const w = text.match(/[a-z0-9]+/g) || [];
   const sh = new Set();
   for (let i = 0; i + 6 <= w.length; i++) sh.add(w.slice(i, i + 6).join(' '));
