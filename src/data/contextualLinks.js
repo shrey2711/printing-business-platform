@@ -143,6 +143,11 @@ export const CONTEXT_LINKS = {
       ' covers vinyl, blockout, mesh and fabric to the size you enter. The standard ',
       { to: '/products/standard-retractable-banner', label: 'roll up banner' },
       ' is the 33 or 47 inch retractable stand.'
+    ],
+    [
+      'For close-range messages on a counter or table, see ',
+      { to: '/blog/how-to-use-a-tabletop-retractable-banner', label: 'how to use a tabletop retractable banner' },
+      '.'
     ]
   ],
   '/backdrops': [
@@ -157,6 +162,11 @@ export const CONTEXT_LINKS = {
       'For a portable backwall, a ',
       { to: '/pop-up-displays', label: 'pop-up display' },
       ' is an accordion-style frame that expands into a straight or curved wall and packs into a wheeled case.'
+    ],
+    [
+      'If you choose a seamless fabric back wall, our guide to ',
+      { to: '/blog/how-to-design-a-tension-fabric-display', label: 'designing a tension fabric display' },
+      ' covers layout and artwork.'
     ]
   ],
   '/flags': [
@@ -175,6 +185,11 @@ export const CONTEXT_LINKS = {
       'A ',
       { to: '/products/custom-table-runner', label: 'table runner' },
       ' is the narrower option: a printed strip along the top instead of a cover over all four sides.'
+    ],
+    [
+      'To add a sign on top of the table, read ',
+      { to: '/blog/how-to-use-a-tabletop-retractable-banner', label: 'how to use a tabletop retractable banner' },
+      ' alongside your table cover.'
     ]
   ],
   '/custom-canopies': [
@@ -209,6 +224,11 @@ export const CONTEXT_LINKS = {
       'If you want the accordion frame instead, a ',
       { to: '/pop-up-displays', label: 'pop up display' },
       ' expands into a backwall and is quoted per order.'
+    ],
+    [
+      'Before you build the file, see ',
+      { to: '/blog/how-to-design-a-tension-fabric-display', label: 'how to design a tension fabric display' },
+      ' as one continuous graphic.'
     ]
   ],
   '/seg-displays': [
@@ -264,6 +284,41 @@ export const CONTEXT_LINKS = {
     [
       'Galas and press calls in Chicago have a city buying page: ',
       { to: '/step-and-repeat-backdrop-chicago', label: 'step and repeat backdrops in Chicago' },
+      '.'
+    ]
+  ],
+  '/products/straight-tension-fabric-display': [
+    [
+      'Preparing artwork for this wall? Read ',
+      { to: '/blog/how-to-design-a-tension-fabric-display', label: 'how to design a tension fabric display' },
+      ' for logo placement, single- and double-sided graphics and file requirements.'
+    ]
+  ],
+  '/products/table-top-banner-stand': [
+    [
+      'Planning a registration desk or a trade show table? Read ',
+      { to: '/blog/how-to-use-a-tabletop-retractable-banner', label: 'how to use a tabletop retractable banner' },
+      ' for placement and message ideas.'
+    ]
+  ],
+  '/products/sandwich-board-sign': [
+    [
+      'Deciding on the wording? Read ',
+      { to: '/blog/how-to-design-a-sandwich-board-sign', label: 'how to design a sandwich board sign' },
+      ' before the artwork is printed directly onto the boards.'
+    ]
+  ],
+  '/rigid-signs': [
+    [
+      'For a freestanding sign with a fixed message, see ',
+      { to: '/blog/how-to-design-a-sandwich-board-sign', label: 'how to design a sandwich board sign' },
+      '.'
+    ]
+  ],
+  '/products/a-frame-sign': [
+    [
+      'If your message will stay the same and be printed directly onto the boards, read ',
+      { to: '/blog/how-to-design-a-sandwich-board-sign', label: 'how to design a sandwich board sign' },
       '.'
     ]
   ]

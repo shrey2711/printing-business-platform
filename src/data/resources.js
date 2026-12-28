@@ -43,7 +43,10 @@ export const RESOURCE_CATEGORIES = [
       'yard-signs-vs-banners-vs-a-frame-signs',
       'how-to-design-a-step-and-repeat-backdrop',
       'single-sided-vs-double-sided-feather-flags',
-      'custom-lanyard-attachments-guide'
+      'custom-lanyard-attachments-guide',
+      'how-to-design-a-tension-fabric-display',
+      'how-to-use-a-tabletop-retractable-banner',
+      'how-to-design-a-sandwich-board-sign'
     ]
   },
   {
