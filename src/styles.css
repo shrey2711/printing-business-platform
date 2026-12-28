@@ -1,7 +1,14 @@
-/* Prerendered SEO fallback lives inside #root for crawlers/no-JS. React
-   (createRoot) replaces #root on mount; hide the fallback so users never see a
-   flash of unstyled text before hydration. It stays in the HTML source. */
+/* Prerendered SEO fallback lives inside #root for crawlers/no-JS. Homepage
+   stays hidden until the eager React route paints. Inner pages opt in with
+   html.paint-prerender so the real header, hero and footer occupy first-paint
+   layout; React then swaps in once the route chunk has rendered. */
 #seo-prerender { display: none; }
+html.paint-prerender #seo-prerender { display: block; }
+html.paint-prerender #seo-prerender .seo-crawl-nav {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+#app-root[hidden] { display: none !important; }
 
 /* Plus Jakarta Sans (OFL, public/fonts/PlusJakartaSans-OFL.txt) for headings,
    navigation and buttons only; body copy stays on the system stack. A Latin
@@ -938,6 +945,7 @@ a.solution-card:hover { box-shadow: inset 0 0 0 1px var(--navy); }
 .site-footer {
   margin-top: auto; color: #9aa3b2;
   background: radial-gradient(800px 320px at 8% 0%, rgba(208, 16, 43, 0.16), transparent 60%), var(--night-deep);
+  min-height: 28rem;
 }
 .footer-grid {
   display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 2.5rem;
@@ -1070,6 +1078,7 @@ a.solution-card:hover { box-shadow: inset 0 0 0 1px var(--navy); }
   .pcard-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .site-footer { min-height: 52rem; }
   .orders-row, .admin-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .orders-head { display: none; }
   .solutions-grid { grid-template-columns: minmax(0, 1fr); }

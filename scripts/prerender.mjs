@@ -76,6 +76,7 @@ import {
 } from '../src/lib/blogPagination.js';
 import { ratingSummary } from '../backend/lib/reviews.js';
 import { resolveContent, resolveList } from '../src/data/content.js';
+import { wrapPaintShell, shouldPaintPrerender } from './lib/prerender-paint.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DIST = join(__dirname, '..', 'dist');
@@ -411,8 +412,14 @@ function render({ path, publicPath, title, description, body, jsonLd, jsonLdId, 
       html = html.replace('</head>', `<script type="application/ld+json">${jsonLdSafe(faqLd)}</script>\n</head>`);
     }
   }
-  // Prerendered content lives inside #root; React replaces it on hydration.
-  html = html.replace('<div id="root"></div>', `<div id="root"><div id="seo-prerender">${body}${NAV}${FOOTER}</div></div>`);
+  // Prerendered content lives inside #root. Inner pages paint the real header,
+  // hero and footer so first layout matches the hydrated page; React then
+  // replaces the shell once the route chunk has rendered.
+  const painted = wrapPaintShell({ path, body, nav: NAV, crawlFooter: FOOTER, cms, cmsList });
+  html = html.replace('<div id="root"></div>', `<div id="root"><div id="seo-prerender">${painted}</div></div>`);
+  if (shouldPaintPrerender(path)) {
+    html = html.replace('<html lang="en">', '<html lang="en" class="paint-prerender">');
+  }
   // First-paint data for the client (see src/lib/seed.js). `<` is escaped so the
   // JSON can never close the script element early.
   if (seed) {

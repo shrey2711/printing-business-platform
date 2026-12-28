@@ -12,6 +12,7 @@ import { fileURLToPath } from 'url';
 import { KNOWN_ROUTES } from '../src/generated/routes.js';
 import { redirects } from '../src/generated/redirects.js';
 import { blogListingDistPath } from '../src/lib/blogPagination.js';
+import { extractPrerender } from './lib/prerender-html.mjs';
 
 const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const ORIGIN = 'https://www.apextradeshow.com';
@@ -157,7 +158,7 @@ for (const { path, hasLastmod } of sitemapPaths) {
   }
 
   // Repeated punctuation in prerendered body text (e.g. "additional..", "quote..").
-  const body = (html.match(/<div id="seo-prerender">([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || html;
+  const body = extractPrerender(html) || html;
   const textOnly = body.replace(/<[^>]+>/g, ' ');
   if (/[a-z]\.\.(?!\.)/i.test(textOnly) || /,,/.test(textOnly) || /\s[,.]\s[,.]/.test(textOnly)) {
     warning(path, 'repeated punctuation in visible text (Phase 4 cleanup)');

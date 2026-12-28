@@ -74,6 +74,8 @@ const textOf = (p) => {
   const i = html.indexOf('<div id="seo-prerender">');
   return html.slice(i === -1 ? 0 : i)
     .split('<nav aria-label="Primary">')[0]
+    .replace(/<footer[\s\S]*?<\/footer>/g, ' ')
+    .replace(/<header[\s\S]*?<\/header>/g, ' ')
     .replace(/<script[\s\S]*?<\/script>/g, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&[a-z#0-9]+;/g, ' ')

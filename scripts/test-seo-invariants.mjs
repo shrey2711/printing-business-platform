@@ -11,6 +11,7 @@
 import { readFileSync, existsSync } from 'fs';
 import { brand } from '../src/config/brand.js';
 import { blogListingDistPath } from '../src/lib/blogPagination.js';
+import { extractPrerender } from './lib/prerender-html.mjs';
 
 const DIST = 'dist';
 const ORIGIN = 'https://www.apextradeshow.com';
@@ -57,7 +58,7 @@ for (const loc of urls) {
   // reads to a customer as a broken site and to Google as a broken answer. It
   // shipped that way on every banner page for months, so it is a gate now.
   // Scoped to the prerendered body and the JSON-LD, never the bundled JS.
-  const prerendered = (html.match(/<div id="seo-prerender">([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || '';
+  const prerendered = extractPrerender(html);
   const ldBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
     .map((m) => m[1]).join('\n');
   for (const [label, text] of [['page copy', prerendered], ['JSON-LD', ldBlocks]]) {

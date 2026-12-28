@@ -26,6 +26,7 @@ import { fileURLToPath } from 'url';
 import { states, provinces, territories } from '../src/data/states.js';
 import { SEO_CITIES } from '../src/data/citySeo.js';
 import { CITY_PRODUCT_PAGES } from '../src/data/cityProductPages.js';
+import { extractPrerender } from './lib/prerender-html.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
@@ -51,8 +52,11 @@ for (const c of SEO_CITIES) places.add(c.city);
 const placeRe = new RegExp(`\\b(?:${[...places].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'gi');
 
 const prose = (html) => {
-  const b = (html.match(/<div id="seo-prerender">([\s\S]*?)<\/div>\s*<\/div>/) || [])[1] || '';
+  const b = extractPrerender(html);
   return b
+    .replace(/<footer[\s\S]*?<\/footer>/g, ' ')
+    .replace(/<header[\s\S]*?<\/header>/g, ' ')
+    .replace(/<div class="announce">[\s\S]*?<\/div>/g, ' ')
     .replace(/<nav[\s\S]*?<\/nav>/g, ' ')
     .replace(/<a\b[^>]*>[\s\S]*?<\/a>/g, ' ')
     .replace(/<[^>]+>/g, ' ')
